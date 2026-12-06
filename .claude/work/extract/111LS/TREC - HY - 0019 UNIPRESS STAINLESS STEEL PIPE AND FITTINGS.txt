@@ -1,0 +1,1750 @@
+PRESSFIT SYSTEM ESSENTIALS
+
+QUALITY STAINLESS STEEL ­ M PROFILE
+
+PRODUCT & TECHNICAL MANUAL           VERSION 2
+CONTENTS
+
+SYSTEM INTRODUCTION
+
+  UNIPRESS® ­ QUALITY STAINLESS STEEL PRESSFIT SYSTEM ESSENTIALS..............................................................04
+
+INDUSTRIES & APPLICATIONS
+
+INDUSTRIES........................................................................................................................................................................................................................ 05
+
+APPLICATIONS
+
+  FOR DRINKING WATER................................................................................................................................................................................ 06
+  FOR GAS ................................................................................................................................................................................................................ 06
+  FOR FIRE FIGHTING & FIRE SPRINKLERS........................................................................................................................................ 06
+  OTHER APPLICATIONS.................................................................................................................................................................................. 06
+  STANDARD APPLICATION O RING SELECTION............................................................................................................................ 06
+M PROFILE PRESSFITTINGS
+
+  ADVANTAGES OF M PROFILE OVER V PROFILE......................................................................................................................... 07
+  M PROFILE PRESSINGS................................................................................................................................................................................ 07
+CERTIFICATIONS & CONFORMANCE
+
+  COMMITMENT TO SAFETY.......................................................................................................................................................................... 08
+  COMMITMENT TO QUALITY....................................................................................................................................................................... 08
+  CERTIFICATIONS................................................................................................................................................................................................ 08
+  UNIPRESS STAINLESS STEEL CERTIFICATIONS........................................................................................................................... 09
+  GLOBAL & AUSTRALIAN CERTIFICATIONS...................................................................................................................................... 09
+KEY FEATURES & BENEFITS......................................................................................................................................................................... 10
+
+PRESSFITTINGS & PIPE
+
+  PRESSFITTINGS.....................................................................................................................................................................................................11
+  PIPES.............................................................................................................................................................................................................................11
+  TECHNICAL CHARACTERISTICS FOR PIPELINE SYSTEMS.......................................................................................................11
+  TRANSPORT, STORAGE AND WITHDRAWAL...................................................................................................................................11
+INSTALLATIONS
+
+  CREATING A RELIABLE CONNECTION.................................................................................................................................................12
+  PRESSFIT TOOL MAP........................................................................................................................................................................................13
+  PRESSING TOOL ASSEMBLY...................................................................................................................................................................... 14
+  PRESSING................................................................................................................................................................................................................ 14
+  PIPE CUTTING....................................................................................................................................................................................................... 14
+  PIPE-END DEBURRING..................................................................................................................................................................................15
+  BENDING ..................................................................................................................................................................................................................15
+  CHECKING FOR O RINGS..............................................................................................................................................................................15
+  INSERTING PIPES IN FITTINGS...................................................................................................................................................................15
+  ASSEMBLY CLAMPS ABOVE 54 MM DIAMETERS.........................................................................................................................15
+  CORROSIVE ENVIRONMENTS....................................................................................................................................................................16
+  UNDERGROUND SYSTEMS..........................................................................................................................................................................16
+  EXPLOSIVE OR IGNITABLE ATMOSPHERES.....................................................................................................................................16
+  COMPATIBILITY WITH OTHER METALS...............................................................................................................................................16
+  THREAD SEALANTS...........................................................................................................................................................................................16
+
+2  www.allmach.com.au
+                                                            CONTENTS
+
+THERMAL EXPANSION
+
+ UNIPRESS THERMAL EXPANSION FORMULA................................................................................................................................17
+ SUPPORT SPACINGS.........................................................................................................................................................................................17
+ SPACE REQUIREMENTS.................................................................................................................................................................................18
+PRODUCT RANGE
+
+PIPES
+
+ 316L STAINLESS STEEL PIPES......................................................................................................................................................................19
+FITTINGS
+
+ COUPLINGS........................................................................................................................................................................................................... 20
+ END CAPS............................................................................................................................................................................................................... 20
+ REDUCERS............................................................................................................................................................................................................. 20
+ ADAPTORS............................................................................................................................................................................................................. 20
+ UNIONS......................................................................................................................................................................................................................21
+ ELBOWS....................................................................................................................................................................................................................21
+ TEES.............................................................................................................................................................................................................................22
+GAS FITTINGS
+
+ COUPLINGS............................................................................................................................................................................................................ 23
+ END CAPS................................................................................................................................................................................................................23
+ REDUCERS.............................................................................................................................................................................................................. 23
+ ADAPTORS.............................................................................................................................................................................................................. 23
+ UNIONS.....................................................................................................................................................................................................................24
+ ELBOWS...................................................................................................................................................................................................................24
+ TEES.............................................................................................................................................................................................................................25
+SUPPORTING PRESSFIT INFORMATION
+
+ TROUBLESHOOTING.......................................................................................................................................................................................26
+ FAQS............................................................................................................................................................................................................................27
+ RESOURCES.......................................................................................................................................................................................................... 30
+
+sales@allmach.com.au  3
+SYSTEM INTRODUCTION
+
+UNIPRESS® ­ QUALITY STAINLESS STEEL PRESSFIT SYSTEM
+ESSENTIALS ­ M PROFILE
+
+Unipress is a high-quality range of essential stainless steel M profile pressfit piping products, offering
+dependable performance at a budget-friendly price point. Made from durable 316L stainless steel,
+Unipress delivers essential functionality and maintains full compatibility with the premium Surepress
+system, allowing for seamless integration in mixed installations.
+
+The Unipress range includes robust 316L stainless steel pipes and fittings, providing strong corrosion
+resistance and long-lasting performance. Available in various sizes, Unipress supports installations for
+potable water, fuel, gas, chemicals, and compressed air systems, ensuring versatility for a range
+of applications.
+
+Unipress delivers solid performance with secure joint consistency, making it a smart choice for projects
+focused on core functionality and cost-efficiency. While it excludes advanced Surepress features such
+as the leak path detection O Ring and QA indicator sleeve, it remains a dependable and efficient piping
+system solution. Unipress fittings come with standard O Rings - EPDM-Black (suitable for temperatures
+from -20°C to 120°C), FKM-Green (-20°C to 180°C) and HNBR-Yellow (-20°C to 70°C) O Rings.
+
+The Unipress Pressfit System enables installation up to 10 times faster than traditional welding
+methods. It requires no post-treatment or system drainage during installation, therefore, reducing
+downtime and increasing productivity. By eliminating the need for skilled labour, hot works permits,
+and additional consumables, Unipress cuts overall installation costs by up to 30%.
+
+Designed to meet crucial industry demands for safety, hygiene, and aesthetics, Unipress is well-suited
+for use in commercial and residential construction, water treatment and automotive servicing. The
+smooth, non-porous stainless steel surface is easy to clean and sanitise, making it ideal for environments
+where hygiene is essential.
+
+Unipress is a safe, reliable, and easy-to-install solution that adheres to essential piping industry
+standards. It is WaterMark and ActivFire certified, ensuring high-quality, compliant performance.
+Supported by a 25-year manufacturer's warranty (a requirement for WaterMark certification), Unipress
+offers peace of mind, reflecting its durability and long-term reliability.
+
+With its combination of quality, essential functionality and compatibility with Surepress, Unipress
+provides a smart, cost-effective solution for projects seeking performance and budget-conscious value.
+
+4  www.allmach.com.au
+                               INDUSTRIES & APPLICATIONS
+
+INDUSTRIES & APPLICATIONS
+
+The Unipress Stainless Steel Pressfit System offers a versatile solution for a broad range of industries
+and applications. It delivers essential functionality with quality, reliability, and ease of installation at a
+more accessible price point.
+
+Made from 316L stainless steel fittings and pipes, Unipress is designed for compatibility with
+the Surepress system. It is well-suited for potable water, fuel, gas, chemicals and compressed air
+applications. The system is ideal for projects where cost efficiency is key, while still supporting
+strict hygiene and safety standards.
+
+Unipress is a practical choice for sectors such as healthcare, food and beverage production and
+general manufacturing, as well as fire protection, HVAC, water treatment, automotive servicing,
+mining, and commercial, retail, and residential construction.
+
+                                             INDUSTRIES
+
+                                            MINING
+                                            MARINE
+                                            ENERGY
+                                            INDUSTRIAL
+                                            AUTOMOTIVE
+                                            EDUCATION
+                                            PETROLEUM
+                                            COMMERCIAL
+                                            NAVAL & DEFENCE
+                                            PHARMACEUTICAL
+                                            RAIL & TRANSPORT
+                                            FOOD & BEVERAGE
+                                            HOSPITALS & MEDICAL
+                                            HIGH RISE CONSTRUCTION
+
+                                           APPLICATIONS
+
+                                            WASH DOWN
+                                            DRINKING WATER
+                                            VACUUM
+                                            COMPRESSED AIR
+                                            NITROGEN & GLYCOL
+                                            INDUSTRIAL & INERT GAS
+                                            PETROLEUM & OIL LINES
+                                            CHILLED WATER - AIR CONDITIONING
+                                            RESIDENTIAL & COMMERCIAL HOT WATER
+
+sales@allmach.com.au  5
+INDUSTRIES & APPLICATIONS
+
+APPLICATION FOR DRINKING WATER
+
+The stainless steel Unipress Pressfitting System is the ideal solution for the creation of systems
+used to distribute drinking water, since stainless steel AISI 316L guarantees the utmost hygiene and
+significant resistance to corrosion.
+
+The O Ring seals are made of black EPDM and are resistant to aging, heat and chemical additives,
+therefore making them suitable for all types of treated water. In addition, they meet all the hygienic
+requirements in compliance Ministerial Decree 174/2004 technical specifications.
+
+Unipress is WaterMark certified, ensuring compliance with the required standards for plumbing and
+drainage installations.
+
+APPLICATION FOR GAS
+
+The Unipress Pressfit System is approved in Australia to AS3688 for use in gas distribution systems,
+with external above-ground pipes, running inside or outside buildings. It can be used for all types
+of combustible gas, both natural and liquid.
+
+APPLICATIONS FOR FIREFIGHTING AND FIRE SPRINKLERS
+
+The Unipress Stainless Steel Pressfit System is suitable for wet and dry fixed firefighting systems
+including diameters from 22 mm and up to 168 mm, when used in conjunction with the Surepress
+Pressfit System.
+
+Unipress complies with the requirements for hydrant installations.
+
+Unipress complies with the Australian certification scheme ActivFire for active fire protection products
+including fire suppression systems.
+
+OTHER APPLICATIONS
+
+Use the below table (FIG. 1) to assist with selecting O Rings that are suitable for your application
+requirements. For O Ring recommendations on non-standard applications please refer to our
+Technical Department.
+
+FIG. 1. STANDARD APPLICATION O RING SELECTION
+
+     O RING              APPLICATION           TEMPERATURE RANGE
+ EPDM BLACK             WATER & OTHER                  -20 TO 120°C
+ FKM (VITON)        INDUSTRIAL & OTHER                 -20 TO 180°C
+HNBR YELLOW   NATURAL GAS/ OTHER GASES                  -20 TO 70°C
+
+                    6                                                www.allmach.com.au
+                                   M PROFILE PRESSFITTINGS
+
+M PROFILE PRESSFITTINGS BENEFITS
+
+Unipress M pressfitting profile has important benefits including its ability to withstand high
+temperature and pressure. This makes it an ideal choice for a broad range of applications, including
+industrial, commercial and healthcare, where pipes are required to handle high pressure fluids
+and gases.
+
+THE ADVANTAGES OF M PROFILE OVER
+V PROFILE PRESSFITTINGS
+
+    · The original and most used profile globally.
+    · Its unique shape allows it to create a secure, durable, and reliable connection between pipes.
+    · F itting consists of a cylindrical body with two grooves on opposite sides, which makes it easy
+
+     to install onto pipes.
+    · A ble to withstand high pressure and temperature, making it an ideal choice for commercial
+
+     and industrial applications where pipes must handle high-pressure fluids and gases.
+    · Resistant to corrosion and chemical damage - durable and long-lasting option.
+    · N eat & aesthetically pleasing.
+    · O Ring deforms into a wedge shape, providing a better seal.
+    · The primary seal is metal on metal, minimising spring back.
+    · No flaring on the pipe side of the joint.
+    · M ore hygienic than V profile which can flare, leaving it susceptible to moisture and bacteria.
+    · O Ring is clearly visible pre-insertion (if missing or damaged it is easy to identify).
+    · F ittings are pressed with one action rather than 2, the result is identical.
+    · L arger size range (15 mm-168 mm) allows for consistency.
+    · Less susceptible to failure rate than V profile.
+
+M PROFILE PRESSINGS
+
+There is a double pressing in the M Profile, but it is not as visible as with V Profile because the edge of
+
+the fitting is pressed directly onto the pipe.
+
+                                                   M     VM  MV
+
+FIG. 2.
+
+NOT PRESSED           PRESSED
+                                           O RING
+                                                                                                                         O RING SEAT
+
+                                                   Example of an M Profile Fitting & cross-section diagrams of pressing
+
+sales@allmach.com.au                                  7
+CERTIFICATIONS & CONFORMANCE
+
+COMMITMENT TO SAFETY
+
+At Allmach, safety is a top priority -- for our people, the environment, and our products. Our
+commitment begins in the workplace, where regular safety initiatives and training ensure a culture
+of vigilance and care. This approach extends to our product range, which must meet strict industry
+safety standards. Our Unipress and Surepress pressfit systems exemplify this focus, featuring a
+lightweight design and weld-free installation to minimise the risk of workplace injuries. We also
+prioritise sustainability by offering recyclable products and spill-free solutions, such as stainless steel
+and dual containment hoses.
+
+COMMITMENT TO QUALITY
+
+For over 30 years, Allmach has been a trusted supplier of high-quality piping systems - including
+stainless steel pressfit, uPVC, polyethylene, and flexible dual containment solutions. Our commitment
+to excellence is reinforced by our adherence to ISO9001 certification, a globally recognised framework
+for maintaining exceptional product quality.
+
+Safety is at the core of everything we do, and our product range complies with all relevant standards
+and regulations. Key safety and performance features include:
+
+· Compliance with Australian standards
+· Product guarantees ranging from 10 to 50 years
+· Use of non-flammable materials
+· High resistance to corrosion
+
+Our quality policy is centred on delivering products and services that not only meet but exceed
+customer expectations. At Allmach, we believe that innovative, high-quality products drive efficiency
+and reduce operational costs - a principle that has been fundamental to our enduring success in
+the industry.
+
+CERTIFICATIONS
+
+ISO9001 certification is a fundamental part of Allmach's commitment to providing high-quality
+products and services. This rigorous standard is built on seven core quality management principles,
+including Customer Focus, Leadership, and Continuous Improvement, underscoring our dedication to
+excellence across all areas of our operations.
+
+In addition to ISO9001, our piping products are supported by key industry certifications, including
+WaterMark and ActivFire, ensuring compliance with essential safety and performance standards.
+
+8  www.allmach.com.au
+                      CERTIFICATIONS & CONFORMANCE
+
+UNIPRESS STAINLESS STEEL CERTIFICATIONS
+
+UNIPRESS GLOBAL CERTIFICATIONS
+
+Unipress pressfit pipe and fittings are manufactured to ISO9001 standards.
+
+UNIPRESS AUSTRALIAN CERTIFICATIONS
+
+Unipress is covered by several important Australian certifications, including:
+- W  aterMark - accreditation signifies that a product meets the requirements for use in plumbing and
+
+ drainage installations.
+- A ctivFire - is an independently operated product certification and listing scheme and is responsible
+
+ for the verification and validation of evidence of conformity for active fire protection products,
+ including fire suppression systems.
+
+sales@allmach.com.au  9
+KEY FEATURES & BENEFITS
+
+BENEFITS OF THE UNIPRESS PRESSFIT SYSTEM
+
+25 QUALITY                                              QUALITY TOOLING OPTIONS
+          - 25-year manufacturer's guarantee                - German-engineered with a lightweight
+          - Low carbon, corrosion resistant                   ergonomic design
+          - AS5200-compliant stainless steel                - 18V Li-ion battery
+          - German engineered tooling                       - Smart technology including real-time
+                                                              information via Bluetooth
+      COST EFFECTIVE                                        - S ervice intervals of up to 40,000 cycles
+          - H eat transfer efficiency ­ less than
+            copper pipe                                 PIPE & FITTINGS
+          - W  ater flow efficiency                         - Q uality 316L Stainless Steel Pipe
+          - R educed installation time ­ cut costs          - L ow Carbon (0.013%).
+            by up to 30%                                    - 316L material to EN 1.4404
+          - R equires no additional consumables             - Certified to AS5200
+            or welding gas hire                             - Quality 316L Stainless Steel Pressfittings
+                                                            - AS3688 certified
+      EASY & FAST TO INSTALL
+          - U p to 10 times faster than                 SAFE
+            conventional welding                            - Requires no special tooling
+          - N o post-treatment required                     - N o fire hazard or hot works
+          - N o need to drain water from                      permit required
+            the system
+          - C onsistent uniform joint, every time
+
+      CERTIFICATIONS
+          - A ctivFire certified
+          - W  aterMark certified
+          - S tandard 16 Bar/232psi pressure
+            rating. Up to 40 Bar/580psi available
+            on approved applications
+          - F ittings: AS3688 for water supply
+            and gas systems
+          - P ipe: AS5200 for plumbing and
+            drainage products
+
+                                                    10  www.allmach.com.au
+                                                 PRESSFITTINGS & PIPE
+
+PRESSFITTINGS
+
+Unipress pressfit fittings are made of austenitic stainless Cr-Ni-Mo steel n. 1.4404 (AISI 316L).
+The diameter ranges from 15 mm to 168 mm and represents the external diameter of the pipe.
+The process used to make the pressfittings can be broken down into the following main stages:
+
+- cutting the pipe into sections and mechanical working;
+- bending or any other working;
+- cold forming of the O Ring seat;
+- any welding of other parts of the fitting;
+- heat treatment in a controlled atmosphere at 1050°C, to restore the material's original characteristics
+
+ and increase the resistance to corrosion
+
+PIPES
+
+Unipress pipes are available in 6-metre lengths and are manufactured from austenitic stainless
+Cr-Ni-Mo steel n. 1.4404 (AISI316L), according to the following standards and certifications:
+
+- UNI EN 10088-2 - corrosion-resisting steels for general purposes
+- UNI EN 10217-7 - welded steel pipes for pressure purposes
+- U NI EN 10312 - welded stainless steel pipes for the conveyance of aqueous liquids including water for
+
+ human consumption
+- DVGW GW 541- Stainless steel pipes for gas and drinking water installation
+
+Unipress pipes are marked with the respective Watermark markings, followed by approval numbers,
+and may be used for all applications.
+
+STAINLESS STEEL PIPES. TECHNICAL CHARACTERISTICS FOR PIPELINE SYSTEMS
+
+                       MATERIAL     DN   VOLUME OF WATER    EMPTY WEIGHT (KG/M)
+                                         CONTAINED (DM3/M)
+
+                       15.0 x 1.0   12   0.133              0.351
+
+                       22.0 x 1.2   20   0.302              0.625
+
+AUSTENITIC             28.0 x 1.2   25   0.514              0.805
+                                         0.804              1.258
+STAINLESS STEEL X2     35.0 x 1.5   32   1.195              1.521
+
+CRNIMO 17-12-2 N.1.4404 42.0 x 1.5  40
+
+(AISI 316L) ACCORDING  54.0 x 1.5   50   2.043              1.972
+
+TO UNI EN 10088-2,     76.1 x 2.0   65   4.083              3.711
+UNI EN 10217-7 AND                       5.661              4.352
+UNI EN 10312           88.9 x 2.0   80   8.495              5.308
+
+                       108.0 x 2.0  100
+
+                       139.7 x 2.0  125  12.271             6.896
+
+                       168.3 x 2.0  150  17.671             8.328
+
+- TENSILE STRENGTH RM : 490-690 N/MM2 - YIELD RESISTANCE RP0,2:  190 N/MM2
+
+- LONGITUDINAL LENGTHENING A:  40% - BENDING RADIUS R :  3,5 D (UP TO DIAMETER 28)  FIG. 3.
+
+TRANSPORT, STORAGE AND WITHDRAWAL
+
+To protect the passive layer inherent to Unipress stainless steel, pipes and fittings must not come
+into contact with mild or carbon steel. Physical separation must be maintained between Unipress
+components and metal strapping, racking, truck trays, trolleys, workbenches, and similar surfaces
+to prevent damage.
+
+During the transport and storage of the pipes and joints it is necessary to:
+
+- Take suitable precautions to avoid the danger of damage and contamination of dirt and humidity
+ inside them.
+
+- P ay due attention to temperature variations that may cause condensation to form.
+- C ontact among stainless steel pipes and other metal pipes is to be avoided. The same
+
+ consideration also applies to the storage of the fittings.
+- The withdrawal of pipes must be done individually and not through dragging to avoid any scratching.
+
+In transport and storage on site, Unipress pressfittings and pipes are to be protected against damage,
+moisture, UV-radiation, soil, swarf and other building materials. Store the pipes and fittings in a dry
+environment, not on the ground, and do not rest or place heavy objects on them.
+
+sales@allmach.com.au                     11
+INSTALLATIONS
+
+CREATING A RELIABLE CONNECTION
+
+COMPLETING A JOINT. FIG. 4.
+
+1. Select the correct tool including jaws &         1  2
+  collars to suit the pressure rating and
+
+fitting dimensions.
+
+2. C ut the pipe to length, remembering to
+   take into account the insertion depth of
+   the of the fitting.
+
+3 . Deburr the pipe on the inside & outside         3  4
+   of the cut to remove any burrs that may
+
+damage the O Ring on insertion.
+
+4 . Witness mark the pipe with a water-proof
+   felt pen, using the depth gauge or the
+   measurement of the insertion.
+
+5. Inspect the O Ring for any signs of              5  6
+
+damage. Is the O Ring the correct
+
+material for the application?
+
+6. S elect the correct press jaws according
+   to the fitting dimension, and check the
+   fitting has not moved by inspecting the
+   witness mark.
+
+7 . Make sure the jaw is lubricated and not         7  8
+
+dry. Open the jaws and apply to the fitting,
+
+making sure the fitting is inserted into the
+
+groove of the jaw. Initiate the press by
+
+pressing the start button for 3 seconds.
+
+8. O nce the cycle is complete, remove the
+   jaw or collar, and inspect the join for any
+   defects. Check the witness mark is aligned
+   with the end of the fitting.
+
+WHAT TOOL SIZE DO I NEED?
+SEE THE FOLLOWING PRESSFIT TOOL MAP
+
+                                                12        www.allmach.com.au
+                                                      INSTALLATION INSTRUCTIONS
+
+PRESSFIT TOOL MAP                                                15 - 108 mm PRESS TOOL 76 - 168 mm PRESS TOOL
+
+   15 - 54 mm PRESS TOOL                                         ACO203XL                             ACO403BT
+
+     ACO203BT
+
+PRE  SSURE RA         TING                                                 PRE  SSURE RA  TING
+
+   STANDARD                                Pipe Size                                HIGH
+   25bar/362psi                                                               40bar/580psi
+                                           15 mm to
+                                            35 mm
+
+PIPE SIZE        JAW                ITEM              PIPE SIZE        JAW                 ITEM       Pipe Size                                                       Pipe Size
+  28 mm    M Profile Jaw           PJ28M                12 mm    M Profile Jaw            PJ12M
+  35 mm    M Profile Jaw           PJ35M                15 mm    M Profile Jaw            PJ15M        76 mm                                                           139 mm
+                                                        22 mm    M Profile Jaw            PJ22M       108 mm                                                           168 mm
+
+                                                                                                                         ESSURE RAT                   ESSURE RAT
+                                                                                                      PR
+                                                                                                                                                  PR
+                                                                                                                                                             ING
+                                                                                                                 ING
+
+                                                                                                      STANDARD                       STANDARD
+                                                                                                      16bar/232psi                   16bar/232psi
+
+Pipe Size                                                                       PRE  SSURE RAT   ING  PIPE SIZE       COLLAR                               ITEM
+                                                                                                         76 mm   M Profile HP Collar                  PC76MHP401
+ 42 mm                                                                               STANDARD            89 mm   M Profile HP Collar                   PC89MHP401
+ 54 mm                                                                               16bar/232psi       108 mm   M Profile HP Collar                  PC108MHP401
+
+              ADAPTOR                      PIPE SIZE       COLLAR           ITEM                      PIPE SIZE     COLLAR                                 ITEM
+                                             42 mm    M Profile Collar     PC42M                         139 mm  M Profile Collar                     PC139MHP401
+           42 - 54 Adaptor                   54 mm    M Profile Collar     PC54M                        168 mm   M Profile Collar                     PC168MHP401
+                 ZB203
+
+Pipe Size                                                                     PRE  SSURE RAT
+
+28 mm to                                                                                      ING
+ 54 mm
+
+        ADAPTOR                    PIPE SIZE                 COLLAR                STANDARD
+                                                                                   25bar/362psi
+     28 - 54 Adaptor                 28 mm            M Profile HP Collar
+           ZB203                     35 mm            M Profile HP Collar        ITEM
+                                     42 mm            M Profile HP Collar     PC28MHP
+                                     54 mm            M Profile HP Collar     PC35MHP
+                                                                              PC42MHP
+                                                                              PC54MHP
+
+Pipe Size                                                                     PRE  SSURE RAT
+
+76 mm to                                                                                    ING
+ 108 mm
+
+                            ZB221  ZB222                                           STANDARD
+                                                                                   16bar/232psi
+   TOOL                        ADAPTOR     PIPE SIZE       COLLAR
+ACO203XL                          ZB221      76 mm    M Profile Collar                 ITEM
+                                  ZB221      89 mm    M Profile Collar               PC76M
+                                            108 mm    M Profile Collar               PC89M                                                            FIG. 5.
+                            ZB221 & ZB222                                           PC108M
+
+sales@allmach.com.au                                                               13
+INSTALLATIONS
+
+PRESSING TOOL ASSEMBLY
+
+The pressing tools must be equipped with M profile terminals corresponding to the external diameter
+of the pipes and their joints.
+
+The following types are required:
+    - Clamp jaws, for diameters from 15 mm to 35 mm
+    - Press collars with at least 3 sectors, for the diameters from 42 mm to 168 mm. Generally, for these
+      collars it is necessary to use suitable adapters. On these diameters Unipress does not accept jaw
+      pressing, even if commercially available
+
+IMPORTANT
+Ensure the pressing tool is handled correctly to prevent any risk of injury. Always refer to the tool's
+user manual for proper setup and operating instructions.
+
+PRESSING
+
+    - For a good, reliable pressing, the internal channel of the jaws must form a perfect fit
+      with the pre-formed O Ring seat around the entire circumference
+
+    - T he joint is pressed by closing the jaws or the chain terminals. The pressing cycle is considered
+      effective if the terminals of the jaws or the segments of the chains touch
+      each other
+
+PIPE CUTTING
+
+Unipress pipes must be measured and cut at right angles to their axis, using a pipe cutter or
+fine-toothed planetary metal saw blade that has not been previously used on unalloyed steel,
+and considering the depth of insertion into the fitting. The blades must be suitable to the material
+of the pipes.
+
+Avoid equipment that may cause:
+
+    - mechanical deformations in general;
+    - deformation from overheating, such as the blowtorches or grinding wheels;
+    - superficial scratches due to friction;
+
+If electrically powered saws are used, cutting speeds must be controlled to prevent the formation of
+temper colours at the cutting point, as these can lead to sensitisation of the material.
+
+CAUTION!
+DO NOT USE cutting disks (flexible) or flame cutter when cutting stainless steel tubes.
+
+If discoloration (e.g., straw-yellow) appears, it must be removed from both the inside and outside
+surfaces of the pipe, as even slight discolouration can cause material sensitisation. Pipe ends must be
+deburred on both the inside and outside.
+
+14  www.allmach.com.au
+                                                    INSTALLATIONS
+
+PIPE-END DEBURRING
+
+After cutting, the pipes must be carefully deburred, both inside and outside, using a manual or
+electric deburring tool so as to avoid damaging the O Ring seal when the pipe is inserted into the
+fitting, causing possible leaks. Any cutting residue (swarf) and deburring (dust) must be removed
+both internally and externally.
+
+BENDING
+
+Unipress pipes with diameters between 15 mm and 28 mm can be cold-bent using appropriate
+bending tools. The minimum bending radius is r = 3.5 x d (where d is the pipe diameter).
+
+After bending, a sufficient pipe length must remain to facilitate proper connections. For pipe
+dimensions larger than those specified, the tool manufacturer's guidelines must be followed to
+ensure accurate bending results.
+
+HOT BENDING
+Hot bending of Unipress pipes is strictly prohibited.
+
+CHECKING THE PRESENCE AND POSITIONING OF O RINGS
+
+IMPORTANT
+Before assembling the fittings, always verify that the O Rings are present and correctly positioned
+in their seats. If needed, lubricate them with water or talc to facilitate pipe insertion. Under no
+circumstances should oils, greases, adhesives, or similar substances be used.
+
+FAILURE TO FOLLOW THESE SIMPLE GUIDELINES ACCOUNTS FOR 90% OF THE DAMAGE THAT LEADS
+TO LEAKS.
+
+INSERTING PIPES IN FITTINGS AND MARKING THE
+CORRECT POSITION
+
+The pipe should be inserted into the fitting in the axial direction, using a slight rotating motion to
+overcome resistance from the O Ring, until it reaches the stop. To ensure a secure joint, mark the
+pipe with a felt-tip pen where it meets the fitting to detect any movement before or after pressing.
+Alternatively, the pipe can be pre-marked using an "insert mark" template (suitable for diameters
+from 15 mm to 54 mm), available from Allmach.
+
+If the pipe cannot be inserted despite following the guidelines (rotating the male side and lubricating
+the seal), avoid forcing it and replace the joint. Do not insert the pipe at an angle, as this may damage
+or dislodge the O Ring from its seat.
+
+Alignment of pipes and other components must be completed before pressing. If realignment is
+required after pressing, avoid stressing the seal points. Instead, small sections of the system can be
+pressed and carefully positioned in their intended locations.
+
+USE OF ASSEMBLY CLAMPS FOR ABOVE 54 MM DIAMETERS
+
+When pressing diameters 76 mm, 89 mm, 108 mm, 139 mm & 168 mm, it is advisable to secure the
+pipes with an assembly clamp. In this way pipes and joints cannot move and a perfect alignment
+is ensured.
+
+sales@allmach.com.au  15
+INSTALLATIONS
+
+CORROSIVE ENVIRONMENTS
+
+Unipress offers exceptional resistance to a wide range of chemicals and industrial mixtures. O Rings
+are available in various materials, and users should verify the compatibility of components with their
+specific applications.
+
+Unipress stainless steel pipelines generally do not require additional corrosion protection, except
+in environments containing chloride or chlorine. For applications involving diverse media, such
+as industrial processes, swimming pools, or seawater recirculation, users should consult our Technical
+Department. During planning and installation, it is essential to avoid high concentrations of chloride
+that could impact the system externally or through internal evaporation. In certain applications,
+tubes should be protected with suitable coatings or jacketing. Comprehensive compatibility
+charts are available, and users are encouraged to verify resistance to specific chemicals with the
+Technical Department.
+
+UNDERGROUND SYSTEMS
+
+Underground pipework must be safeguarded against external substances that may cause corrosion
+or damage to O Rings. For detailed guidance, users should refer to the Technical Department.
+
+EXPLOSIVE OR IGNITABLE ATMOSPHERE
+
+It is the responsibility of the user, customer, or purchaser to identify potential hazards and implement
+necessary measures or precautions to ensure complete safety. Protective measures specific to the
+application can be provided upon request.
+
+COMPATIBILITY WITH OTHER METALS
+
+Unipress pipes and fittings can be connected to copper or galvanized steel as long as a minimum
+separation distance of one diameter is maintained using brass or bronze fittings. Valves and fittings
+made of brass or bronze are also compatible. It is permissible to connect stainless steel to copper
+or galvanized steel under these conditions. Direct contact with carbon steel should be avoided to
+prevent bimetallic corrosion.
+
+FIG. 6.
+
+Permissable connection between stainless steel and copper or galvanised steel.
+
+THREAD SEALANTS
+
+The use of permanent elastic thread sealant is recommended. Sealants containing chloride
+must not be used.
+
+The Unipress Pressfit System expands and contract based on factors such as the medium and
+temperature variations. The installation must accommodate adequate movement for expansion.
+This is typically managed through directional changes, elbows, or the use of expansion bellows,
+among other methods.
+
+16                                                                              www.allmach.com.au
+                                          THERMAL EXPANSION
+
+UNIPRESS THERMAL EXPANSION FORMULA
+
+FIG. 7.
+
+                                                                      = Thermal Expansion (mm)
+                                                                      = 16.5 Coefficient of Expansion (20º to 100ºC
+                                                                      = Pipe Length (M)
+                                                                      = Temperature Variation (Cº or K)
+
+SUPPORT SPACINGS
+
+                             PIPE SIZE             SUPPORT
+                                ( mm )           SPACING (M)
+
+                      15                    1
+                      22                    1.5
+                      28                    1.8
+                      35                    2.2
+                      42                    2.4
+                      54                    2.7
+                      76                    3
+                      89                    3
+                      108                   3
+
+Pipe clips are to be used on pipe only, not fittings. Allowance is to be made for thermal expansion
+and contraction.
+
+sales@allmach.com.au                    17
+THERMAL EXPANSION
+
+SPACE REQUIREMENTS
+
+MinimuMminimspuamcsipnagcing                                                                               Minimum spacing
+                                                                                                           to the wall
+betweebnettwweeon ptwroespsress                                                                            (see following chart)
+                                  points
+points                            (see following chart)                                                    FIG. 9.
+
+(see following chart)                                             MinimMuimnismpaucimng spacing
+                                                                  to thetowatlhl e wall
+                                        FIG. 8.                   (see f(oslleoewifnogllcohwarti)ng chart)
+
+                                  FIG. 8.                         FIG. 9.
+
+Minimum spacing                                                        FIG. 9.
+between two press
+points
+(see following chart)
+
+                         FIG. 8.
+
+.
+
+MINIMUM SPACE REQUIREMENT BETWEEN PRESS
+
+                                  PIPE SIZE              A MIN    B MIN
+                                    ( mm )
+                                                              10      60
+                                           15                 10      60
+                                           22                 10      60
+                                          28                  10      60
+                                           35                20       60
+                                          42                 20       60
+                                          54                 30       60
+                                          76.1               30       60
+                                         88.9                30       60
+                                          108
+
+                                                         18               www.allmach.com.au
+                               PRODUCT RANGE - PIPES
+
+PIPES
+
+316L STAINLESS STEEL PIPES
+
+CODE 316 PIPE          DIA     NOM.ID     LENGTH         WALL       WEIGHT
+                      (mm)      (mm)         (m)     THICKNESS       (Kg/m)
+     XIDTS.015600
+     XIDTS.022600         15          13          6      (mm)             0.35
+     XIDTS.028600         22         20           6                       0.63
+     XIDTS.035600         28         25           6            1.0        0.81
+     XIDTS.042600         35         32           6            1.2        1.25
+     XIDTS.054600         42         39           6            1.2        1.52
+     XIDTS.076600         54          51          6            1.5         2.0
+     XIDTS.089600        76.1        72           6            1.5        3.71
+     XIDTS.108600       88.9         85           6            1.5        4.35
+     XIDTS.139600        108         104          6            2.0        5.31
+     XIDTS.168600       139.7        135          6            2.0        6.89
+                        168.3        164          6            2.0        8.33
+                                                               2.0
+                                                               2.0
+
+sales@allmach.com.au           19
+PRODUCT RANGE - FITTINGS
+
+FITTINGS - COUPLINGS                         FITTINGS - REDUCERS
+
+COUPLINGS                                    SPIGOT REDUCERS
+
+CODE            SIZE  D    L       Z         CODE           SIZE         D       D1     L   H
+                (mm)                                        (mm)
+
+XIPCO.000015    15    15   48.5    7.5       XISRO.028022   28 x 22      28      22  60     39
+
+XIPCO.000022    22    22   53      11        XISRO.035028   35 x 28      35      28     67  44
+
+XIPCO.000028    28    28   58      12        XISRO.042028   42 x 28      42      28     82  59
+
+XIPCO.000035    35    35   65      11        XISRO.054028   54 x 28      54      28     92  69
+
+XIPCO.000042    42    42   76      12        XISRO.054035   54 x 35      54      35     95  69
+
+XIPCO.000054    54    54   87.5    13.5      XISRO.076042   76 x 42      76      42  151    119
+
+XIPCO.000076    76    76   142     32        XISRO.076054   76 x 54      76      54  140    103
+
+XIPCO.000089    89    89   163     37        XISRO.108054   108 x 54 108         54  204    167
+
+XIPCO.000108    108   108  192     38        XISRO.108076   108 x 76 108         76  190    141
+
+                                             FITTINGS - ADAPTORS
+
+SLIP COUPLINGS
+
+CODE            SIZE  D         L            FEMALE ADAPTORS
+                (mm)
+                                                               SIZE                  RP
+XIPCS.000054    54    54      135            CODE           (mm x in)        D       (in)    L
+
+XIPCS.000076    76    76   230               XIPFA.015015     15 x 1/2       15       1/2   46.5
+                                                                                      3/4   57.5
+XIPCS.000108    108   108  305               XIPFA.022020     22 x 3/4       22              59
+                                                                                        1   64.5
+                                             XIPFA.028025     28 x 1         28       11/4   71
+                                                                                      11/2  84.7
+FITTINGS - END CAPS                          XIPFA.035032     35 x 11/4      35        2
+
+                                             XIPFA.042040     42 x 11/2      42
+
+                                             XIPFA.054050     52 x 2         52
+
+END CAPS                                     MALE ADAPTORS
+
+CODE            SIZE  D         L            CODE              SIZE          D       RP     L
+                (mm)                                        (mm x in)                (in)
+
+XIPEC.000028    28    28       37            XIPMA.015015     15 x 1/2       15      1/2    53
+
+XIPEC.000035    35    35       43            XIPMA.022020     22 x 3/4       22      3/4    57.5
+
+XIPEC.000054    54    54   56.5              XIPMA.028025     28 x 1         28      1      63
+
+                                             XIPMA.035032     35 x 11/4      35      11/4   75.5
+
+                                             XIPMA.042040     42 x 11/2      42      11/2   83
+
+                                             XIPMA.054050     52 x 2         52      2      99
+
+                                         20                                  www.allmach.com.au
+FITTINGS - UNIONS                     PRODUCT RANGE - FITTINGS
+
+                                                 FITTINGS - ELBOWS
+
+FEMALE UNIONS                                  45º ELBOWS
+
+CODE               SIZE    D   RP     L        CODE          SIZE           D             L              Z
+                (mm x in)      (in)                          (mm)
+
+XIPFU.015015    15 x 1/2   15  1/2    67       XIPE4.000015       15        15         30.5        10.5
+
+XIPFU.028025    28 x 1     28  1      85       XIPE4.000022       22        22         36                15
+
+XIPFU.042040    42 x 11/2  42  1 1/2  105      XIPE4.000028       28        28         40.5        17.5
+
+XIPFU.054050    54 x 2     54  2      127      XIPE4.000035       35        35         47                21
+
+                                               XIPE4.000042       42        42         57          27
+
+                                               XIPE4.000054       54        54         69          34
+
+                                               XIPE4.000076       76        76         98          43
+
+                                               XIPE4.000089       89        89         112         49
+
+                                               XIPE4.000108       108       108        138               61
+
+MALE UNIONS
+
+CODE               SIZE    D   RP     L
+                (mm x in)      (in)
+
+XIPMU.015015    15 x 1/2   15  1/2    72
+
+XIPMU.022020    22 x 3/4   22  3/4    79
+
+XIPMU.028025    28 x 1     28  1      91       45º SPIGOT ELBOWS
+
+XIPMU.035032    35 x 11/4  35  11/4   105      CODE          SIZE      D         L           Z           H
+                                                             (mm)
+XIPMU.042040    42 x 11/2  42  11/2   113
+
+XIPMU.054050    54 x 2     54  2      134      XISE4.000035  35        35        71.5        44.5        70
+
+                                               XISE4.000042  42        42        88.5        56.5        89
+
+                                               XISE4.000054  54        54        110         73          107
+
+                                               XISE4.000076  76        76        150         95          117
+
+                                               XISE4.000108  108       108       215         138         154
+
+BARREL UNIONS   SIZE       D   L
+                (mm)
+     CODE                  15  85
+                    15
+  XIPPU.000015      22     22  97
+  XIPPU.000022      28
+  XIPPU.000028      35     28  91
+  XIPPU.000035      42
+  XIPPU.000042      54     35  120             90º ELBOWS
+  XIPPU.000054
+                           42  134                           SIZE
+                                                             (mm)
+                           54  144             CODE                    D             L              Z
+
+                                               XIPE9.000015  15        15           42.5            22
+                                                                                    52.5           31.5
+                                               XIPE9.000022  22        22            62             39
+                                                                                    71.2           44.5
+                                               XIPE9.000028  28        28           88.5           56.5
+                                                                                     110            73
+                                               XIPE9.000035  35        35           150             95
+                                                                                    174             111
+                                               XIPE9.000042  42        42           215            138
+
+                                               XIPE9.000054  54        54
+
+                                               XIPE9.000076  76        76
+
+                                               XIPE9.000089  89        89
+
+                                               XIPE9.000108  108       108
+
+sales@allmach.com.au                       21
+PRODUCT RANGE - FITTINGS
+
+                                                    FITTINGS - TEES
+
+90º SPIGOT ELBOWS                                                TEES
+
+CODE          SIZE       D       L        H        Z             CODE           SIZE       D        L        Z     L1
+              (mm)                                                              (mm)
+
+XISE9.000028     28      28      62       60       39            XIPTE.000015   15         15       97       35.5  34
+
+XISE9.000035     35      35   71.5        70       44.5          XIPTE.000022   22         22       77       21    39.5
+
+XISE9.000042     42      42   88.5        89       56.5          XIPTE.000028   28         28       88       23    46
+
+XISE9.000054     54      54      110      107      73            XIPTE.000035   35         35       102      27    53
+
+XISE9.000076     76      76   150         165      95            XIPTE.000042   42         42       120      32    62
+
+XISE9.000108     108     108  215         238      138           XIPTE.000054   54         54       144      37    73
+
+                                                                 XIPTE.000076   76         76       232      61    115
+
+                                                                 XIPTE.000089   89         89       262      68    127
+
+                                                                 XIPTE.000108   108        108      312      79    155
+
+90º MALE ELBOWS
+
+CODE             SIZE    D     R      L        L1        Z       REDUCING TEES
+              (mm x in)       (in)
+                                                                 CODE          SIZE    D        D1       L   Z L1
+XIPM9.028025  28 x 1     28   1       61       62        38                    (mm)
+
+XIPM9.054050  54 x 2     54   2       106 103 70                 XIPTR.028022 28 x 22 28        22       88  23 41.5
+
+                                                                 XIPTR.035015 35 x 15  35       15 102 27          42
+
+                                                                 XIPTR.035022 35 x 22  35       22 102 27 45.5
+
+                                                                 XIPTR.035028 35 x 28 35 28 102 27 48.5
+
+                                                                 XIPTR.042022 42 x 22 42        22 120 32          51
+
+                                                                 XIPTR.042028 42 x 28 42 28 120 32 54
+
+                                                                 XIPTR.042035 42 x 35 42 35 120 32 57.5
+
+                                                                 XIPTR.054028 54 x 28 54 28 144 37 60
+
+                                                                 XIPTR.054035 54 x 35 54 35 144 37 63.5
+
+                                                                 XIPTR.054042 54 x 42 54 42 144 37 67
+
+                                                                 XIPTR.076028 76 x 28 76 28 232 61                 71
+
+                                                                 XIPTR.076035 76 x 35 76        35 232 61          75
+
+90º FEMALE WALLPLATE ELBOWS                                      XIPTR.076042 76 x 42 76        42 232 61          79
+
+                                                                 XIPTR.076054 76 x 54 76        54 232 61          80
+
+CODE             SIZE    D    RP      L        L1        Z       XIPTR.108028 108 x 28 108 28 312 79 88
+              (mm x in)       (in)
+                                                                 XIPTR.108035 108 x 35 108 35 312 79 94
+
+XIPWE.015015  15 x 1/2   15   1/2 46           26        21      XIPTR.108042 108 x 42 108 42 312 79 96
+
+XIPWE.022020 22 x 3/4    22 3/4 50.5 29.5 29.5                   XIPTR.108054 108 x 54 108 54 312 79 102
+
+                                                                 XIPTR.108076 108 x 76 108 76 312 79 125
+
+                                                             22                                     www.allmach.com.au
+                           PRODUCT RANGE - GAS FITTINGS
+
+GAS FITTINGS - COUPLINGS                     GAS FITTINGS - REDUCERS
+
+COUPLINGS                                    SPIGOT REDUCERS
+
+CODE            SIZE  D    L       Z         CODE           SIZE         D       D1     L   H
+                (mm)                                        (mm)
+
+XGPCO.000015    15    15   48.5    7.5       XGSRO.028022 28 x 22        28      22  60     39
+
+XGPCO.000022    22    22   53      11        XGSRO.035028 35 x 28        35      28     67  44
+
+XGPCO.000028    28    28   58      12        XGSRO.042028 42 x 28 42             28     82  59
+
+XGPCO.000035    35    35   65      11        XGSRO.054028 54 x 28 54             28     92  69
+
+XGPCO.000042    42    42   76      12        XGSRO.054035 54 x 35 54             35     95  69
+
+XGPCO.000054    54    54   87.5    13.5      XGSRO.076042 76 x 42        76      42  151    119
+
+XGPCO.000076    76    76   142     32        XGSRO.076054 76 x 54        76      54  140    103
+
+XGPCO.000089    89    89   163     37        XGSRO.108054 108 x 54 108           54  204    167
+
+XGPCO.000108    108   108  192     38        XGSRO.108076 108 x 76 108           76  190    141
+
+                                             GAS FITTINGS - ADAPTORS
+
+SLIP COUPLINGS
+
+CODE            SIZE  D         L            FEMALE ADAPTORS
+                (mm)
+                                                               SIZE                  RP
+XGPCS.000054    54    54      135            CODE           (mm x in)        D       (in)    L
+
+XGPCS.000076    76    76   230               XGPFA.015015     15 x 1/2       15       1/2   46.5
+                                                                                      3/4   57.5
+XGPCS.000108    108   108  305               XGPFA.022020     22 x 3/4       22              59
+                                                                                        1   64.5
+                                             XGPFA.028025     28 x 1         28       11/4   71
+                                                                                      11/2  84.7
+GAS FITTINGS - END CAPS                      XGPFA.035032     35 x 11/4      35        2
+
+                                             XGPFA.042040     42 x 11/2      42
+
+                                             XGPFA.054050     52 x 2         52
+
+END CAPS                                     MALE ADAPTORS
+
+CODE            SIZE  D         L            CODE              SIZE          D       RP     L
+                (mm)                                        (mm x in)                (in)
+
+XGPEC.000028    28    28       37            XGPMA.015015     15 x 1/2       15      1/2    53
+
+XGPEC.000035    35    35       43            XGPMA.022020     22 x 3/4       22      3/4    57.5
+
+XGPEC.000054    54    54   56.5              XGPMA.028025     28 x 1         28      1      63
+
+                                             XGPMA.035032     35 x 11/4      35      11/4   75.5
+
+                                             XGPMA.042040     42 x 11/2      42      11/2   83
+
+                                             XGPMA.054050     52 x 2         52      2      99
+
+sales@allmach.com.au                     23
+PRODUCT RANGE - GAS FITTINGS
+
+GAS FITTINGS - UNIONS                         GAS FITTINGS - ELBOWS
+
+FEMALE UNIONS                                 45º ELBOWS
+
+CODE             SIZE     D   RP     L        CODE          SIZE          D             L              Z
+              (mm x in)       (in)                          (mm)
+
+XGPFU.015015   15 x 1/2   15  1/2    67       XGPE4.000015       15       15         30.5        10.5
+
+XGPFU.028025   28 x 1     28  1      85       XGPE4.000022       22       22         36                15
+
+XGPFU.042040   42 x 11/2  42  1 1/2  105      XGPE4.000028       28       28         40.5        17.5
+
+XGPFU.054050   54 x 2     54  2      127      XGPE4.000035       35       35         47                21
+
+                                              XGPE4.000042       42       42         57          27
+
+                                              XGPE4.000054       54       54         69          34
+
+                                              XGPE4.000076       76       76         98          43
+
+                                              XGPE4.000089       89       89         112         49
+
+                                              XGPE4.000108      108       108        138               61
+
+MALE UNIONS
+
+CODE             SIZE     D   RP     L
+              (mm x in)       (in)
+
+XGPMU.015015   15 x 1/2   15  1/2    72
+
+XGPMU.022020   22 x 3/4   22  3/4    79
+
+XGPMU.028025   28 x 1     28  1      91       45º SPIGOT ELBOWS
+
+XGPMU.035032   35 x 11/4  35  11/4   105      CODE          SIZE     D         L           Z           H
+                                                            (mm)
+XGPMU.042040 42 x 11/2    42  11/2   113
+
+XGPMU.054050   54 x 2     54  2      134      XGSE4.000035 35        35        71.5        44.5        70
+
+                                              XGSE4.000042 42        42        88.5        56.5        89
+
+                                              XGSE4.000054 54        54        110         73          107
+
+                                              XGSE4.000076 76        76        150         95          117
+
+                                              XGSE4.000108 108       108       215         138         154
+
+BARREL UNIONS
+
+   CODE        SIZE       D   L
+               (mm)
+XGPPU.000015              15  85
+XGPPU.000022       15
+XGPPU.000028       22     22  97
+XGPPU.000035       28
+XGPPU.000042       35     28  91
+XGPPU.000054       42
+                   54     35  120             90º ELBOWS
+
+                          42  134                           SIZE
+                                                            (mm)
+                          54  144             CODE                   D             L              Z
+
+                                              XGPE9.000015  15       15           42.5            22
+                                                                                  52.5           31.5
+                                              XGPE9.000022  22       22            62             39
+                                                                                  71.2           44.5
+                                              XGPE9.000028  28       28           88.5           56.5
+                                                                                   110            73
+                                              XGPE9.000035  35       35           150             95
+                                                                                  174             111
+                                              XGPE9.000042  42       42           215            138
+
+                                              XGPE9.000054  54       54
+
+                                              XGPE9.000076  76       76
+
+                                              XGPE9.000089  89       89
+
+                                              XGPE9.000108  108      108
+
+                                          24                                   www.allmach.com.au
+                                      PRODUCT RANGE -GAS FITTINGS
+
+                                                         GAS FITTINGS - TEES
+
+90º SPIGOT ELBOWS                                                TEES
+
+CODE          SIZE       D       L        H        Z             CODE           SIZE   D           L        Z     L1
+              (mm)                                                              (mm)
+
+XGSE9.000028     28      28      62       60       39            XGPTE.000015   15         15      97       35.5  34
+
+XGSE9.000035     35      35   71.5        70       44.5          XGPTE.000022   22         22      77       21    39.5
+
+XGSE9.000042     42      42   88.5        89       56.5          XGPTE.000028   28     28          88       23    46
+
+XGSE9.000054     54      54      110      107      73            XGPTE.000035   35         35      102      27    53
+
+XGSE9.000076     76      76   150         165      95            XGPTE.000042   42     42          120      32    62
+
+XGSE9.000108     108     108  215         238      138           XGPTE.000054   54     54          144      37    73
+
+                                                                 XGPTE.000076   76     76          232      61    115
+
+                                                                 XGPTE.000089   89     89          262      68    127
+
+                                                                 XGPTE.000108   108    108         312      79    155
+
+90º MALE ELBOWS
+
+CODE             SIZE    D     R      L        L1        Z       REDUCING TEES
+              (mm x in)       (in)
+                                                                 CODE           SIZE   D       D1       L       Z L1
+XGPM9.028025 28 x 1      28   1       61       62        38                     (mm)
+
+XGPM9.054050 54 x 2      54   2       106 103 70                 XGPTR.028022 28 x 22 28       22       88      23 41.5
+
+                                                                 XGPTR.035015 35 x 15  35      15 102 27          42
+
+                                                                 XGPTR.035022 35 x 22  35      22 102 27 45.5
+
+                                                                 XGPTR.035028 35 x 28 35 28 102 27 48.5
+
+                                                                 XGPTR.042022 42 x 22 42       22 120 32          51
+
+                                                                 XGPTR.042028 42 x 28 42 28 120 32 54
+
+                                                                 XGPTR.042035 42 x 35 42 35 120 32 57.5
+
+                                                                 XGPTR.054028 54 x 28 54 28 144 37 60
+
+                                                                 XGPTR.054035 54 x 35 54 35 144 37 63.5
+
+                                                                 XGPTR.054042 54 x 42 54 42 144 37 67
+
+                                                                 XGPTR.076028 76 x 28 76 28 232 61                71
+
+                                                                 XGPTR.076035 76 x 35 76       35 232 61          75
+
+90º FEMALE WALLPLATE ELBOWS                                      XGPTR.076042 76 x 42 76       42 232 61          79
+
+                                                                 XGPTR.076054 76 x 54 76       54 232 61          80
+
+CODE             SIZE    D    RP      L        L1        Z       XGPTR.108028 108 x 28 108 28 312 79 88
+              (mm x in)       (in)
+                                                                 XGPTR.108035 108 x 35 108 35 312 79 94
+
+XGPWE.015015 15 x 1/2    15   1/2 46           26        21      XGPTR.108042 108 x 42 108 42 312 79 96
+
+XGPWE.022020 22 x 3/4    22 3/4 50.5 29.5 29.5                   XGPTR.108054 108 x 54 108 54 312 79 102
+
+                                                                 XGPTR.108076 108 x 76 108 76 312 79 125
+
+sales@allmach.com.au                                         25
+SUPPORTING PRESSFIT INFORMATION
+
+TROUBLESHOOTING
+
+POSSIBLE CAUSES OF LEAKS
+1. Pipe is creased or damaged before insertion into the fitting.
+2. Pipe not fully inserted into the fitting.
+3. Non-standard or mismatched pipe sizes used in the connection.
+4. Incorrect installation or improper fixing.
+5. Incompatible products used to connect to the fitting.
+6. Installation subjected to mechanical stress, e.g., misaligned assemblies.
+7. External objects anchored to the structure housing the fitting.
+8. Inadequate compensation for thermal expansion.
+9. Freezing of the installation.
+10. Operating pressure or temperature exceeds specified limits.
+11. External factors such as accidental impacts or sabotage.
+12. Fittings welded instead of pressed by the installer.
+13. Fitting pressed multiple times.
+14. Minimum distance between two fittings not maintained.
+15. P oor storage or handling of fittings leading to O Ring deterioration (e.g., exposure to light,
+
+      temperature, dirt, or ozone).
+16. Mechanical damage to the fitting (e.g., cuts, bending, or crushing).
+17. Using replacement seals or spare parts not supplied by Allmach.
+18. O Ring tearing, e.g., caused by improperly deburred pipes.
+19. Incorrect pipe insertion dislodging the O Ring from its position.
+20. Use of unsuitable O Ring lubricants; only talc and water are permitted.
+21. Contact with liquids incompatible with the O Ring material.
+22. Pressing performed with worn pressing jaws.
+23. Pressing tool unable to exert sufficient force due to wear, poor maintenance, or lack thereof.
+24. Pressing jaws improperly positioned during pressing.
+25. Pressing jaws not fully closed during operation.
+26. Use of non-standard or incorrectly certified pressing jaws.
+
+26  www.allmach.com.au
+                 SUPPORTING PRESSFIT INFORMATION
+
+FAQs
+
+Q: What does "Pressfitting System" mean?
+A pressfitting system refers to the permanent joining of pipes and fittings through a mechanical
+pressing operation. It includes the pipes, fittings, O Ring seals, and the pressing tools used during
+assembly to create the joints.
+
+Q: What does an "Approved Pressfitting System" offer?
+An approved pressfitting system is one that has successfully passed tests conducted by a Product
+Certifying Body for specific applications. The Unipress Pressfit System has achieved key global and
+Australian certifications (see page 9 of this catalogue).
+
+The system is considered reliable when:
+· The operating conditions specified in the accreditation are followed.
+· The general usage techniques are adhered to.
+· The installation instructions provided are observed.
+
+Q: What systems can be created with the Unipress Pressfit System?
+The Unipress Stainless Steel Pressfit System is primarily for systems distributing drinking water and gas.
+However, the increasing adoption of this joining method has expanded its application across a broader
+range of industrial systems
+
+Q: What requirements must be followed to use pressfitting systems?
+The design and installation of pressfitting systems must comply with local regulations, industry best
+practices, and the requirements detailed in our pressfitting system catalogues (Unipress and Surepress). It is
+the responsibility of the designer or installer to ensure that supplier instructions align with local legislation.
+
+Q: Can connecting pipes be bent?
+It is generally recommended to avoid bending pipes. Instead use appropriate fittings to
+accommodate directional changes. However, bends can be made if necessary, provided the
+minimum bending radius is at least 3.5 times the pipe diameter. For stainless steel, this applies
+only if the material is annealed.
+
+Q: How long do O Rings last?
+While there are no direct lifespan tests for seals, the O Rings used in Unipress joints have undergone
+rigorous laboratory testing in line with applicable regulations. These tests are intentionally stringent to
+ensure maximum safety and durability.
+
+Q: Is it possible to use seals from other suppliers in Unipress pressfitting joints?
+No, using seals from other suppliers voids all guarantees, certifications, and accreditations for the
+entire system.
+
+sales@allmach.com.au  27
+SUPPORTING PRESSFIT INFORMATION
+
+Q: What is the difference between an "open circuit" and a "closed circuit" system?
+A "closed circuit" system is entirely free of air. Any system that does not meet this criterion is
+considered an "open circuit."
+
+Q: What is the difference between a "dry" and a "wet" sprinkler firefighting system?
+· Wet sprinkler systems: Pipes are filled with pressurised water. When a sprinkler activates due to
+
+  high heat, the thermosensitive element breaks, allowing water to flow immediately onto the flames.
+· Dry sprinkler systems: Pipes are filled with pressurised air instead of water, making them suitable
+
+  for environments where water could freeze. A dry valve, located in a heated area, prevents water
+  from entering the pipes until a fire activates the sprinklers, releasing air and reducing pressure,
+  which opens the valve and allows water to flow. dispensed through the open sprinklers.
+
+Q: Can glycols be used in Unipress Pressfit Systems?
+Yes, antifreeze products like ethylene glycol can be used if they are high-quality and meet system
+requirements. The maximum concentration allowed is 50%. Users must verify product characteristics
+to avoid potential damage.These antifreeze products may reach a maximum concentration of 50%.
+
+Q: Can different materials be used in the same system?
+Yes, stainless steel can be used in contact with non-ferrous metals without issues. However, direct
+contact with carbon steel should be avoided to prevent bimetallic corrosion. (Also see page 16)
+
+Q: Are stainless steel systems for drinking water subject to corrosion over time?
+Stainless steel has excellent corrosion resistance. Localised corrosion may occur only in highly
+aggressive environments, which are outside normal conditions.
+
+Q: Are stainless steel systems for other applications subject to corrosion over time?
+While stainless steel is highly resistant, extreme conditions (e.g., high chlorine or salt concentrations,
+marine environments, or elevated temperatures) may lead to normal decay over time.
+
+Q: Can a superficial incision on stainless steel pipes or fittings cause corrosion?
+Yes, the severity depends on the depth and width of the incision and the material causing it. Deposits
+of ferrous material in the incision pose the highest risk. material that caused it. The worst case lies in a
+deposit of ferrous material on the incision.
+
+28  www.allmach.com.au
+                 SUPPORTING PRESSFIT INFORMATION
+
+Q: What checks must be carried out before commissioning the system?
+A visual inspection and a seal test must be performed, in compliance with local regulations, to ensure
+suitable carrying capacity and seal integrity. The test method and result must be documented in a
+report (forms are on pages 27 ­ 32). The choice of the test method depends on the type of installation,
+the fluid selected as testing with, and the progress over time of the building works as well as the
+requirements related to hygiene and corrosion.
+
+Q: What material should be used for solar systems?
+Stainless steel pressfittings are recommended for their high corrosion resistance and material quality.
+For O Rings:
+
+· Black EPDM O Rings: suitable for continuous temperatures up to 120°C and tolerates steam.
+· Green FKM O Rings: suitable for continuous temperatures up to 180°C but does not tolerate steam.
+
+Q: What materials are suitable for compressed air systems?
+Compressed air systems vary widely. The material choice depends on installation requirements. When
+oil is present, consider using a dryer or oil separator. If residual oil levels are high ( 5 mg/m³), replace
+the black EPDM O Ring with a red FKM O Ring (Viton) for better resistance to oils and greases. The
+Unipress Pressfit System can handle operating pressures up to 16 bar.
+
+Q: What is the difference between synthetic rubber FKM and FPM?
+There is no difference; FKM is the English designation, and FPM is the German equivalent.
+
+Q: How long can a Unipress Pressfit System last?
+When installed correctly with approved pipes, and proper pressing tools, and by following this guide,
+a Unipress Pressfit System is expected to last at least 25 years. However, this indication does not
+constitute a legal guarantee.
+
+sales@allmach.com.au  29
+SUPPORTING PRESSFIT INFORMATION
+
+RESOURCES
+
+                     TEST REPORT WITH WATER
+                 FOR DRINKING WATER SYSTEMS
+
+SYSTEM:  _____________________________________________________________________________________
+
+CUSTOMER: _____________________________________________________________________________________
+
+PERFORMER: _____________________________________________________________________________________
+
+FOLLOWING THE TEST IT IS HEREBY DECLARED THAT:
+
+     The entire system was visually checked to make sure that all the connections have
+     been made in accordance with the best working standards.
+     The filling water is filtered and does not contain particles  150 m.
+     The pipework has been completely aired out.
+     The operating pressure equals 10 bar.
+
+         · Water temperature = _____ °C
+         · Room temperature = _____ °C
+         · Temperature difference T = _____ °C (must be  10 °C)
+
+Preliminary test                           Main test
+
+Test Pressure = _____ bar                  Test pressure = _____ bar
+(must be  6 bar)                           (must be = 11 bar)
+
+Duration of the test = _____ minutes       Duration of the test = _____ minutes
+(must be  15 minutes)                      (must be  30 minutes)
+
+   The ducts are watertight (p = 0)           The ducts are watertight (p = 0)
+
+Place _______________________________      Signature of the customer or representative:
+Date _______________________________       _______________________________
+                                           Signature of the performer or representative:
+                                           _______________________________
+
+                                       30    www.allmach.com.au
+           SUPPORTING PRESSFIT INFORMATION
+
+TEST REPORT WITH AIR OR INERT GAS FOR
+DRINKING WATER AND HEATING SYSTEMS
+
+SYSTEM:  _____________________________________________________________________________________
+
+CUSTOMER: _____________________________________________________________________________________
+
+PERFORMER 1:_____________________________________________________________________________________
+
+PERFORMER 2:_____________________________________________________________________________________
+
+FOLLOWING THE TEST IT IS HEREBY DECLARED THAT:
+
+The entire system was visually checked to make sure that all the connections have
+been made in accordance with the best working standards.
+
+The system was tested internally in n. ______ sections (each test section must be  100
+
+litres / 0.1 m3).
+
+· Test aeriform fluid used:            air nitrogen               ______________________
+
+· Aeriform fluid temperature =         _____ °C
+
+· Room temperature =                   _____ °C
+
+· Temperature difference T =           _____ °C (must be  10 °C)
+
+Preliminary test                                              Main test
+
+Test Pressure = _____ bar                                     Test pressure = _____ bar
+(must be = 150 bar)                                           (must be  3 bar for DN  50 and  1 bar
+                                                              for DN > 50)
+Duration of the test = _____ minutes
+(must be  120 minutes)                                        Duration of the test = _____ minutes
+                                                              (must be  30 minutes)
+   The ducts are watertight (p = 0)
+                                                                  The ducts are watertight (p = 0)
+
+                                                     Signature of the customer or representative:
+
+Place _______________________________                _______________________________
+Date _______________________________
+                                                     Signature of the performer or representative:
+
+                                                     _______________________________
+
+sales@allmach.com.au                             31
+SUPPORTING PRESSFIT INFORMATION
+
+                  TEST REPORT WITH WATER
+                     FOR HEATING SYSTEMS
+
+SYSTEM:  _____________________________________________________________________________________
+
+CUSTOMER: _____________________________________________________________________________________
+
+PERFORMER: _____________________________________________________________________________________
+
+FOLLOWING THE TEST IT IS HEREBY DECLARED THAT:
+
+     The entire system was visually checked to make sure that all the connections have
+     been made in accordance with the best working standards.
+     The pipework has been completely aired out.
+     The operating pressure equals 10 bar.
+
+         · Water temperature = _____ °C
+         · Room temperature = _____ °C
+         · Temperature difference T = _____ °C (must be  10 °C)
+
+Preliminary test                           Pressure test in temperature (to be
+                                           carried out immediately afterwards)
+Operating Pressure = _____ bar
+
+Test pressure =   _____ bar                Max operating Tempreture = _____ ºC
+
+(Operating pressure x 1.3)                 Test pressure =             ____bar
+                                           (Operating pressuse x 1.3)
+Duration of the test = _____ minutes
+(must be  15 minutes)                      Duration of the test = _____ minutes
+                                           (must be  30 minutes)
+
+The ducts are watertight (p = 0)           The ducts are watertight (p = 0)
+
+Place _______________________________      Signature of the customer or representative:
+Date _______________________________       _______________________________
+                                           Signature of the performer or representative:
+                                           _______________________________
+
+                                       32                              www.allmach.com.au
+                      SUPPORTING PRESSFIT INFORMATION
+
+SYSTEM:                    TEST REPORT WITH AIR OR
+                         INERT GAS FOR GAS SYSTEMS
+
+                      _____________________________________________________________________________________
+
+CUSTOMER: _____________________________________________________________________________________
+
+PERFORMER 1:_____________________________________________________________________________________
+
+PERFORMER 2:_____________________________________________________________________________________
+
+FOLLOWING THE TEST IT IS HEREBY DECLARED THAT:
+
+The entire system was visually checked to make sure that all the connections have
+been made in accordance with the best working standards.
+
+· Test aeriform fluid used:            air nitrogen                 ______________________
+
+· Volume dell'impianto =            _____ liters
+
+· Operating pressure = _____ bar
+
+System with operating pressure up to 100 mbar
+
+Load test                                          Seal test
+
+Test pressure =         _____ bar                  Test pressure =         _____ bar
+(must be = 1 bar)
+                                                   (must be = 150 mbar)
+
+Stabilization time = _____ minutes                 Stabilization time = _____ minutes
+
+Duration of the test =   _____minutes              Duration of the test =  _____minutes
+
+The ducts are watertight (p = 0)                   The ducts are watertight (p = 0)
+
+The system has been connected to the               The system has been connected to the
+network gas                                        network gas
+
+System with operating pressure up to 100 mbar
+  Combinated load and seal test
+
+Test pressure =         _____ bar                  Place _______________________________
+(must be = 3 bar)                                  Date _______________________________
+                                                   Signature of the customer or representative:
+Stabilization time = _____ minutes
+(must be = 180 minutes)                            _______________________________
+                                                   Signature of the performer or representative:
+Duration of the test =   _____
+minutes
+(must be = 120 minutes)
+
+The ducts are watertight (p = 0)                   _______________________________
+
+sales@allmach.com.au                           33
+SUPPORTING PRESSFIT INFORMATION
+
+           TEST REPORT WITH WATER FOR WET
+            SPRINKLER FIRE FIGHTING SYSTEM
+
+SYSTEM:    _____________________________________________________________________________________
+
+CUSTOMER: _____________________________________________________________________________________
+
+PERFORMER: _____________________________________________________________________________________
+
+FOLLOWING THE TEST IT IS HEREBY DECLARED THAT:
+
+   The entire system was visually checked to make sure that all the connections have
+   been made in accordance with the best working standards.
+   The pipework has been completely aired out.
+
+         · Water temperature = _____ °C
+         · Room temperature = _____ °C
+         · Temperature difference T = _____ °C (must be  10 °C)
+
+Seal test
+
+Max. operating pressure = _____ bar
+
+Test pressure =            _____ bar
+
+(the higher between 15 bar and max.
+
+operating pressure x 1,5)
+
+Duration of the test =     _____minutes
+
+(must be  120 minutes)
+
+The ducts are watertight (p = 0)
+
+Place _______________________________        Signature of the customer or representative:
+Date _______________________________         _______________________________
+                                             Signature of the performer or representative:
+                                             _______________________________
+
+                                         34  www.allmach.com.au
+                      SUPPORTING PRESSFIT INFORMATION
+
+            TEST REPORT WITH AIR FOR DRY
+           SPRINKLER FIRE FIGHTING SYSTEM
+
+SYSTEM:               _____________________________________________________________________________________
+
+CUSTOMER: _____________________________________________________________________________________
+
+PERFORMER: _____________________________________________________________________________________
+
+FOLLOWING THE TEST IT IS HEREBY DECLARED THAT:
+   The entire system was visually checked to make sure that all the connections have
+   been made in accordance with the best working standards.
+
+· Water temperature = _____ °C
+· Room temperature = _____ °C
+· Temperature difference T = _____ °C (must be  10 °C)
+
+Seal test
+
+Test pressure =                 _____ bar
+(must be  2,5 bar)
+
+Duration of the test =  _____
+minutes
+(must be  24 hours)
+
+The pressure loss is  0,15 bar
+
+Place _______________________________          Signature of the customer or representative:
+Date _______________________________           _______________________________
+                                               Signature of the performer or representative:
+                                               _______________________________
+
+sales@allmach.com.au                       35
+NOTES
+
+Disclaimer: Information in this publication is considered correct at the time of publishing. Allmach/Unipress accepts no responsibility for the way in which
+this information is used, or for the results of any actions taken on the basis of information provided. Allmach/Unipress takes no responsibility or liability for any
+expenses, loss, damages, injury or costs you might incur as a result of the information being inaccurate or incomplete in any way, and for any reason. Allmach/Unipress
+reserves the right to update data at any time without notification.
+
+See our Terms of Trade at: https://www.allmach.com.au/terms-of-trade
+
+       36  www.allmach.com.au
+                          NOTES
+
+Disclaimer: Information in this publication is considered correct at the time of publishing. Allmach/Unipress accepts no responsibility for the way in which
+this information is used, or for the results of any actions taken on the basis of information provided. Allmach/Unipress takes no responsibility or liability for any
+expenses, loss, damages, injury or costs you might incur as a result of the information being inaccurate or incomplete in any way, and for any reason. Allmach/Unipress
+reserves the right to update data at any time without notification.
+
+See our Terms of Trade at: https://www.allmach.com.au/terms-of-trade
+
+sales@allmach.com.au  37
+                                          NSW
+                                          UNIT 1/ 1 SECOMBE PLACE
+                                          MOOREBANK
+                                          NSW 2170
+
+                                          QLD
+                                          5 MAGNESIUM STREET
+                                          NARANGBA
+                                          QLD 4504
+
+                                          VIC
+                                          UNIT 2
+                                          26 PATCH CIRCUIT
+                                          LAVERTON NORTH
+                                          VIC 3026
+POSTAL ADDRESS:
+PO BOX 300 SUTHERLAND NSW 1499
+allmach.com.au
+
+1300 625 562
+sales@allmach.com.au
+
+                  @AllmachPipingSystems
+

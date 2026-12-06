@@ -1,0 +1,9841 @@
+Victaulic® Stainless Steel OGS Fittings
+17.16
+1.0 PRODUCT DESCRIPTION Available Sizes · ¾ ­ 12"/DN20 ­ DN300 Maximum Working Pressure · Fitting pressure ratings are equivalent to the pressure ratings of the coupling used to install them. Coupling
+pressure ratings are pipe wall thickness dependent. Function · Connects pipe sections, provides change in direction, and adapts sizes or components. All fittings are supplied with Victaulic Original Groove System (OGS) grooves. Fittings are exclusively for use with Victaulic couplings, valves, accessories and pipe which feature ends containing the Victaulic OGS groove profile Codes and requirements · Support hanger spacing correspond to ASME B31.1 Power Piping Code and ASME B31.9 Building Services
+Piping Code Available Fitting Wall Thicknesses · Schedule 10S Fittings: See Sections 3.0 and 4.0 · Schedule 40S Fittings: See Sections 3.1 and 4.1
+NOTE · Schedule 40S Fittings are designated with H
+2.0CERTIFICATION/LISTINGS
+NOTES · See Victaulic submittal publication 10.01 for details · See Victaulic submittal publication 02.06 for potable water approvals if applicable.
+
+ALWAYS REFER TO ANY NOTIFICATIONS AT THE END OF THIS DOCUMENT REGARDING PRODUCT INSTALLATION, MAINTENANCE OR SUPPORT.
+
+victaulic.com
+17.16 2810 Rev V Updated 03/2025
+
+© 2025 Victaulic Company. All rights reserved.
+1
+
+victaulic.com
+3.0 MATERIAL SPECIFICATIONS
+Schedule 10S Material Specifications: Note: Fittings are optionally available in Schedule 5S for 3 ­ 12"/80 - 300mm.
+Elbows: · Standard: Schedule 10S, Type 304L or 316L stainless steel roll grooved from material conforming to A 403/A
+403M, or pipe conforming to ASTM A 312/A 312M, or sheet conforming to ASTM A 240/A 240M. · Optional: 1 ­ 2½"/DN25 ­ 65 mm and 76.1 mm 90° and 45° Elbows available in Schedule 10S, Grade CF8M
+(Type 316 stainless steel) conforming to ASTM A 351/A 351M, A 743/A 743M and A 774/A 744M.
+Tees & Reducing Tees: · Standard: Schedule 10S, Type 304L or 316L stainless steel roll grooved from material conforming to A 403/A
+403M, or pipe conforming to ASTM A 312/A 312M, or sheet conforming to ASTM A 240/A 240M. · Optional: 1½ ­ 2½"/DN40 ­ 65 mm and 76.1mm Tees available in Schedule 10S, Grade CF8M (Type 316
+stainless steel) conforming to ASTM A 351/A 351M, A 743/A 743M and A 774/A 744M.
+Laterals, True Wyes, Crosses: · Standard: Schedule 10S, Type 304L or 316L stainless steel roll grooved from material conforming to A 403/A
+403M, or pipe conforming to ASTM A 312/A 312M, or sheet conforming to ASTM A 240/A 240M.
+Adapter Nipples: · Standard: Schedule 10S, Type 304L or 316L stainless steel roll grooved from material conforming to A 403/A
+403M, or pipe conforming to ASTM A 312/A 312M, or sheet conforming to ASTM A 240/A 240M.
+Concentric Reducers: · Standard: 1½ x ¾ ­ 2½" x 2"/DN40 x DN20 ­ 65 mm x DN50 and 76.1 x 60.3 mm Schedule 10S, Grade CF8M
+(Type 316 stainless steel) conforming to ASTM A 351/A 351M, A 743/A 743M and A 774/A 744M. · Standard: 3 x 1 ­ 12 x 10"/DN80 x DN25 ­ DN300 x DN250 Schedule 10S, Type 304L or 316L stainless steel
+roll grooved from material conforming to A 403/A 403M, or pipe conforming to ASTM A 312/A 312M, or sheet conforming to ASTM A 240/A 240M.
+Eccentric Reducers: · Standard: Schedule 10S, Type 304L or 316L stainless steel roll grooved from material conforming to A 403/A
+403M, or pipe conforming to ASTM A 312/A 312M, or sheet conforming to ASTM A 240/A 240M.
+Caps: · Standard: For use with Schedule 10S pipe, Schedule 10S, Grade CF8M (Type 316 stainless steel) conforming to
+ASTM A 351/A 351M, A 743/A 743M and A 774/A 744M.
+
+17.16 2810 Rev V Updated 03/2025
+victaulic.com
+
+© 2025 Victaulic Company. All rights reserved.
+2
+
+victaulic.com
+3.1 MATERIAL SPECIFICATIONS
+Schedule 40S Material Specifications: Note: All fittings in this section are segmentally welded stainless steel unless otherwise noted
+Elbows: · Standard: Schedule 40S, Type 304L or 316L stainless steel roll or cut grooved from material conforming to A
+403/A 403M, or pipe conforming to ASTM A 312/A 312M, or sheet conforming to ASTM A 240/A 240M. · Optional: 2 ­ 3"/DN40 ­ DN80 90° and 45° Elbows available in Schedule 40S, Grade CF8M (Type 316 stainless
+steel) conforming to ASTM A 351/A 351M, A 743/A 743M and A 774/A 744M
+Tees & Reducing Tees: · Standard: Schedule 40S, Type 304L or 316L stainless steel roll or cut grooved from material conforming to A
+403/A 403M, or pipe conforming to ASTM A 312/A 312M, or sheet conforming to ASTM A 240/A 240M. · Optional: 2 ­ 3"/DN40 ­ DN80 Tees & 3 x 2½"/DN80 x 65 mm Reducing Tees available in Schedule 40S, Grade
+CF8M (Type 316 stainless steel) conforming to ASTM A 351/A 351M, A 743/A 743M and A 774/A 744M
+Laterals, True Wyes, Crosses: · Standard: Schedule 40S, Type 304L or 316L stainless steel roll or cut grooved from material conforming to A
+403/A 403M, or pipe conforming to ASTM A 312/A 312M, or sheet conforming to ASTM A 240/A 240M.
+Adapter Nipples: · Standard: Schedule 40S, Type 304L or 316L stainless steel roll or cut grooved from material conforming to A
+403/A 403M, or pipe conforming to ASTM A 312/A 312M, or sheet conforming to ASTM A 240/A 240M.
+Concentric & Eccentric Reducers: · Standard: Schedule 40S, Type 304L or 316L stainless steel roll or cut grooved from material conforming to A
+403/A 403M, or pipe conforming to ASTM A 312/A 312M, or sheet conforming to ASTM A 240/A 240M.
+Caps: · Standard: For use with Schedule 40S pipe, Schedule 40S, Type 304L or 316L stainless steel roll or cut grooved
+from material conforming to A 403/A 403M, or pipe conforming to ASTM A 312/A 312M, or sheet conforming to ASTM A 240/A 240M.
+
+17.16 2810 Rev V Updated 03/2025
+victaulic.com
+
+© 2025 Victaulic Company. All rights reserved.
+3
+
+victaulic.com
+4.0DIMENSIONS Elbows No. 410 SS 90° Long Radius Elbow No. 411 SS 45° Elbow
+
+Size
+
+Nominal
+
+Actual Outside Diameter
+
+inches DN
+
+inches mm
+
+3/4 DN20
+
+1.050 26.9
+
+1 DN25
+
+1.315 33.7
+
+11/4 DN32
+
+1.660 42.4
+
+11/2 DN40
+2 DN50
+
+1.900 48.3 2.375 60.3
+
+21/2
+
+2.875
+
+73.0
+
+DN65
+
+3.000 76.1
+
+3 DN80
+
+3.500 88.9
+
+31/2 DN90
+4 DN100
+
+4.000 101.6 4.500 114.3
+
+DN125
+
+5.500 139.7
+
+5
+
+5.563
+
+141.3
+
+6.500 165.1
+
+6 DN150 200A
+
+6.625 168.3 216.3
+
+8 DN200 250A
+
+8.625 219.1 267.4
+
+10 DN250 300A
+
+10.750 273.0 318.5
+
+12 DN300
+
+12.750 323.9
+
+No. 410 90° Elbow
+
+C to E
+
+Approx. Weight Each
+
+inches
+
+lbs
+
+mm
+
+kg
+
+­
+
+­
+
+2.88
+
+0.7
+
+73
+
+0.3
+
+3.13
+
+1.0
+
+79
+
+0.5
+
+3.50
+
+1.4
+
+89
+
+0.6
+
+4.50
+
+2.2
+
+114
+
+1.0
+
+5.00
+
+3.3
+
+127
+
+1.5
+
+3.75
+
+2.1
+
+95
+
+1.0
+
+4.50
+
+2.6
+
+114
+
+1.2
+
+­
+
+­
+
+6.00
+
+4.7
+
+152
+
+2.1
+
+7.50
+
+7.8
+
+191
+
+3.5
+
+­
+
+­
+
+9.00
+
+11.0
+
+229
+
+5.0
+
+9.00
+
+11.0
+
+229
+
+5.0
+
+12.00
+
+20.7
+
+305
+
+9.4
+
+12.00
+
+21.2
+
+305
+
+9.6
+
+15.00
+
+35.7
+
+381
+
+16.2
+
+15.00
+
+36.6
+
+381
+
+16.6
+
+18.00
+
+54.2
+
+457
+
+24.6
+
+18.00
+
+56.9
+
+457
+
+25.8
+
+C to E
+
+C to E
+
+No. 410 SS
+
+No. 410 (SWS) 90° Elbow
+
+C to E
+
+Approx. Weight Each
+
+inches
+
+lbs
+
+mm
+
+kg
+
+2.50
+
+0.6
+
+64
+
+0.3
+
+2.88
+
+0.8
+
+73
+
+0.4
+
+3.25
+
+­
+
+83
+
+­
+
+3.63
+
+1.4
+
+92
+
+0.6
+
+4.38
+
+1.6
+
+111
+
+0.7
+
+5.13
+
+4.0
+
+130
+
+1.8
+
+­
+
+­
+
+5.88
+
+5.5
+
+149
+
+2.5
+
+6.63
+
+4.7
+
+168
+
+2.1
+
+7.50
+
+9.0
+
+191
+
+4.1
+
+­
+
+­
+
+9.25
+
+15.4
+
+235
+
+7.0
+
+­
+
+­
+
+10.75
+
+15.0
+
+273
+
+6.8
+
+­
+
+­
+
+14.25
+
+21.2
+
+362
+
+9.6
+
+­
+
+­
+
+17.25 438
+
+­
+
+­
+
+­
+
+20.50
+
+56.9
+
+521
+
+25.8
+
+C to E
+
+C to E
+
+No. 411 SS
+
+No. 411 45° Elbow
+
+C to E
+
+Approx. Weight Each
+
+inches
+
+lbs
+
+mm
+
+kg
+
+­
+
+­
+
+2.00
+
+0.6
+
+51
+
+0.3
+
+2.00
+
+0.8
+
+51
+
+0.4
+
+2.25
+
+1.0
+
+57
+
+0.5
+
+2.75
+
+1.6
+
+70
+
+0.7
+
+2.75
+
+2.2
+
+70
+
+1.0
+
+2.25
+
+2.1
+
+57
+
+0.9
+
+2.00
+
+1.3
+
+51
+
+0.6
+
+­
+
+­
+
+2.50
+
+2.3
+
+64
+
+1.0
+
+3.13
+
+2.3
+
+79
+
+1.0
+
+­
+
+­
+
+3.75
+
+5.3
+
+95
+
+2.4
+
+3.75
+
+5.5
+
+95
+
+2.5
+
+5.00
+
+9.7
+
+127
+
+4.4
+
+5.00
+
+11.0
+
+127
+
+5.0
+
+6.25
+
+17.7
+
+159
+
+8.0
+
+6.25
+
+18.5
+
+159
+
+8.4
+
+7.50
+
+21.1
+
+191
+
+9.6
+
+7.50
+
+28.4
+
+191
+
+12.9
+
+No. 411 (SWS) 45° Elbow
+
+C to E
+
+Approx. Weight Each
+
+inches
+
+lbs
+
+mm
+
+kg
+
+1.75 44
+
+­
+
+2.25
+
+0.8
+
+57
+
+0.3
+
+2.38 60
+
+­
+
+2.50 64
+
+­
+
+2.75
+
+1.3
+
+70
+
+0.6
+
+3.13
+
+3.1
+
+79
+
+1.4
+
+­
+
+­
+
+3.38
+
+1.3
+
+86
+
+0.6
+
+3.63 92
+
+­
+
+4.00
+
+5.5
+
+102
+
+2.5
+
+­
+
+­
+
+4.88
+
+6.4
+
+124
+
+2.9
+
+­
+
+­
+
+5.50 140
+
+­
+
+­
+
+­
+
+7.25 184
+
+­
+
+­
+
+­
+
+8.50 216
+
+­
+
+­
+
+­
+
+10.00 254
+
+­
+
+17.16 2810 Rev V Updated 03/2025
+victaulic.com
+
+© 2025 Victaulic Company. All rights reserved.
+4
+
+victaulic.com
+4.0 DIMENSIONS (CONTINUED) Elbows No 410-DR 90° Elbow
+
+Size
+
+Nominal
+
+Actual Outside Diameter
+
+inches DN
+
+inches mm
+
+2 DN50
+
+2.375 60.3
+
+21/2
+
+2.875
+
+73.0
+
+3 DN80
+4 DN100
+
+3.500 88.9 4.500 114.3
+
+6 DN150
+
+6.625 168.3
+
+C to E inches
+mm
+4.38 111 5.13 130 5.88 149 7.50 191 10.75 273
+
+C to E
+C to E
+
+H
+
+1" NPT
+
+G
+
+Drain Tap
+
+B
+
+No. 410-DR
+
+No. 410-DR 90° Elbow
+
+B inches
+mm
+1.63 41 1.63 41 1.63 41 1.63 41 1.63 41
+
+G inches
+mm
+2.75 70 2.75 70 2.75 70 2.75 70 2.75 70
+
+H inches
+mm
+1.88 48 2.13 54 2.50 64 3.63 92 4.63 117
+
+Approx. Weight Each
+lb kg
+2.0 0.9 2.9 1.3 3.8 1.7 6.4 2.9 13.5 6.1
+
+17.16 2810 Rev V Updated 03/2025
+victaulic.com
+
+© 2025 Victaulic Company. All rights reserved.
+5
+
+victaulic.com
+4.0 DIMENSIONS (CONTINUED) Elbows No. 412 SS 22½° Elbow No. 413 SS 11¼° Elbow
+
+Size
+
+Nominal
+
+Actual Outside Diameter
+
+inches DN
+
+inches mm
+
+3/4 DN20
+1 DN25 11/4 DN32 11/2 DN40
+2 DN50 21/2
+DN65 3
+DN80 31/2 DN90 4 DN100
+DN125 5
+6 DN150
+8 DN200
+10 DN250
+12 DN300
+
+1.050 26.9 1.315 33.7 1.660 42.4 1.900 48.3 2.375 60.3 2.875 73.0 3.000 76.1 3.500 88.9 4.000 101.6 4.500 114.3 5.500 139.7 5.563 141.3 6.625 168.3 8.625 219.1 10.750 273.0 12.750 323.9
+
+C to E
+
+C to E
+
+No. 412 SS
+
+C to E
+inches mm
+1.63 41 1.63 41 1.75 44 1.75 44 1.88 48 2.00 51
+
+No.412 (SWS) 221/2° Elbow
+
+Approx. Weight Each
+lbs kg
+0.5 0.2 0.5 0.2 0.6 0.3 0.9 0.4 1.0 0.5 1.4 0.6
+
+­
+
+­
+
+2.25
+
+1.7
+
+57
+
+0.8
+
+2.50 64
+
+­
+
+2.88
+
+2.8
+
+73
+
+1.3
+
+2.88
+
+3.3
+
+73
+
+1.5
+
+2.88
+
+3.8
+
+73
+
+1.7
+
+3.13
+
+5.8
+
+79
+
+2.6
+
+3.88
+
+9.2
+
+98
+
+4.2
+
+4.38
+
+13.6
+
+111
+
+6.2
+
+4.88
+
+19.2
+
+124
+
+8.7
+
+C to E
+
+C to E
+
+No. 413 SS
+
+C to E
+inches mm
+1.38 35 1.38 35 1.38 35 1.38 35 1.38 35 1.50 38 1.50 38 1.50 38 1.75 44 1.75 44
+
+No.413 (SWS) 111/4° Elbow
+
+Weight Approx. (Each)
+lbs kg
+0.2 0.1 0.2 0.1 0.4 0.2 0.4 0.2 0.7 0.3 0.7 0.3 1.3 0.6 1.2 0.5
+
+­
+
+1.7 0.8
+
+­
+
+­
+
+2.00 51
+
+­
+
+2.00
+
+3.4
+
+51
+
+1.5
+
+2.00
+
+4.6
+
+51
+
+2.1
+
+2.13
+
+5.3
+
+54
+
+2.4
+
+2.25
+
+14.1
+
+57
+
+6.4
+
+17.16 2810 Rev V Updated 03/2025
+victaulic.com
+
+© 2025 Victaulic Company. All rights reserved.
+6
+
+victaulic.com 4.0 DIMENSIONS (CONTINUED) Tees No. 420 SS
+
+Size
+
+Nominal
+
+Actual Outside Diameter
+
+inches DN
+
+inches mm
+
+1 DN25
+
+1.315 33.7
+
+11/4 DN32
+
+1.660 42.4
+
+11/2 DN40
+
+1.900 48.3
+
+2 DN50
+
+2.375 60.3
+
+21/2
+
+2.875
+
+73.0
+
+DN65
+
+3.000 76.1
+
+3 DN80
+
+3.500 88.9
+
+31/2 DN90
+
+4.000 101.6
+
+4 DN100
+
+4.500 114.3
+
+DN125
+
+5.500 139.7
+
+5
+
+5.563
+
+141.3
+
+6.500 165.1
+
+6 DN150
+
+6.625 168.3
+
+200A
+
+216.3
+
+8 DN200 250A
+
+8.625 219.1 267.4
+
+10 DN250 300A
+
+10.750 273.0 318.5
+
+12 DN300
+
+12.750 323.9
+
+C to E C to E
+
+C to E
+
+No. 420 SS
+
+C to E inches
+mm 2.25 57
+­
+3.38 86 2.75 70 3.13 79 3.75 95 3.75 95
+­
+4.50 114 5.25 133
+­
+5.88 149 5.88 149 7.75 197 7.75 197 8.88 225 8.88 225 10.38 264 10.38 264
+
+No. 420 Tee
+
+Approx. Weight Each
+lbs kg 1.1 0.5
+­
+2.2 1.0 2.4 1.1 3.1 1.4 4.5 2.0 3.1 1.4
+­
+4.9 2.2 7.9 3.6
+­
+11.2 5.1 11.7 5.3 20.3 9.2 20.4 9.3 33.9 15.4 34.4 15.6 48.4 22.0 52.4 23.8
+
+C to E
+
+C to E
+C to E
+No. 420 SS
+
+C to E
+inches mm
+2.25 57 3.13 79 3.38 86 3.25 83 3.75 95 3.75 95 4.25 108 4.63 117 5.00 127 5.25 133 5.50 140 5.88 149 6.50 165 7.75 197 7.75 197 8.88 225 8.88 225 10.38 264 10.00 254
+
+No. 420 (SWS)
+Tee
+
+Weight Approx. (Each)
+lbs kg 1.5 0.7 1.5 0.7 1.8 0.8 2.7 1.2 4.4 2.0
+­
+3.3 1.5
+­
+4.1 1.9 7.9 3.6 9.1 4.1
+­
+12.9 5.8 12.7 5.8 26.0 11.8 50.7 23.0 42.1 19.1
+­
+
+­
+
+17.16 2810 Rev V Updated 03/2025
+victaulic.com
+
+© 2025 Victaulic Company. All rights reserved.
+7
+
+victaulic.com
+4.0 DIMENSIONS (CONTINUED) Reducing Tees No. 425 SS
+
+C to E C to E
+
+C to E
+
+11/4 DN25 11/2 DN40
+2 DN50
+21/2
+DN65 3
+DN80
+
+Size
+
+Nominal
+
+inches DN
+
+x
+
+11/4 DN25
+
+x
+
+x
+
+11/2 DN40
+
+x
+
+x
+
+2 DN50
+
+x
+
+x 21/2 x
+
+x DN65 x
+
+x
+
+3 DN80
+
+x
+
+3/4 DN20
+1 DN25
+3/4 DN20
+1 DN25 11/4 DN32
+3/4 DN20
+1 DN25 11/4 DN32 11/2 DN40
+3/4 DN20
+1 DN25 11/4 DN32 11/2 DN40
+2 DN50
+2 DN50
+3/4 DN20
+1 DN25 11/4 DN32 11/2 DN40
+2 DN50 21/2
+
+1.660 42.4 1.900 48.3
+2.375 60.3
+2.875 73.0
+3.000 76.1 3.500 88.9
+
+DN65
+
+Actual Outside Diameter
+
+inches mm
+
+x
+
+1.660 42.4
+
+x
+
+x
+
+1.900 48.3
+
+x
+
+x
+
+2.375 60.3
+
+x
+
+x
+
+2.875 73.0
+
+x
+
+x
+
+3.000 76.1
+
+x
+
+x
+
+3.500 88.9
+
+x
+
+1.050 26.9 1.315 33.7 1.050 26.9 1.315 33.7 1.660 42.4 1.050 26.9 1.315 33.7 1.660 42.4 1.900 48.3 1.050 26.9 1.315 33.7 1.660 42.4 1.900 48.3 2.375 60.3 2.375 60.3 1.050 26.9 1.315 33.7 1.660 42.4 1.900 48.3 2.375 60.3 2.875 73.0 3.000 76.1
+
+No. 425 SS
+
+No. 425 Grooved Branch Reducing Tee
+
+C to E Run
+
+C to E Branch
+
+Approx. Weight Each
+
+inches
+
+inches
+
+lbs
+
+mm
+
+mm
+
+kg
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+2.75
+
+2.75
+
+2.1
+
+70
+
+70
+
+1.0
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+3.13
+
+3.13
+
+3.5
+
+79
+
+79
+
+1.6
+
+3.75
+
+3.75
+
+6.3
+
+95
+
+95
+
+2.9
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+3.25
+
+3.25
+
+4.1
+
+83
+
+83
+
+1.9
+
+3.75
+
+3.25
+
+4.3
+
+95
+
+83
+
+2.0
+
+3.75
+
+3.25
+
+3.1
+
+95
+
+83
+
+1.4
+
+3.75
+
+3.25
+
+3.1
+
+95
+
+83
+
+1.4
+
+C to E
+
+C to E
+
+C to E
+No. 425 SS
+
+No. 425 (SWS) Grooved Branch Reducing Tee
+
+C to E Run
+
+C to E Branch
+
+Approx. Weight Each
+
+inches
+
+inches
+
+lbs
+
+mm
+
+mm
+
+kg
+
+2.75
+
+2.75
+
+3.1
+
+70
+
+70
+
+1.4
+
+2.75
+
+2.75
+
+70
+
+70
+
+­
+
+2.75
+
+2.75
+
+1.5
+
+70
+
+70
+
+0.7
+
+2.75
+
+2.75
+
+1.5
+
+70
+
+70
+
+0.7
+
+2.75
+
+2.75
+
+1.5
+
+70
+
+70
+
+0.7
+
+3.25
+
+3.25
+
+2.7
+
+83
+
+83
+
+1.2
+
+3.25
+
+3.25
+
+2.3
+
+83
+
+83
+
+1.0
+
+3.25
+
+3.25
+
+2.3
+
+83
+
+83
+
+1.0
+
+2.75
+
+2.75
+
+2.4
+
+70
+
+70
+
+1.1
+
+3.75
+
+3.75
+
+2.8
+
+95
+
+95
+
+1.3
+
+3.75
+
+3.75
+
+3.0
+
+95
+
+95
+
+1.4
+
+3.75
+
+3.75
+
+3.5
+
+95
+
+95
+
+1.6
+
+3.75
+
+3.75
+
+4.4
+
+95
+
+95
+
+2.0
+
+3.13
+
+3.13
+
+4.0
+
+79
+
+79
+
+1.8
+
+3.75
+
+3.75
+
+95
+
+95
+
+­
+
+4.25
+
+4.25
+
+4.0
+
+108
+
+108
+
+1.8
+
+4.25
+
+4.25
+
+4.1
+
+108
+
+108
+
+1.9
+
+4.25
+
+4.25
+
+4.3
+
+108
+
+108
+
+2.0
+
+4.25
+
+4.25
+
+4.3
+
+108
+
+108
+
+2.0
+
+3.75
+
+3.25
+
+4.4
+
+95
+
+83
+
+2.0
+
+3.75
+
+3.25
+
+95
+
+83
+
+­
+
+3.75
+
+3.25
+
+95
+
+83
+
+­
+
+17.16 2810 Rev V Updated 03/2025
+victaulic.com
+
+© 2025 Victaulic Company. All rights reserved.
+8
+
+victaulic.com
+4.0 DIMENSIONS (CONTINUED) Reducing Tees No. 425 SS
+
+C to E C to E
+
+C to E
+
+Size
+
+31/2 DN90
+
+Nominal
+
+inches DN
+
+x
+
+31/2 DN90
+
+x
+
+11/2 DN40
+2 DN50 21/2
+
+4.000 101.6
+
+4 DN100
+
+x
+
+4 DN100
+
+x
+
+3 DN80
+1 DN25 11/4 DN32 11/2 DN40
+2 DN50
+
+4.500 114.3
+
+DN65 21/2
+
+DN125 5
+
+3
+
+DN80
+
+x DN125 x
+
+3 DN80
+
+4
+
+DN100
+
+x
+
+5
+
+x
+
+1 DN25
+
+11/2
+
+DN40
+
+2
+
+DN50
+
+21/2
+
+5.500 139.7
+5.563 141.3
+
+3
+
+DN80
+
+4
+
+DN100
+
+x
+
+3
+
+6.500
+
+DN80 165.1
+
+4
+
+DN100
+
+DN125
+
+Actual Outside Diameter
+
+inches mm
+
+x
+
+4.000 101.6
+
+x
+
+x
+
+4.500 114.3
+
+x
+
+x
+
+5.500 139.7
+
+x
+
+x
+
+5.563 141.3
+
+x
+
+x
+
+6.500 165.1
+
+x
+
+1.900 48.3 2.375 60.3 2.875 73.0 3.500 88.9 1.315 33.7 1.660 42.4 1.900 48.3 2.375 60.3 3.000 76.1 2.875 73.0 3.500 88.9 3.500 88.9 4.500 114.3 1.315 33.7 1.900 48.3 2.375 60.3 2.875 73.0 3.500 88.9 4.500 114.3
+3.500 88.9 4.500 114.3 5.500 139.7
+
+No. 425 SS
+
+No. 425 Grooved Branch Reducing Tee
+
+C to E Run
+
+C to E Branch
+
+Approx. Weight Each
+
+inches
+
+inches
+
+lbs
+
+mm
+
+mm
+
+kg
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+4.50
+
+3.88
+
+4.9
+
+114
+
+98
+
+2.2
+
+4.50
+
+3.88
+
+4.9
+
+114
+
+98
+
+2.2
+
+4.50
+
+3.88
+
+4.9
+
+114
+
+98
+
+2.2
+
+4.50
+
+3.88
+
+4.9
+
+114
+
+98
+
+2.2
+
+5.25
+
+4.38
+
+6.9
+
+133
+
+111
+
+3.1
+
+5.25
+
+4.63
+
+7.9
+
+133
+
+117
+
+3.6
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+5.88
+
+4.88
+
+9.5
+
+149
+
+124
+
+4.3
+
+5.88
+
+5.13
+
+9.5
+
+149
+
+130
+
+4.3
+
+5.88
+
+5.38
+
+10.4
+
+149
+
+137
+
+4.7
+
+C to E
+
+C to E
+
+C to E
+No. 425 SS
+
+No. 425 (SWS) Grooved Branch Reducing Tee
+
+C to E Run
+
+C to E Branch
+
+Approx. Weight Each
+
+inches
+
+inches
+
+lbs
+
+mm
+
+mm
+
+kg
+
+4.63
+
+4.63
+
+117
+
+117
+
+­
+
+4.63
+
+4.63
+
+117
+
+117
+
+­
+
+4.63
+
+4.63
+
+117
+
+117
+
+­
+
+4.63
+
+4.63
+
+117
+
+117
+
+­
+
+5.00
+
+5.00
+
+5.0
+
+127
+
+127
+
+2.3
+
+5.00
+
+5.00
+
+5.3
+
+127
+
+127
+
+2.4
+
+5.00
+
+5.00
+
+5.6
+
+127
+
+127
+
+2.5
+
+4.50
+
+3.88
+
+4.9
+
+114
+
+98
+
+2.2
+
+4.50
+
+3.88
+
+4.9
+
+114
+
+98
+
+2.2
+
+4.50
+
+3.88
+
+4.9
+
+114
+
+98
+
+2.2
+
+4.50
+
+3.88
+
+4.9
+
+114
+
+98
+
+2.2
+
+5.25
+
+4.38
+
+133
+
+111
+
+­
+
+5.25
+
+4.63
+
+12.1
+
+133
+
+117
+
+5.5
+
+5.50
+
+5.50
+
+10.6
+
+140
+
+140
+
+4.8
+
+5.50
+
+5.50
+
+140
+
+140
+
+­
+
+5.50
+
+5.50
+
+140
+
+140
+
+­
+
+5.50
+
+5.50
+
+140
+
+140
+
+­
+
+5.50
+
+5.50
+
+11.6
+
+140
+
+140
+
+5.3
+
+5.50
+
+5.50
+
+8.6
+
+140
+
+140
+
+3.9
+
+6.50
+
+6.50
+
+13.2
+
+165
+
+165
+
+6.0
+
+6.50
+
+6.50
+
+16.5
+
+165
+
+165
+
+7.5
+
+6.50
+
+6.50
+
+17.6
+
+165
+
+165
+
+8.0
+
+17.16 2810 Rev V Updated 03/2025
+victaulic.com
+
+© 2025 Victaulic Company. All rights reserved.
+9
+
+victaulic.com
+4.0 DIMENSIONS (CONTINUED) Reducing Tees No. 425 SS
+
+C to E C to E
+
+C to E
+
+6 DN150
+8 DN200
+
+Size
+
+Nominal
+
+inches DN
+
+x
+
+6 DN150
+
+x
+
+1
+11/2 DN40
+2 DN50 21/2
+
+6.625 168.3
+
+DN65 3
+DN80 4
+DN100
+
+DN125 5
+
+x
+
+x
+
+4 DN100
+
+8.515 216.3
+
+DN125
+
+x
+
+8 DN200
+
+x
+
+21/2
+
+3
+
+DN80
+
+4
+
+DN100
+
+8.625 219.1
+
+DN125 5
+
+6
+
+DN150
+
+x
+
+x DN125
+
+10.528 267.4
+
+Actual Outside Diameter
+
+inches mm
+
+x
+
+6.625 168.3
+
+x
+
+x
+
+8.515 216.3
+
+x
+
+x
+
+8.625 219.1
+
+x
+
+x
+
+10.528 267.4
+
+x
+
+1.315 33.7 1.900 48.3 2.375 60.3 2.875 73.0 3.000 76.1 3.500 88.9 4.500 114.3 5.500 139.7 5.563 141.3 4.500 114.3 5.500 139.7 6.500 165.1 2.875 73.0 3.500 88.9 4.500 114.3 5.500 139.7 5.563 141.3 6.625 168.3 5.500 139.7 6.500 165.1 8.515 216.3
+
+No. 425 SS
+
+No. 425 Grooved Branch Reducing Tee
+
+C to E Run
+
+C to E Branch
+
+Approx. Weight Each
+
+inches
+
+inches
+
+lbs
+
+mm
+
+mm
+
+kg
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+6.50
+
+5.50
+
+22.0
+
+165
+
+140
+
+10.0
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+5.88
+
+4.88
+
+8.8
+
+149
+
+124
+
+4.0
+
+5.88
+
+5.13
+
+9.5
+
+149
+
+130
+
+4.3
+
+5.88
+
+5.38
+
+149
+
+137
+
+­
+
+­
+
+­
+
+­
+
+7.75
+
+6.25
+
+18.1
+
+197
+
+159
+
+8.2
+
+7.75
+
+6.50
+
+17.6
+
+197
+
+165
+
+8.0
+
+7.75
+
+6.63
+
+18.3
+
+197
+
+168
+
+8.3
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+7.75
+
+6.25
+
+18.1
+
+197
+
+159
+
+8.2
+
+7.75
+
+6.50
+
+197
+
+165
+
+­
+
+­
+
+­
+
+­
+
+7.75
+
+6.63
+
+18.5
+
+197
+
+168
+
+8.4
+
+8.88
+
+7.75
+
+35.0
+
+225
+
+197
+
+15.9
+
+8.88
+
+7.75
+
+29.5
+
+225
+
+197
+
+13.4
+
+8.88
+
+8.63
+
+30.0
+
+225
+
+219
+
+13.6
+
+C to E
+
+C to E
+
+C to E
+No. 425 SS
+
+No. 425 (SWS) Grooved Branch Reducing Tee
+
+C to E Run
+
+C to E Branch
+
+Approx. Weight Each
+
+inches
+
+inches
+
+lbs
+
+mm
+
+mm
+
+kg
+
+6.50
+
+6.50
+
+13.2
+
+165
+
+165
+
+6.0
+
+6.50
+
+6.50
+
+12.8
+
+165
+
+165
+
+5.8
+
+6.50
+
+6.50
+
+22.0
+
+165
+
+165
+
+10.0
+
+6.50
+
+6.50
+
+12.1
+
+165
+
+165
+
+5.5
+
+6.50
+
+6.50
+
+13.2
+
+165
+
+165
+
+6.0
+
+6.50
+
+6.50
+
+22.4
+
+165
+
+165
+
+10.2
+
+6.50
+
+6.50
+
+22.8
+
+165
+
+165
+
+10.3
+
+6.50
+
+6.50
+
+165
+
+165
+
+­
+
+6.50
+
+6.50
+
+13.3
+
+165
+
+165
+
+6.0
+
+7.75
+
+7.75
+
+20.9
+
+197
+
+197
+
+9.5
+
+­
+
+­
+
+­
+
+7.75
+
+7.75
+
+24.3
+
+197
+
+197
+
+11.0
+
+7.75
+
+7.75
+
+35.0
+
+197
+
+197
+
+15.9
+
+7.75
+
+7.75
+
+39.3
+
+197
+
+197
+
+17.8
+
+7.75
+
+6.25
+
+17.6
+
+197
+
+159
+
+8.0
+
+7.75
+
+7.75
+
+21.5
+
+197
+
+197
+
+9.7
+
+7.75
+
+7.75
+
+20.3
+
+197
+
+197
+
+9.2
+
+7.75
+
+6.63
+
+20.3
+
+197
+
+168
+
+9.2
+
+8.50
+
+8.50
+
+28.7
+
+216
+
+216
+
+13.0
+
+­
+
+­
+
+­
+
+9.00
+
+9.00
+
+39.7
+
+229
+
+229
+
+18.0
+
+17.16 2810 Rev V Updated 03/2025
+victaulic.com
+
+© 2025 Victaulic Company. All rights reserved.
+10
+
+victaulic.com
+4.0 DIMENSIONS (CONTINUED) Reducing Tees No. 425 SS
+
+C to E C to E
+
+C to E
+
+No. 425 SS
+
+10 DN250
+12 DN300
+
+Size
+
+Nominal
+
+inches DN
+
+x
+
+10 DN250
+
+x
+
+3 DN80
+
+4
+
+DN100
+
+5
+
+10.750 273.0
+
+6
+
+DN150
+
+8
+
+DN200
+
+x
+
+x
+
+12.539 318.5
+
+x
+
+12 DN300
+
+x
+
+3 DN80
+
+6
+
+DN150
+
+8
+
+DN200
+
+10
+
+DN250
+
+12.750 323.9
+
+Actual Outside Diameter
+
+inches mm
+
+x
+
+10.750 273.0
+
+x
+
+x
+
+12.539 318.5
+
+x
+
+x
+
+12.750 323.9
+
+x
+
+3.500 88.9 4.500 114.3 5.563 141.3 6.625 168.3 8.625 219.1 6.500 165.1 8.515 216.3 10.528 267.4 3.500 88.9 6.625 168.3 8.625 219.1 10.750 273.0
+
+No. 425 Grooved Branch Reducing Tee
+
+C to E Run
+
+C to E Branch
+
+Approx. Weight Each
+
+inches
+
+inches
+
+lbs
+
+mm
+
+mm
+
+kg
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+8.88
+
+7.75
+
+28.2
+
+225
+
+197
+
+12.8
+
+8.88
+
+8.63
+
+31.3
+
+225
+
+219
+
+14.2
+
+10.38
+
+9.50
+
+45.0
+
+264
+
+241
+
+20.4
+
+10.38
+
+9.50
+
+39.6
+
+264
+
+241
+
+18.0
+
+10.38
+
+9.88
+
+44.0
+
+264
+
+251
+
+20.0
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+10.38
+
+9.50
+
+40.1
+
+264
+
+241
+
+18.2
+
+10.38
+
+9.88
+
+47.6
+
+264
+
+251
+
+21.6
+
+C to E
+
+C to E
+
+C to E
+No. 425 SS
+
+No. 425 (SWS) Grooved Branch Reducing Tee
+
+C to E Run
+
+C to E Branch
+
+Approx. Weight Each
+
+inches
+
+inches
+
+lbs
+
+mm
+
+mm
+
+kg
+
+9.00
+
+9.00
+
+29.0
+
+229
+
+229
+
+13.2
+
+9.00
+
+9.00
+
+63.0
+
+229
+
+229
+
+28.6
+
+9.00
+
+9.00
+
+229
+
+229
+
+­
+
+8.88
+
+7.75
+
+28.2
+
+225
+
+197
+
+12.8
+
+8.88
+
+8.63
+
+225
+
+219
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+10.00
+
+10.00
+
+42.2
+
+254
+
+254
+
+19.1
+
+10.00
+
+10.00
+
+50.7
+
+254
+
+254
+
+23.0
+
+10.38
+
+9.50
+
+52.9
+
+264
+
+241
+
+24.0
+
+10.38
+
+9.88
+
+264
+
+251
+
+­
+
+17.16 2810 Rev V Updated 03/2025
+victaulic.com
+
+© 2025 Victaulic Company. All rights reserved.
+11
+
+victaulic.com
+4.0 DIMENSIONS (CONTINUED)
+45º Laterals, True Wyes and Crosses No. 430 SS 45° Lateral No. 433 SS True Wye No. 435 SS Cross
+
+C to SE
+
+C to LE
+
+C to LE
+
+C to LE
+
+C to LE
+
+Size
+
+Nominal
+
+Actual Outside Diameter
+
+inches DN
+
+inches mm
+
+3/4 DN20
+
+1.050 26.9
+
+1 DN25 11/4 DN32
+
+1.315 33.7 1.660 42.4
+
+11/2 DN40
+
+1.900 48.3
+
+2 DN50
+
+2.375 60.3
+
+21/2
+
+2.875
+
+73.0
+
+3 DN80 31/2 DN90
+
+3.500 88.9 4.000 101.6
+
+4 DN100
+
+4.500 114.3
+
+5
+
+5.563
+
+141.3
+
+6 DN150
+
+6.625 168.3
+
+8 DN200
+10 DN250
+
+8.625 219.1 10.750 273.0
+
+12 DN300
+
+12.750 323.9
+
+C to LE
+inches mm
+4.50 114 5.00 127 5.75 146 6.25 159 7.00 178 7.75 197 8.50 216 10.00 254 10.50 267 12.50 318 14.00 356 18.00 457 20.50 521 23.00 584
+
+No. 430 SS
+No.430 (SWS) 45° Lateral
+C to SE inches
+mm 2.00 51 2.25 57 2.50 64 2.75 70 2.75 70 3.00 76 3.25 83 3.50 89 3.75 95 4.00 102 4.50 114 6.00 152 6.50 165 7.00 178
+
+Approx. Weight (Each)
+lbs kg
+0.8 0.4 1.4 0.6 1.9 0.9 2.6 1.2 3.3 1.5 5.3 2.4 6.5 2.9
+­
+11.2 5.1 24.8 11.2 20.9 9.5 33.1 15.0 47.5 21.5 79.2 35.9
+
+C to SE
+
+C to LE
+inches mm
+2.25 57 2.25 57 2.75 70 2.75 70 3.25 83 3.75 95 4.25 108 4.63 117 5.00 127 5.50 140 6.50 165 7.75 197 9.00 229 10.00 254
+
+No. 433 SS
+No.433 (SWS) True Wye
+C to SE inches
+mm 2.00 51 2.25 57 2.50 64 2.75 70 2.75 70 3.00 76 3.25 83 3.50 89 3.75 95 4.00 102 4.50 114 6.00 152 6.50 165 7.00 178
+
+Weight Approx. (Each)
+lbs kg 0.6 0.3 0.9 0.4 1.2 0.5 1.4 0.6 1.8 0.8 2.5 1.1 3.4 1.5
+­
+5.1 2.3
+­
+10.7 4.9 16.6 7.5 31.6 14.3 38.4 17.4
+
+C to E C to E C to E
+
+C to E
+
+No. 435 SS
+
+No.435 (SWS) Cross
+
+C to E
+
+Weight Approx. (Each)
+
+inches
+
+lbs
+
+mm
+
+kg
+
+2.25
+
+0.7
+
+57
+
+0.3
+
+2.25
+
+1.1
+
+57
+
+0.5
+
+2.75
+
+1.6
+
+70
+
+0.7
+
+2.75
+
+1.9
+
+70
+
+0.9
+
+3.25
+
+2.7
+
+83
+
+1.2
+
+3.75
+
+3.6
+
+95
+
+1.6
+
+4.25
+
+5.8
+
+108
+
+2.6
+
+4.63 117
+
+­
+
+5.00
+
+8.0
+
+127
+
+3.6
+
+5.50 140
+
+­
+
+6.50
+
+13.4
+
+165
+
+6.1
+
+7.75
+
+22.1
+
+197
+
+10.0
+
+9.00
+
+54.9
+
+229
+
+24.9
+
+10.00
+
+52.8
+
+254
+
+23.9
+
+17.16 2810 Rev V Updated 03/2025
+victaulic.com
+
+© 2025 Victaulic Company. All rights reserved.
+12
+
+victaulic.com
+4.0 DIMENSIONS (CONTINUED) Adapter Nipples No. 442 SS Grv. x Bev. No. 443 SS Grv. x Grv.
+E to E
+
+Size
+
+Nominal
+
+Actual Outside Diameter
+
+inches DN
+
+inches mm
+
+3/4 DN20
+1 DN25 11/4 DN32 11/2 DN40
+2 DN50 21/2
+3 DN80 31/2 DN90
+4 DN100
+DN125 5
+6 DN150
+8 DN200
+10 DN250
+12 DN300
+
+1.050 26.9 1.315 33.7 1.660 42.4 1.900 48.3 2.375 60.3 2.875 73.0 3.500 88.9 4.000 101.6 4.500 114.3 5.500 139.7 5.563 141.3 6.625 168.3 8.625 219.1 10.750 273.0 12.750 323.9
+
+No. 442 SS
+
+No.442 Adapter Nipple
+GRV X BEV
+
+E to E
+
+Approx. Weight Each)
+
+inches
+
+lbs
+
+mm
+
+kg
+
+3.00
+
+0.2
+
+76
+
+0.1
+
+3.00
+
+0.3
+
+76
+
+0.1
+
+4.00
+
+0.6
+
+102
+
+0.3
+
+4.00
+
+0.7
+
+102
+
+0.3
+
+4.00
+
+0.8
+
+102
+
+0.4
+
+4.00
+
+1.3
+
+102
+
+0.6
+
+4.00
+
+1.3
+
+102
+
+0.6
+
+4.00 102
+
+­
+
+6.00
+
+2.8
+
+152
+
+1.3
+
+6.00
+
+4.4
+
+152
+
+2.0
+
+6.00 152
+
+­
+
+6.00
+
+4.5
+
+152
+
+2.0
+
+6.00
+
+6.5
+
+152
+
+2.9
+
+8.00
+
+12.2
+
+203
+
+5.5
+
+8.00
+
+15.8
+
+203
+
+7.2
+
+E to E
+
+No. 443 SS
+
+No.443 Adapter Nipple
+GRV XGRV
+
+E to E
+
+Approx. Weight Each)
+
+inches
+
+lbs
+
+mm
+
+kg
+
+3.00
+
+0.2
+
+76
+
+0.1
+
+3.00
+
+0.3
+
+76
+
+0.1
+
+4.00
+
+0.6
+
+102
+
+0.3
+
+4.00
+
+0.7
+
+102
+
+0.3
+
+4.00
+
+0.8
+
+102
+
+0.4
+
+4.00
+
+1.3
+
+102
+
+0.6
+
+4.00
+
+1.3
+
+102
+
+0.6
+
+4.00 102
+
+­
+
+6.00
+
+2.8
+
+152
+
+1.3
+
+­
+
+­
+
+6.00 152
+
+­
+
+6.00
+
+4.5
+
+152
+
+2.0
+
+6.00
+
+6.5
+
+152
+
+2.9
+
+8.00
+
+12.2
+
+203
+
+5.5
+
+8.00
+
+15.8
+
+203
+
+7.2
+
+17.16 2810 Rev V Updated 03/2025
+victaulic.com
+
+© 2025 Victaulic Company. All rights reserved.
+13
+
+victaulic.com
+
+4.0 DIMENSIONS (CONTINUED) Concentric Reducers
+
+No. 450 SS No. 451 SS
+
+E to E
+
+E to E
+
+Size
+
+Nominal
+
+Actual Outside Diameter
+
+inches DN
+
+inches mm
+
+1 DN25
+
+x
+
+3/4 DN20
+
+11/4 DN32
+
+x
+
+3/4 DN20
+
+1
+
+DN25
+
+11/2 DN40
+
+x
+
+3/4 DN20
+
+1
+
+DN25
+
+11/4
+
+DN32
+
+2 DN50
+
+x
+
+3/4 DN20
+
+1
+
+DN25
+
+11/4
+
+DN32
+
+11/2
+
+DN40
+
+21/2
+
+x
+
+3/4 DN20
+
+1
+
+DN25
+
+11/4
+
+DN32
+
+11/2
+
+DN40
+
+2
+
+DN50
+
+DN65
+
+x
+
+2 DN50
+
+3 DN80
+
+x
+
+3/4 DN20
+
+1
+
+DN25
+
+11/4
+
+DN32
+
+11/2
+
+DN40
+
+2
+
+DN50
+
+21/2
+
+31/2 DN90
+
+DN65 3
+DN80
+
+1.315 33.7
+
+x
+
+1.050 26.9
+
+1.660 42.4
+
+x
+
+1.050 26.9
+
+1.315
+
+33.7
+
+1.900 48.3
+
+x
+
+1.050 26.9
+
+1.315
+
+33.7
+
+1.660
+
+42.4
+
+2.375 60.3
+
+x
+
+1.050 26.9
+
+1.315
+
+33.7
+
+1.660
+
+42.4
+
+1.900
+
+48.3
+
+2.875 73.0
+
+x
+
+1.050 26.9
+
+1.315
+
+33.7
+
+1.660
+
+42.4
+
+1.900
+
+48.3
+
+2.375
+
+60.3
+
+3.000 76.1
+
+x
+
+2.375 60.3
+
+3.500 88.9
+
+x
+
+1.050 26.9
+
+1.315
+
+33.7
+
+1.660
+
+42.4
+
+1.900
+
+48.3
+
+2.375
+
+60.3
+
+2.875
+
+73.0
+
+3.000
+
+76.1
+
+4.000
+
+3.500
+
+101.6
+
+88.9
+
+No. 450 SS
+
+No. 450 Concentric Reducer
+
+No. 450 (SWS) Concentric Reducer
+
+E to E
+
+Approx. Weight Each
+
+E to E
+
+Approx. Weight Each
+
+inches
+
+lbs
+
+inches
+
+lbs
+
+mm
+
+kg
+
+mm
+
+kg
+
+­
+
+­
+
+8.00 203
+
+­
+
+­
+
+­
+
+8.00 203
+
+­
+
+­
+
+­
+
+8.00 203
+
+­
+
+3.75
+
+1.3
+
+8.50
+
+95
+
+0.6
+
+216
+
+­
+
+3.75
+
+1.3
+
+8.50
+
+95
+
+0.6
+
+216
+
+­
+
+3.75
+
+1.5
+
+8.50
+
+95
+
+0.7
+
+216
+
+­
+
+3.75
+
+2.0
+
+9.00
+
+95
+
+0.9
+
+229
+
+­
+
+3.75
+
+2.1
+
+9.00
+
+4.0
+
+95
+
+1.0
+
+229
+
+1.8
+
+3.75
+
+2.8
+
+9.00
+
+95
+
+1.3
+
+229
+
+­
+
+5.00
+
+1.3
+
+9.00
+
+3.3
+
+127
+
+0.6
+
+229
+
+1.5
+
+­
+
+­
+
+9.50 241
+
+­
+
+5.00
+
+3.0
+
+9.50
+
+127
+
+1.4
+
+241
+
+­
+
+5.00
+
+2.3
+
+9.50
+
+127
+
+1.0
+
+241
+
+­
+
+5.00
+
+2.3
+
+9.50
+
+127
+
+1.0
+
+241
+
+­
+
+5.00
+
+1.7
+
+9.50
+
+3.5
+
+127
+
+0.8
+
+241
+
+1.6
+
+2.50
+
+1.0
+
+64
+
+0.5
+
+­
+
+­
+
+­
+
+­
+
+9.50 241
+
+­
+
+5.00
+
+4.0
+
+9.50
+
+4.0
+
+127
+
+1.8
+
+241
+
+1.8
+
+5.00
+
+1.6
+
+9.50
+
+127
+
+0.7
+
+241
+
+­
+
+5.00
+
+1.6
+
+9.50
+
+4.4
+
+127
+
+0.7
+
+241
+
+2.0
+
+5.00
+
+1.6
+
+9.50
+
+4.9
+
+127
+
+0.7
+
+241
+
+2.2
+
+5.00
+
+1.5
+
+9.50
+
+1.5
+
+127
+
+0.7
+
+241
+
+0.7
+
+5.00
+
+1.5
+
+9.50
+
+127
+
+0.7
+
+241
+
+­
+
+­
+
+­
+
+10.00 254
+
+­
+
+No. 451 SS
+
+No. 451 Eccentric Reducer
+
+No. 451 (SWS) Eccentric Reducer
+
+E to E
+
+Approx. Weight Each
+
+E to E
+
+Approx. Weight Each
+
+inches
+
+lbs
+
+inches
+
+lbs
+
+mm
+
+kg
+
+mm
+
+kg
+
+­
+
+­
+
+8.00 203
+
+­
+
+­
+
+­
+
+8.00 203
+
+­
+
+­
+
+­
+
+8.00 203
+
+­
+
+­
+
+­
+
+8.50 216
+
+­
+
+3.75
+
+1.4
+
+8.50
+
+95
+
+0.6
+
+216
+
+­
+
+3.75
+
+1.5
+
+8.50
+
+95
+
+0.7
+
+216
+
+­
+
+­
+
+­
+
+9.00 229
+
+­
+
+3.75
+
+2.1
+
+3.75
+
+95
+
+1.0
+
+95
+
+­
+
+3.75
+
+2.3
+
+9.00
+
+95
+
+1.0
+
+229
+
+­
+
+3.75
+
+2.5
+
+9.00
+
+3.3
+
+95
+
+1.1
+
+229
+
+1.5
+
+­
+
+­
+
+9.50 241
+
+­
+
+­
+
+­
+
+9.50 241
+
+­
+
+­
+
+­
+
+9.50
+
+4.0
+
+241
+
+1.8
+
+5.00
+
+3.0
+
+5.00
+
+3.0
+
+127
+
+1.4
+
+127
+
+1.4
+
+5.00
+
+3.5
+
+9.50
+
+3.3
+
+127
+
+1.6
+
+241
+
+1.5
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+9.50 241
+
+­
+
+5.00
+
+4.0
+
+9.50
+
+4.0
+
+127
+
+1.8
+
+241
+
+1.8
+
+5.00
+
+4.1
+
+9.50
+
+127
+
+1.9
+
+241
+
+­
+
+5.00
+
+4.2
+
+5.00
+
+6.8
+
+127
+
+1.9
+
+127
+
+3.1
+
+5.00
+
+4.3
+
+5.00
+
+5.0
+
+127
+
+2.0
+
+127
+
+2.3
+
+5.00
+
+4.5
+
+9.50
+
+4.4
+
+127
+
+2.0
+
+241
+
+2.0
+
+­
+
+­
+
+9.50 241
+
+­
+
+­
+
+­
+
+10.00 254
+
+­
+
+17.16 2810 Rev V Updated 03/2025
+victaulic.com
+
+© 2025 Victaulic Company. All rights reserved.
+14
+
+victaulic.com
+
+4.0 DIMENSIONS (CONTINUED) Concentric Reducers
+
+No. 450 SS No. 451 SS
+
+E to E
+
+E to E
+
+Size
+
+Nominal
+
+Actual Outside Diameter
+
+inches DN
+
+inches mm
+
+4 DN100
+
+x
+
+1 DN25 11/4 DN32 11/2 DN40
+2 DN50 21/2
+
+DN65
+
+3
+
+DN80
+
+31/2
+
+DN90
+
+DN125 x
+
+3 DN80
+
+4
+
+DN100
+
+5
+
+x
+
+2 DN50
+
+21/2
+
+3 DN80 31/2
+
+4
+
+DN100
+
+x
+
+3 DN80
+
+4
+
+DN100
+
+DN125
+
+6 DN150
+
+x
+
+1 DN25
+
+11/2
+
+DN40
+
+2
+
+DN50
+
+21/2
+
+3 DN80
+4 DN100
+
+DN125 5
+
+4.500 114.3
+
+x
+
+1.315 33.7
+
+1.660
+
+42.4
+
+1.900
+
+48.3
+
+2.375
+
+60.3
+
+2.875
+
+73.0
+
+3.000
+
+76.1
+
+3.500
+
+88.9
+
+4.000
+
+101.6
+
+5.500 139.7
+
+x
+
+3.500 88.9
+
+4.500
+
+114.3
+
+5.563 141.3
+
+x
+
+2.375 60.3
+
+2.875
+
+73.0
+
+3.500
+
+88.9
+
+4.000
+
+101.6
+
+4.500
+
+114.3
+
+6.500 165.1
+
+x
+
+3.500 88.9
+
+4.500
+
+114.3
+
+5.500
+
+139.7
+
+6.625 168.3
+
+x
+
+1.315 33.7
+
+1.900
+
+48.3
+
+2.375
+
+60.3
+
+2.875
+
+73.0
+
+3.500
+
+88.9
+
+4.500
+
+114.3
+
+5.500
+
+139.7
+
+5.563
+
+141.3
+
+No. 450 SS
+
+No. 450 Concentric Reducer
+
+No. 450 (SWS) Concentric Reducer
+
+E to E
+
+Approx. Weight Each
+
+E to E
+
+Approx. Weight Each
+
+inches
+
+lbs
+
+inches
+
+lbs
+
+mm
+
+kg
+
+mm
+
+kg
+
+­
+
+­
+
+10.00 254
+
+­
+
+­
+
+­
+
+10.00 254
+
+­
+
+­
+
+­
+
+10.00 254
+
+­
+
+5.00
+
+3.9
+
+10.00
+
+5.5
+
+127
+
+1.8
+
+254
+
+2.5
+
+5.00
+
+5.8
+
+10.00
+
+5.8
+
+127
+
+2.6
+
+254
+
+2.6
+
+5.00 127
+
+5.8
+
+10.00
+
+2.6
+
+254
+
+­
+
+5.00
+
+2.0
+
+10.00
+
+6.6
+
+127
+
+0.9
+
+254
+
+3.0
+
+­
+
+­
+
+10.00 254
+
+­
+
+5.00
+
+2.6
+
+127
+
+1.2
+
+­
+
+­
+
+5.00
+
+2.9
+
+127
+
+1.3
+
+­
+
+­
+
+­
+
+­
+
+11.00 279
+
+­
+
+­
+
+­
+
+11.00 279
+
+­
+
+­
+
+­
+
+11.00 279
+
+­
+
+­
+
+­
+
+11.00 279
+
+­
+
+­
+
+­
+
+11.00
+
+6.6
+
+279
+
+3.0
+
+5.50
+
+4.0
+
+140
+
+1.8
+
+­
+
+­
+
+5.50
+
+4.2
+
+140
+
+1.9
+
+­
+
+­
+
+5.50
+
+4.4
+
+140
+
+2.0
+
+­
+
+­
+
+­
+
+­
+
+11.50 292
+
+­
+
+­
+
+­
+
+11.50 292
+
+­
+
+­
+
+­
+
+11.50 292
+
+­
+
+9.00 229
+
+6.8
+
+11.50
+
+3.1
+
+292
+
+­
+
+5.50
+
+4.0
+
+11.50
+
+16.0
+
+140
+
+1.8
+
+292
+
+7.3
+
+5.50
+
+4.2
+
+11.50
+
+8.4
+
+140
+
+1.9
+
+292
+
+3.8
+
+5.50 140
+
+4.5
+
+11.50
+
+2.0
+
+292
+
+­
+
+5.50 140
+
+4.5
+
+11.50
+
+2.0
+
+292
+
+­
+
+No. 451 SS
+
+No. 451 Eccentric Reducer
+
+No. 451 (SWS) Eccentric Reducer
+
+E to E
+
+Approx. Weight Each
+
+E to E
+
+Approx. Weight Each
+
+inches
+
+lbs
+
+inches
+
+lbs
+
+mm
+
+kg
+
+mm
+
+kg
+
+­
+
+­
+
+10.00 254
+
+­
+
+­
+
+­
+
+10.00 254
+
+­
+
+­
+
+­
+
+10.00 254
+
+­
+
+5.00
+
+4.8
+
+5.00
+
+5.0
+
+127
+
+2.2
+
+127
+
+2.3
+
+5.00
+
+5.8
+
+10.00
+
+6.6
+
+127
+
+2.6
+
+254
+
+3.0
+
+­
+
+­
+
+10.00 254
+
+­
+
+5.00
+
+5.9
+
+5.00
+
+6.0
+
+127
+
+2.7
+
+127
+
+2.7
+
+­
+
+­
+
+10.00 254
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+11.00 279
+
+­
+
+­
+
+­
+
+11.00 279
+
+­
+
+­
+
+­
+
+11.00 279
+
+­
+
+­
+
+­
+
+11.00 279
+
+­
+
+­
+
+­
+
+11.00
+
+8.6
+
+279
+
+3.9
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+11.50 292
+
+­
+
+­
+
+­
+
+11.50 292
+
+­
+
+­
+
+­
+
+11.50 292
+
+­
+
+­
+
+­
+
+9.00 229
+
+­
+
+5.50
+
+6.9
+
+11.50
+
+11.0
+
+140
+
+3.1
+
+292
+
+5.0
+
+5.50
+
+7.0
+
+11.50
+
+11.0
+
+140
+
+3.2
+
+292
+
+5.0
+
+­
+
+­
+
+11.50 292
+
+­
+
+­
+
+­
+
+11.50
+
+11.0
+
+292
+
+5.0
+
+17.16 2810 Rev V Updated 03/2025
+victaulic.com
+
+© 2025 Victaulic Company. All rights reserved.
+15
+
+victaulic.com
+
+4.0 DIMENSIONS (CONTINUED) Concentric Reducers
+
+No. 450 SS No. 451 SS
+
+E to E
+
+E to E
+
+Size
+
+Nominal
+
+Actual Outside Diameter
+
+inches DN
+
+inches mm
+
+x
+
+4 DN100
+
+DN125
+
+8 DN200
+
+x
+
+21/2
+
+3
+
+DN80
+
+4
+
+DN100
+
+5
+
+250A
+
+6 DN150
+x
+
+10 DN250
+
+x
+
+4 DN100
+
+5
+
+300A
+
+6 DN150
+8 DN200
+x
+
+250A
+
+8.515 216.3
+
+x
+
+8.625 219.1
+
+x
+
+267.4 x
+
+10.750 273.0
+
+x
+
+318.5 x
+
+4.500 114.3 5.500 139.7 6.500 165.1 2.875 73.0 3.500 88.9 4.500 114.3 5.500 139.7 6.500 165.1 6.625 168.3 6.500 165.1 8.515 216.3 4.500 114.3 5.500 139.7 6.625 168.3 8.625 219.1 6.500 165.1 8.515 216.3 267.4
+
+12 DN300
+
+x
+
+4 DN100
+
+6
+
+DN150
+
+8
+
+DN200
+
+10
+
+DN250
+
+12.750 323.9
+
+x
+
+4.500 114.3
+
+6.625
+
+168.3
+
+8.625
+
+219.1
+
+10.750
+
+273.0
+
+No. 450 SS
+
+No. 450 Concentric Reducer
+
+No. 450 (SWS) Concentric Reducer
+
+E to E
+
+Approx. Weight Each
+
+E to E
+
+Approx. Weight Each
+
+inches
+
+lbs
+
+inches
+
+lbs
+
+mm
+
+kg
+
+mm
+
+kg
+
+6.00
+
+5.3
+
+152
+
+2.4
+
+­
+
+­
+
+6.00
+
+8.5
+
+152
+
+3.9
+
+­
+
+­
+
+6.00
+
+6.6
+
+152
+
+3.0
+
+­
+
+­
+
+­
+
+­
+
+12.00 305
+
+­
+
+­
+
+­
+
+12.00 305
+
+­
+
+6.00
+
+5.3
+
+12.00
+
+14.8
+
+152
+
+2.4
+
+305
+
+6.7
+
+6.00 152
+
+6.1
+
+12.00
+
+2.8
+
+305
+
+­
+
+­
+
+­
+
+12.00 305
+
+­
+
+6.00 152
+
+7.0
+
+12.00
+
+3.2
+
+305
+
+­
+
+7.00
+
+8.6
+
+178
+
+3.9
+
+­
+
+­
+
+7.00
+
+10.6
+
+178
+
+4.8
+
+­
+
+­
+
+­
+
+­
+
+13.00
+
+25.4
+
+330
+
+11.5
+
+­
+
+­
+
+13.00 330
+
+­
+
+7.00
+
+8.8
+
+13.00
+
+43.0
+
+178
+
+4.0
+
+330
+
+19.5
+
+7.00
+
+11.5
+
+13.00
+
+25.4
+
+178
+
+5.2
+
+330
+
+11.5
+
+8.00
+
+13.1
+
+203
+
+5.9
+
+­
+
+­
+
+8.00
+
+13.2
+
+203
+
+6.0
+
+­
+
+­
+
+8.00
+
+15.0
+
+203
+
+6.8
+
+­
+
+­
+
+­
+
+­
+
+14.00
+
+29.8
+
+356
+
+13.5
+
+­
+
+­
+
+14.00
+
+23.3
+
+356
+
+10.6
+
+8.00
+
+13.2
+
+14.00
+
+30.9
+
+203
+
+6.0
+
+356
+
+14.0
+
+8.00
+
+17.0
+
+14.00
+
+39.0
+
+203
+
+7.7
+
+356
+
+17.7
+
+No. 451 SS
+
+No. 451 Eccentric Reducer
+
+No. 451 (SWS) Eccentric Reducer
+
+E to E
+
+Approx. Weight Each
+
+E to E
+
+Approx. Weight Each
+
+inches
+
+lbs
+
+inches
+
+lbs
+
+mm
+
+kg
+
+mm
+
+kg
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+12.00 305
+
+­
+
+­
+
+­
+
+12.00
+
+7.0
+
+305
+
+3.2
+
+6.00
+
+11.2
+
+12.00
+
+152
+
+5.1
+
+305
+
+­
+
+­
+
+­
+
+12.00 305
+
+­
+
+­
+
+­
+
+12.00 305
+
+­
+
+6.00
+
+13.7
+
+12.00
+
+15.4
+
+152
+
+6.2
+
+305
+
+7.0
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+13.00 330
+
+­
+
+­
+
+­
+
+13.00 330
+
+­
+
+7.00 178
+
+­
+
+13.00 330
+
+­
+
+7.00 178
+
+­
+
+13.00
+
+11.0
+
+330
+
+5.0
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+14.00 356
+
+­
+
+­
+
+­
+
+14.00 356
+
+­
+
+8.00
+
+26.9
+
+14.00
+
+203
+
+12.2
+
+356
+
+­
+
+8.00
+
+30.0
+
+14.00
+
+203
+
+13.6
+
+356
+
+­
+
+17.16 2810 Rev V Updated 03/2025
+victaulic.com
+
+© 2025 Victaulic Company. All rights reserved.
+16
+
+victaulic.com
+4.0 DIMENSIONS (CONTINUED) Cap No. 460 SS
+T
+
+Size
+
+Nominal
+
+Actual Outside Diameter
+
+inches DN
+
+inches mm
+
+3/4 DN20
+1 DN25
+
+1.050 26.9 1.315 33.7
+
+11/4 DN32
+
+1.660 42.4
+
+11/2 DN40
+
+1.900 48.3
+
+2 DN50
+
+2.375 60.3
+
+21/2 DN65
+
+2.875 73.0 3.000 76.1
+
+3 DN80
+
+3.500 88.9
+
+4 DN100
+
+4.500 114.3
+
+41/2
+
+5.000
+
+127.0
+
+DN125 5
+
+5.500 139.7 5.563 141.3
+
+6.500 165.1
+
+6 DN150
+
+6.625 168.3
+
+200A
+
+216.3
+
+8 DN200 250A
+
+8.625 219.1 267.4
+
+10 DN250 300A
+
+10.750 273.0 318.5
+
+12 DN300
+
+12.750 323.9
+
+T inches
+mm 0.75 19 0.75 19 0.75 19 0.75 19 1.00 25 1.00 25 1.00 25 1.00 25 1.13 29
+­
+1.38 35
+­
+1.75 44 1.75 44 2.25 57 2.25 57 2.75 70 2.75 70 3.25 83 3.25 83
+
+No. 460 (Casting)
+Cap Maximum Tap Size
+inches
+­ ­ ­ ­ ­ ­ ­ 1/2 1/2
+­ 3/4
+­ 3/4 3/4 3/4 3/4 2 2 2 2
+
+Approx. Weight Each
+lbs kg 0.1 0.1 0.2 0.1 0.3 0.1 0.4 0.2 0.6 0.3 0.9 0.4 1.1 0.5 1.1 0.5 1.8 0.8
+­
+1.8 0.8
+­
+4.1 1.8 4.0 1.8 7.0 3.2 7.0 3.2 7.5 3.4 17.8 8.1
+­
+26.7 12.1
+
+NOTE · End caps are available with an NPT/BSPT tapped port. Contact Victaulic for more information.
+
+No. 460 SS
+T inches
+mm 0.88 22 0.88 22 1.00 25 1.00 25 1.00 25 1.00 25 1.00 25 1.00 25 1.00 25 1.00 25 1.00 25 1.00 25
+­
+1.00 25
+­
+1.25 32
+­
+1.25 32
+­
+1.25 32
+
+No. 460 (Flat) Cap
+Maximum Tap Size inches
+­ ­ 1/2 3/4 1 11/2 11/2 2 21/2
+­ 3 3
+­ 3
+­ 4
+­ 4
+­ 4
+
+Approx. Weight Each
+lbs kg 0.2 0.1 0.3 0.1 0.6 0.3 0.7 0.3 1.2 0.5 2.9 1.3
+­
+2.6 1.2 4.6 2.1
+­
+­
+10.1 4.6
+­
+10.1 4.6
+­
+21.8 9.9
+­
+34.0 15.4
+­
+47.9 21.7
+
+17.16 2810 Rev V Updated 03/2025
+victaulic.com
+
+© 2025 Victaulic Company. All rights reserved.
+17
+
+victaulic.com
+4.1DIMENSIONS Elbows No. 410H SS 90° Long Radius Elbow No. 411H SS 45° Elbow
+C to E
+
+Size
+
+Nominal
+
+Actual Outside Diameter
+
+inches DN
+
+inches mm
+
+3/4 DN20
+1 DN25 11/4 DN32 11/2 DN40
+2 DN50 21/2
+3 DN80 31/2 DN90
+4 DN100
+5
+6 DN150
+8 DN200
+10 DN250
+12 DN300
+
+1.050 26.9 1.315 33.7 1.660 42.4 1.900 48.3 2.375 60.3 2.875 73.0 3.500 88.9 4.000 101.6 4.500 114.3 5.563 141.3 6.625 168.3 8.625 219.1 10.750 273.0 12.750 323.9
+
+C to E
+
+No. 410H SS
+
+No. 410H 90° Elbow
+
+C to E
+
+Approx. Weight Each
+
+inches
+
+lbs
+
+mm
+
+kg
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+3.50
+
+1.5
+
+89
+
+0.7
+
+4.38
+
+2.5
+
+111
+
+1.1
+
+5.13
+
+4.1
+
+130
+
+1.8
+
+5.88
+
+6.7
+
+149
+
+3.0
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+No. 410H (SWS)
+90° Elbow
+
+C to E
+
+Approx. Weight Each
+
+inches
+
+lbs
+
+mm
+
+kg
+
+2.50 64 2.88 73 3.25 83 3.63 92 4.38 111 5.13 130 5.88 149 6.63 168 7.50 191 9.25 235 10.75 273 14.25 362 17.25 438 20.50 521
+
+0.6 0.3 0.7 0.3 1.3 0.6 1.4 0.6 2.5 1.1 3.8 1.7 5.4 2.4
+­
+12.0 5.4 10.7 4.8 29.3 13.3 59.0 26.8 99.0 44.9 142.0 64.4
+
+C to E
+
+C to E
+
+No. 411H SS
+
+No. 411H 45° Elbow
+
+C to E
+
+Approx. Weight Each
+
+inches
+
+lbs
+
+mm
+
+kg
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+2.50
+
+1.2
+
+64
+
+0.6
+
+2.75
+
+1.8
+
+70
+
+0.8
+
+3.13
+
+2.9
+
+79
+
+1.3
+
+3.38
+
+4.5
+
+86
+
+2.0
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+No. 411H (SWS)
+45° Elbow
+
+C to E
+
+Approx. Weight Each
+
+inches
+
+lbs
+
+mm
+
+kg
+
+1.75 44
+
+­
+
+2.25
+
+0.6
+
+57
+
+0.3
+
+2.38
+
+0.9
+
+60
+
+0.4
+
+2.50
+
+1.1
+
+64
+
+0.5
+
+2.75
+
+2.4
+
+70
+
+1.1
+
+3.13
+
+2.8
+
+79
+
+1.3
+
+3.38
+
+4.1
+
+86
+
+1.9
+
+3.63 92
+
+­
+
+4.00
+
+4.8
+
+102
+
+2.2
+
+4.88
+
+8.1
+
+124
+
+3.7
+
+5.50
+
+17.0
+
+140
+
+7.7
+
+7.25
+
+34.0
+
+184
+
+15.4
+
+8.50
+
+58.3
+
+216
+
+26.4
+
+10.00
+
+85.0
+
+254
+
+38.6
+
+17.16 2810 Rev V Updated 03/2025
+victaulic.com
+
+© 2025 Victaulic Company. All rights reserved.
+18
+
+victaulic.com
+4.1 DIMENSIONS (CONTINUED) Elbows No. 412H SS 22½° Elbow No. 413H SS 11¼° Elbow
+
+Size
+
+Nominal
+
+Actual Outside Diameter
+
+inches DN
+
+inches mm
+
+3/4 DN20
+1 DN25
+
+1.050 26.9 1.315 33.7
+
+11/4 DN32
+
+1.660 42.4
+
+11/2 DN40
+
+1.900 48.3
+
+2 DN50
+
+2.375 60.3
+
+21/2 DN65
+
+2.875 73.0 3.000 76.1
+
+3 DN80
+
+3.500 88.9
+
+31/2 DN90
+
+4.000 101.6
+
+4 DN100
+
+4.500 114.3
+
+DN125 5
+
+5.500 139.7 5.563 141.3
+
+6 DN150
+
+6.625 168.3
+
+8 DN200
+
+8.625 219.1
+
+10 DN250
+
+10.750 273.0
+
+12 DN300
+
+12.750 323.9
+
+C to E
+
+C to E
+
+No. 412H SS
+
+C to E
+inches mm
+1.63 41 1.63 41 1.75 44 1.75 44 1.88 48 2.00 51 2.25 57 2.25 57 2.50 64 2.88 73
+
+No.412H (SWS)
+221/2° Elbow
+
+Approx. Weight Each
+lbs kg
+0.7 0.3 0.6 0.3 0.8 0.4 0.8 0.4 1.4 0.6 2.3 1.0
+
+­
+
+3.1 1.4
+
+­
+
+5.6 2.5
+
+­
+
+­
+
+2.88 73
+
+­
+
+3.13
+
+12.2
+
+79
+
+5.5
+
+3.88
+
+20.0
+
+98
+
+9.1
+
+4.38
+
+30.0
+
+111
+
+13.6
+
+4.88
+
+40.0
+
+124
+
+18.1
+
+C to E
+
+C to E
+
+No. 413H SS
+
+C to E
+inches mm
+1.38 35 1.38 35 1.38 35 1.38 35 1.38 35 1.50 38 1.50 38 1.50 38 1.75 44 1.75 44
+
+No.413H (SWS)
+111/4° Elbow
+
+Approx. Weight Each
+lbs kg
+0.4 0.2 0.3 0.1 0.5 0.2 0.5 0.2 1.0 0.5 1.1 0.5
+
+­
+
+2.1 1.0
+
+­
+
+3.6 1.6
+
+­
+
+­
+
+2.00 51
+
+­
+
+2.00
+
+7.0
+
+51
+
+3.2
+
+2.00
+
+10.1
+
+51
+
+4.6
+
+2.13
+
+11.8
+
+54
+
+5.4
+
+2.25
+
+29.3
+
+57
+
+13.3
+
+17.16 2810 Rev V Updated 03/2025
+victaulic.com
+
+© 2025 Victaulic Company. All rights reserved.
+19
+
+victaulic.com
+4.1 DIMENSIONS (CONTINUED) Tees No. 420H SS
+
+Size
+
+Nominal
+
+Actual Outside Diameter
+
+inches DN
+
+inches mm
+
+1 DN25 11/4 DN32
+11/2 DN40
+2 DN50
+21/2
+3 DN80
+31/2 DN90
+4 DN100
+5
+6 DN150
+8 DN200
+10 DN250
+12 DN300
+
+1.315 33.7 1.660 42.4 1.900 48.3 2.375 60.3 2.875 73.0 3.500 88.9 4.000 101.6 4.500 114.3 5.563 141.3 6.625 168.3 8.625 219.1 10.750 273.0 12.750 323.9
+
+C to E
+
+C to E
+C to E
+No. 420H SS
+
+C to E inches
+mm
+­
+
+No. 420H Tee
+
+Approx. Weight Each
+lbs kg
+­
+
+­
+
+­
+
+­
+
+­
+
+3.25
+
+3.1
+
+83
+
+1.4
+
+3.75
+
+5.7
+
+95
+
+2.6
+
+4.25
+
+8.5
+
+108
+
+3.8
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+C to E
+inches mm
+2.25 57 2.75 70 2.75 70 3.25 83 3.75 95 4.25 108 4.63 117 5.00 127 5.50 140 6.50 165 7.75 197 9.00 229 10.00 254
+
+No. 420H (SWS) Tee
+
+Approx. Weight Each
+lbs kg
+0.9 0.4 1.5 0.7 1.7 0.8 2.2 1.0 4.7 2.1 7.0 3.2
+­
+13.0 5.9 26.4 12.0 26.4 12.0 46.1 20.9 71.5 32.4 100.0 45.4
+
+17.16 2810 Rev V Updated 03/2025
+victaulic.com
+
+© 2025 Victaulic Company. All rights reserved.
+20
+
+victaulic.com
+4.1 DIMENSIONS (CONTINUED) Reducing Tees No. 425H SS
+
+C to E
+
+Size
+
+Nominal
+
+Actual Outside Diameter
+
+inches DN
+
+inches mm
+
+11/4 DN25
+
+x
+
+11/4 DN25
+
+x
+
+3/4 DN20
+
+1
+
+DN25
+
+11/2
+
+11/2
+
+3/4
+
+DN40
+
+DN40
+
+DN20
+
+1
+
+DN25
+
+11/4
+
+DN32
+
+2 DN50
+
+x
+
+2 DN50
+
+x
+
+3/4 DN20
+
+1
+
+DN25
+
+11/4
+
+DN32
+
+11/2
+
+DN40
+
+21/2
+
+x
+
+21/2
+
+x
+
+3/4 DN20
+
+1
+
+DN25
+
+11/4
+
+DN32
+
+11/2
+
+DN40
+
+2
+
+DN50
+
+3 DN80
+
+x
+
+3 DN80
+
+x
+
+3/4 DN20
+
+1
+
+DN25
+
+11/4
+
+DN32
+
+11/2
+
+DN40
+
+2
+
+DN50
+
+21/2
+
+1.660 42.4
+
+x
+
+1.660 42.4
+
+x
+
+1.900 48.3
+
+1.900 48.3
+
+2.375 60.3
+
+x
+
+2.375 60.3
+
+x
+
+2.875 73.0
+
+x
+
+2.875 73.0
+
+x
+
+3.500 88.9
+
+x
+
+3.500 88.9
+
+x
+
+31/2 DN90
+
+x
+
+31/2 DN90
+
+x
+
+11/2 DN40
+
+2
+
+DN50
+
+21/2
+
+4.000 101.6
+
+x
+
+4.000 101.6
+
+x
+
+3 DN80
+
+1.050 26.9 1.315 33.7 1.050 26.9 1.315 33.7 1.660 42.4 1.050 26.9 1.315 33.7 1.660 42.4 1.900 48.3 1.050 26.9 1.315 33.7 1.660 42.4 1.900 48.3 2.375 60.3 1.050 26.9 1.315 33.7 1.660 42.4 1.900 48.3 2.375 60.3 2.875 73.0 1.900 48.3 2.375 60.3 2.875 73.0 3.500 88.9
+
+C to E C to E No. 425H SS
+
+No. 425H Grooved Branch Reducing Tee
+
+C to E Run
+
+C to E Branch
+
+Approx. Weight Each
+
+inches
+
+inches
+
+lbs
+
+mm
+
+mm
+
+kg
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+4.25
+
+4.25
+
+8.1
+
+108
+
+108
+
+3.7
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+No. 425H (SWS)
+Grooved Branch Reducing Tee
+
+C to E Run
+
+C to E Branch
+
+Approx. Weight Each
+
+inches
+
+inches
+
+lbs
+
+mm
+
+mm
+
+kg
+
+2.75
+
+2.75
+
+70
+
+70
+
+­
+
+2.75
+
+2.75
+
+70
+
+70
+
+­
+
+2.75
+
+2.75
+
+70
+
+70
+
+­
+
+2.75
+
+2.75
+
+70
+
+70
+
+­
+
+2.75
+
+2.75
+
+70
+
+70
+
+­
+
+3.25
+
+3.25
+
+2.7
+
+83
+
+83
+
+1.2
+
+3.25
+
+3.25
+
+2.3
+
+83
+
+83
+
+1.0
+
+3.25
+
+3.25
+
+2.3
+
+83
+
+83
+
+1.0
+
+3.25
+
+3.25
+
+2.2
+
+83
+
+83
+
+1.0
+
+3.75
+
+3.75
+
+2.8
+
+95
+
+95
+
+1.3
+
+3.75
+
+3.75
+
+3.0
+
+95
+
+95
+
+1.4
+
+3.75
+
+3.75
+
+95
+
+95
+
+­
+
+3.75
+
+3.75
+
+4.4
+
+95
+
+95
+
+2.0
+
+3.75
+
+3.75
+
+4.5
+
+95
+
+95
+
+2.0
+
+4.25
+
+4.25
+
+4.0
+
+108
+
+108
+
+1.8
+
+4.25
+
+4.25
+
+4.1
+
+108
+
+108
+
+1.9
+
+4.25
+
+4.25
+
+4.3
+
+108
+
+108
+
+2.0
+
+4.25
+
+4.25
+
+4.3
+
+108
+
+108
+
+2.0
+
+4.25
+
+4.25
+
+5.2
+
+108
+
+108
+
+2.4
+
+4.25
+
+4.25
+
+5.6
+
+108
+
+108
+
+2.5
+
+4.63
+
+4.63
+
+117
+
+117
+
+­
+
+4.63
+
+4.63
+
+117
+
+117
+
+­
+
+4.63
+
+4.63
+
+117
+
+117
+
+­
+
+4.63
+
+4.63
+
+117
+
+117
+
+­
+
+17.16 2810 Rev V Updated 03/2025
+victaulic.com
+
+© 2025 Victaulic Company. All rights reserved.
+21
+
+victaulic.com
+4.1 DIMENSIONS (CONTINUED) Reducing Tees No. 425H SS
+
+C to E
+
+Size
+
+Nominal
+
+Actual Outside Diameter
+
+inches DN
+
+inches mm
+
+4 DN100
+
+x
+
+4 DN100
+
+x
+
+1 DN25 11/4 DN32 11/2 DN40
+2 DN50 21/2
+
+4.500 114.3
+
+x
+
+4.500 114.3
+
+x
+
+3
+
+DN80
+
+5
+
+x
+
+5
+
+x
+
+1 DN25
+
+5.563 141.3
+
+x
+
+5.563 141.3
+
+x
+
+11/2
+
+DN40
+
+2
+
+DN50
+
+21/2
+
+3
+
+DN80
+
+4
+
+DN100
+
+6 DN150
+
+x
+
+6 DN150
+
+x
+
+1
+
+6.625 168.3
+
+x
+
+6.625 168.3
+
+x
+
+11/2
+
+DN40
+
+2
+
+DN50
+
+21/2
+
+3 DN80
+4 DN100
+5
+
+8 DN200
+
+x
+
+8 DN200
+
+x
+
+21/2
+
+8.625 219.1
+
+x
+
+8.625 219.1
+
+x
+
+3
+
+DN80
+
+4
+
+DN100
+
+5
+
+6 DN150
+
+1.315 33.7 1.660 42.4 1.900 48.3 2.375 60.3 2.875 73.0 3.500 88.9 1.315 33.7 1.900 48.3 2.375 60.3 2.875 73.0 3.500 88.9 4.500 114.3 1.315 33.7 1.900 48.3 2.375 60.3 2.875 73.0 3.500 88.9 4.500 114.3 5.563 141.3 2.875 73.0 3.500 88.9 4.500 114.3 5.563 141.3 6.625 168.3
+
+C to E C to E No. 425H SS
+
+No. 425H Grooved Branch Reducing Tee
+
+C to E Run
+
+C to E Branch
+
+Approx. Weight Each
+
+inches
+
+inches
+
+lbs
+
+mm
+
+mm
+
+kg
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+No. 425H (SWS)
+Grooved Branch Reducing Tee
+
+C to E Run
+
+C to E Branch
+
+Approx. Weight Each
+
+inches
+
+inches
+
+lbs
+
+mm
+
+mm
+
+kg
+
+5.00
+
+5.00
+
+5.0
+
+127
+
+127
+
+2.3
+
+5.00
+
+5.00
+
+5.3
+
+127
+
+127
+
+2.4
+
+5.00
+
+5.00
+
+5.6
+
+127
+
+127
+
+2.5
+
+5.00
+
+5.00
+
+10.2
+
+127
+
+127
+
+4.6
+
+5.00
+
+5.00
+
+10.5
+
+127
+
+127
+
+4.8
+
+5.00
+
+5.00
+
+11.6
+
+127
+
+127
+
+5.3
+
+5.50
+
+5.50
+
+10.6
+
+140
+
+140
+
+4.8
+
+5.50
+
+5.50
+
+140
+
+140
+
+­
+
+5.50
+
+5.50
+
+140
+
+140
+
+­
+
+5.50
+
+5.50
+
+140
+
+140
+
+­
+
+5.50
+
+5.50
+
+11.6
+
+140
+
+140
+
+5.3
+
+5.50
+
+5.50
+
+8.6
+
+140
+
+140
+
+3.9
+
+6.50
+
+6.50
+
+165
+
+165
+
+­
+
+6.50
+
+6.50
+
+165
+
+165
+
+­
+
+6.50
+
+6.50
+
+22.0
+
+165
+
+165
+
+10.0
+
+6.50
+
+6.50
+
+22.0
+
+165
+
+165
+
+10.0
+
+6.50
+
+6.50
+
+22.4
+
+165
+
+165
+
+10.2
+
+6.50
+
+6.50
+
+22.8
+
+165
+
+165
+
+10.3
+
+6.50
+
+6.50
+
+165
+
+165
+
+­
+
+7.75
+
+7.75
+
+35.0
+
+197
+
+197
+
+15.9
+
+7.75
+
+7.75
+
+39.3
+
+197
+
+197
+
+17.8
+
+7.75
+
+7.75
+
+45.0
+
+197
+
+197
+
+20.4
+
+7.75
+
+7.75
+
+197
+
+197
+
+­
+
+7.75
+
+7.75
+
+43.0
+
+197
+
+197
+
+19.5
+
+17.16 2810 Rev V Updated 03/2025
+victaulic.com
+
+© 2025 Victaulic Company. All rights reserved.
+22
+
+victaulic.com
+4.1 DIMENSIONS (CONTINUED) Reducing Tees No. 425H SS
+
+C to E
+
+Size
+
+10 DN250
+
+Nominal
+
+inches DN
+
+x
+
+10 DN250
+
+x
+
+3 DN80
+4 DN100
+5
+
+10.750 273.0
+
+x
+
+6
+
+DN150
+
+8
+
+DN200
+
+12 DN300
+
+x
+
+12 DN300
+
+x
+
+6 DN150
+
+8
+
+DN200
+
+10
+
+DN250
+
+12.750 323.9
+
+x
+
+Actual Outside Diameter
+
+inches mm
+
+10.750 273.0
+
+x
+
+12.750 323.9
+
+x
+
+3.500 88.9 4.500 114.3 5.563 141.3 6.625 168.3 8.625 219.1 6.625 168.3 8.625 219.1 10.750 273.0
+
+C to E C to E No. 425H SS
+
+No. 425H Grooved Branch Reducing Tee
+
+C to E Run
+
+C to E Branch
+
+Approx. Weight Each
+
+inches
+
+inches
+
+lbs
+
+mm
+
+mm
+
+kg
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+­
+
+No. 425H (SWS)
+Grooved Branch Reducing Tee
+
+C to E Run
+
+C to E Branch
+
+Approx. Weight Each
+
+inches
+
+inches
+
+lbs
+
+mm
+
+mm
+
+kg
+
+9.00
+
+9.00
+
+62.5
+
+229
+
+229
+
+28.3
+
+9.00
+
+9.00
+
+63.0
+
+229
+
+229
+
+28.6
+
+9.00
+
+9.00
+
+229
+
+229
+
+­
+
+9.00
+
+9.00
+
+68.3
+
+229
+
+229
+
+31.0
+
+9.00
+
+9.00
+
+71.0
+
+229
+
+229
+
+32.2
+
+10.00
+
+10.00
+
+77.0
+
+254
+
+254
+
+34.9
+
+10.00
+
+10.00
+
+75.0
+
+254
+
+254
+
+34.0
+
+10.00
+
+10.00
+
+77.0
+
+254
+
+254
+
+34.9
+
+17.16 2810 Rev V Updated 03/2025
+victaulic.com
+
+© 2025 Victaulic Company. All rights reserved.
+23
+
+victaulic.com
+4.1 DIMENSIONS (CONTINUED)
+45º Laterals, True Wyes and Crosses No. 430H SS 45° Lateral No. 433H SS True Wye No. 435H SS Cross
+
+C to SE
+
+C to LE
+
+C to LE
+
+Size
+
+Nominal
+
+Actual Outside Diameter
+
+inches DN
+
+inches mm
+
+3/4 DN20
+1 DN25 11/4 DN32 11/2 DN40
+2 DN50 21/2
+3 DN80 31/2 DN90
+4 DN100
+5
+6 DN150
+8 DN200
+10 DN250
+12 DN300
+
+1.050 26.9 1.315 33.7 1.660 42.4 1.900 48.3 2.375 60.3 2.875 73.0 3.500 88.9 4.000 101.6 4.500 114.3 5.563 141.3 6.625 168.3 8.625 219.1 10.750 273.0 12.750 323.9
+
+No. 430H SS
+
+C to LE
+inches mm
+4.50 114 5.00 127 5.75 146 6.25 159 7.00 178 7.75 197 8.50 216 10.00 254 10.50 267 12.50 318 14.00 356 18.00 457 20.50 521 23.00 584
+
+No. 430H (SWS)
+45 Laterall
+C to SE inches
+mm 2.00 51 2.25 57 2.50 64 2.75 70 2.75 70 3.00 76 3.25 83 3.50 89 3.75 95 4.00 102 4.50 114 6.00 152 6.50 165 7.00 178
+
+Approx. Weight Each
+lbs kg
+1.0 0.5 1.7 0.8 2.5 1.1 3.5 1.6 4.6 2.1 9.0 4.1 11.7 5.3
+­
+22.2 10.1 33.1 15.0 43.6 19.8 72.0 32.7 105.0 47.6 165.0 74.8
+
+C to LE
+
+C to LE
+
+C to SE
+No. 433H SS
+No.433H (SWS)
+True Wye
+
+C to LE
+inches mm
+2.25 57 2.25 57 2.75 70 2.75 70 3.25 83 3.75 95 4.25 108 4.63 117 5.00 127 5.50 140 6.50 165 7.75 197 9.00 229 10.00 254
+
+C to SE
+inches mm
+2.00 51 2.25 57 2.50 64 2.75 70 2.75 70 3.00 76 3.25 83 3.50 89 3.75 95 4.00 102 4.50 114 6.00 152 6.50 165 7.00 178
+
+Approx. Weight Each
+lbs kg
+0.7 0.3 1.1 0.5 1.5 0.7 1.8 0.8 2.5 1.1 4.3 2.0 6.1 2.8
+­
+10.0 4.5 33.1 15.0 22.3 10.1 36.0 16.3 69.9 31.7 80.0 36.3
+
+C to E C to E C to E
+
+C to E
+
+No. 435H SS
+
+No.435H (SWS) Cross
+
+C to E
+
+Approx. Weight Each
+
+inches
+
+lbs
+
+mm
+
+kg
+
+2.25 57 2.25 57 2.75 70 2.75 70 3.25 83 3.75 95 4.25 108 4.63 117 5.00 127 5.50 140 6.50 165 7.75 197 9.00 229 10.00 254
+
+0.9 0.4 1.3 0.6 2.1 1.0 2.5 1.1 3.8 1.7 6.1 2.8 10.5 4.8
+­
+15.8 7.2
+­
+28.0 12.7 48.0 21.8 121.5 55.1 110.0 49.9
+
+17.16 2810 Rev V Updated 03/2025
+victaulic.com
+
+© 2025 Victaulic Company. All rights reserved.
+24
+
+victaulic.com
+
+4.1 DIMENSIONS (CONTINUED)
+Adapter Nipples
+No. 440H SS Grv. x Male Thd. No. 442H SS Grv. x Bev. No. 443H SS Grv. x Grv.
+
+E to E
+
+E to E
+
+E to E
+
+Size
+
+Nominal
+
+Actual Outside Diameter
+
+inches DN
+
+inches mm
+
+3/4 DN20
+1 DN25 11/4 DN32 11/2 DN40
+2 DN50 21/2
+3 DN80 31/2 DN90
+4 DN100
+DN125 5
+6 DN150
+8 DN200
+10 DN250
+12 DN300
+
+1.050 26.9 1.315 33.7 1.660 42.4 1.900 48.3 2.375 60.3 2.875 73.0 3.500 88.9 4.000 101.6 4.500 114.3 5.500 139.7 5.563 141.3 6.625 168.3 8.625 219.1 10.750 273.0 12.750 323.9
+
+No. 440H SS
+
+No.440H Adapter Nipple GRV X MALE THD
+
+E to E
+
+Approx. Weight Each
+
+inches
+
+lbs
+
+mm
+
+kg
+
+3.00
+
+0.3
+
+76
+
+0.1
+
+3.00
+
+0.4
+
+76
+
+0.2
+
+4.00
+
+0.8
+
+102
+
+0.4
+
+4.00
+
+0.9
+
+102
+
+0.4
+
+4.00
+
+1.2
+
+102
+
+0.5
+
+4.00
+
+1.9
+
+102
+
+0.9
+
+4.00
+
+2.5
+
+102
+
+1.1
+
+4.00 102
+
+­
+
+6.00
+
+5.5
+
+152
+
+2.5
+
+­
+
+­
+
+6.00 152
+
+­
+
+6.00
+
+9.5
+
+152
+
+4.3
+
+6.00
+
+14.2
+
+152
+
+6.4
+
+8.00
+
+27.0
+
+203
+
+12.2
+
+8.00
+
+33.0
+
+203
+
+15.0
+
+No. 442H SS
+
+No.442H Adapter Nipple
+GRV X BEV
+
+E to E
+
+Approx. Weight Each
+
+inches
+
+lbs
+
+mm
+
+kg
+
+3.00
+
+0.3
+
+76
+
+0.1
+
+3.00
+
+0.4
+
+76
+
+0.2
+
+4.00
+
+0.8
+
+102
+
+0.4
+
+4.00
+
+0.9
+
+102
+
+0.4
+
+4.00
+
+1.2
+
+102
+
+0.5
+
+4.00
+
+1.9
+
+102
+
+0.9
+
+4.00
+
+2.5
+
+102
+
+1.1
+
+4.00 102
+
+­
+
+6.00
+
+5.5
+
+152
+
+2.5
+
+6.00 152
+
+­
+
+6.00 152
+
+­
+
+6.00
+
+9.5
+
+152
+
+4.3
+
+6.00
+
+14.2
+
+152
+
+6.4
+
+8.00
+
+27.0
+
+203
+
+12.2
+
+8.00
+
+33.0
+
+203
+
+15.0
+
+No. 443H SS
+
+No.443H Adapter Nipple
+GRV X GRV
+
+E to E
+
+Approx. Weight Each
+
+inches
+
+lbs
+
+mm
+
+kg
+
+3.00
+
+0.3
+
+76
+
+0.1
+
+3.00
+
+0.4
+
+76
+
+0.2
+
+4.00
+
+0.8
+
+102
+
+0.4
+
+4.00
+
+0.9
+
+102
+
+0.4
+
+4.00
+
+1.2
+
+102
+
+0.5
+
+4.00
+
+1.9
+
+102
+
+0.9
+
+4.00
+
+2.5
+
+102
+
+1.1
+
+4.00 102
+
+­
+
+6.00
+
+5.5
+
+152
+
+2.5
+
+­
+
+­
+
+6.00 152
+
+­
+
+6.00
+
+9.5
+
+152
+
+4.3
+
+6.00
+
+14.2
+
+152
+
+6.4
+
+8.00
+
+27.0
+
+203
+
+12.2
+
+8.00
+
+33.0
+
+203
+
+15.0
+
+17.16 2810 Rev V Updated 03/2025
+victaulic.com
+
+© 2025 Victaulic Company. All rights reserved.
+25
+
+victaulic.com 4.1 DIMENSIONS (CONTINUED) Concentric Reducers
+No. 450H SS No. 451H SS
+
+Size
+
+Nominal
+
+Actual Outside Diameter
+
+inches DN
+
+inches mm
+
+2 DN50
+
+x
+
+1 DN25
+
+11/4
+
+DN32
+
+2.375 60.3
+
+x
+
+1.315 33.7
+
+1.660
+
+42.4
+
+11/2 DN40
+
+1.900 48.3
+
+21/2
+
+x
+
+1 DN25
+
+11/4
+
+DN32
+
+2.875 73.0
+
+x
+
+1.315 33.7
+
+1.660
+
+42.4
+
+11/2 DN40
+
+1.900 48.3
+
+2 DN50
+
+2.375 60.3
+
+3 DN80
+
+x
+
+11/2 DN40
+
+2
+
+DN50
+
+3.500 88.9
+
+x
+
+1.900 48.3
+
+2.375
+
+60.3
+
+21/2
+
+2.875
+
+73.0
+
+4 DN100
+
+x
+
+2 DN50 21/2
+
+4.500 114.3
+
+x
+
+2.375 60.3
+
+2.875
+
+73.0
+
+6 DN150
+
+x
+
+3 DN80
+3 DN80
+
+3.500
+
+88.9
+
+6.625 168.3
+
+x
+
+3.500 88.9
+
+4 DN100
+
+4.500 114.3
+
+8 DN200
+
+x
+
+4 DN100
+
+6
+
+DN150
+
+8.625 219.1
+
+x
+
+4.500 114.3
+
+6.625
+
+168.3
+
+10 DN250
+
+x
+
+6 DN150
+
+8
+
+DN200
+
+10.750 273.0
+
+x
+
+6.625 168.3 8.625 219.1
+
+12 DN300
+
+x
+
+8 DN200
+
+12.750 323.9
+
+x
+
+8.625 219.1
+
+10 DN250
+
+10.750 273.0
+
+E to E
+
+No. 450H SS
+
+No. 450H (SWS)
+Concentric Reducer
+
+E to E
+
+Approx. Weight Each
+
+inches
+
+lbs
+
+mm
+
+kg
+
+9.00
+
+2.1
+
+229
+
+1.0
+
+9.00
+
+2.4
+
+229
+
+1.1
+
+9.00
+
+2.5
+
+229
+
+1.1
+
+9.50
+
+3.2
+
+241
+
+1.5
+
+9.50
+
+3.4
+
+241
+
+1.5
+
+­
+
+­
+
+9.50
+
+4.0
+
+241
+
+1.8
+
+9.50
+
+3.6
+
+241
+
+1.6
+
+9.50
+
+4.8
+
+241
+
+2.2
+
+9.50
+
+5.5
+
+241
+
+2.5
+
+10.00
+
+6.8
+
+254
+
+3.1
+
+10.00
+
+7.5
+
+254
+
+3.4
+
+10.00
+
+8.6
+
+254
+
+3.9
+
+11.50
+
+15.0
+
+292
+
+6.8
+
+11.50
+
+16.0
+
+292
+
+7.3
+
+12.00
+
+24.0
+
+305
+
+10.9
+
+12.00
+
+26.0
+
+305
+
+11.8
+
+13.00
+
+40.0
+
+330
+
+18.1
+
+13.00
+
+43.0
+
+330
+
+19.5
+
+14.00
+
+52.5
+
+356
+
+23.8
+
+14.00
+
+57.0
+
+356
+
+25.9
+
+E to E
+
+No. 451H SS
+
+No. 451H (SWS)
+Eccentric Reducer
+
+E to E
+
+Approx. Weight Each
+
+inches
+
+lbs
+
+mm
+
+kg
+
+9.00
+
+2.1
+
+229
+
+1.0
+
+9.00
+
+2.4
+
+229
+
+1.1
+
+9.00
+
+2.5
+
+229
+
+1.1
+
+­
+
+­
+
+­
+
+­
+
+9.50
+
+3.6
+
+241
+
+1.6
+
+9.50
+
+4.0
+
+241
+
+1.8
+
+9.50
+
+3.6
+
+241
+
+1.6
+
+9.50
+
+4.8
+
+241
+
+2.2
+
+9.50
+
+5.5
+
+241
+
+2.5
+
+10.00
+
+6.8
+
+254
+
+3.1
+
+10.00
+
+7.5
+
+254
+
+3.4
+
+10.00
+
+8.6
+
+254
+
+3.9
+
+11.50
+
+15.0
+
+292
+
+6.8
+
+11.50
+
+16.0
+
+292
+
+7.3
+
+12.00
+
+24.0
+
+305
+
+10.9
+
+12.00
+
+26.0
+
+305
+
+11.8
+
+13.00
+
+40.0
+
+330
+
+18.1
+
+13.00
+
+43.0
+
+330
+
+19.5
+
+14.00
+
+52.5
+
+356
+
+23.8
+
+14.00
+
+57.0
+
+356
+
+25.9
+
+17.16 2810 Rev V Updated 03/2025
+victaulic.com
+
+© 2025 Victaulic Company. All rights reserved.
+26
+
+victaulic.com
+4.1 DIMENSIONS (CONTINUED) Cap No. 460H SS
+T
+
+Size
+
+Nominal
+
+Actual Outside Diameter
+
+inches DN
+
+inches mm
+
+3/4 DN20
+
+1.050 26.9
+
+1 DN25
+
+1.315 33.7
+
+11/4 DN32 11/2 DN40
+
+1.660 42.4 1.900 48.3
+
+2 DN50
+
+2.375 60.3
+
+21/2
+
+2.875
+
+73.0
+
+DN65
+
+3.000 76.1
+
+3 DN80
+4 DN100
+
+3.500 88.9 4.500 114.3
+
+41/2
+
+5.000
+
+127.0
+
+DN125
+
+5.500 139.7
+
+5
+
+5.563
+
+141.3
+
+6 DN150
+
+6.500 165.1 6.625 168.3
+
+8 DN200
+
+8.625 219.1
+
+10 DN250
+
+10.750 273.0
+
+12 DN300
+
+12.750 323.9
+
+T inches
+mm
+0.88 22 0.88 22 1.00 25 1.00 25 1.00 25 1.00 25 1.00 25 1.00 25 1.00 25 1.00 25 1.00 25 1.00 25
+­
+1.00 25 1.25 32 1.25 32 1.25 32
+
+No. 460H SS (8 ­ 12" sizes)
+No. 460H (Flat) Cap
+Maximum Tap Size inches
+­ ­ 1/2 3/4 1 11/2 11/2 2 21/2
+­ 3 3
+­ 3 4 4 4
+
+Approx. Weight Each
+lbs kg 0.2 0.1 0.3 0.1 0.6 0.3 0.7 0.3 1.2 0.5
+­
+­
+2.6 1.2 4.6 2.1
+­
+­
+10.1 4.6
+­
+10.1 4.6 21.8 9.9 34.0 15.4 47.9 21.7
+
+T
+
+T inches
+mm ­
+­
+­
+­
+­
+­
+­
+­
+­
+­
+­
+­
+­
+­ 6.25 159 7.25 184 8.50 216
+
+No. 460H SS (¾ ­ 6" sizes)
+No. 460H (SWS) Cap
+Maximum Tap Size inches
+­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­
+
+Approx. Weight Each
+lbs kg ­
+­
+­
+­
+­
+­
+­
+­
+­
+­
+­
+­
+­
+­ 21.8 9.9 34.0 15.4 47.9 21.7
+
+17.16 2810 Rev V Updated 03/2025
+victaulic.com
+
+© 2025 Victaulic Company. All rights reserved.
+27
+
+victaulic.com 5.0PERFORMANCE Not Applicable
+6.0NOTIFICATIONS
+
+WARNING
+
+· Read and understand all instructions before attempting to install any Victaulic products.
+· Always verify that the piping system has been completely depressurized and drained immediately prior to installation, removal, adjustment, or maintenance of any Victaulic products.
+· Confirm that any equipment, branch lines, or sections of piping that may have been isolated for/during testing or due to valve closures/ positioning are identified, depressurized, and drained immediately prior to installation, removal, adjustment, or maintenance of any Victaulic products.
+· Always read and follow the I-ENDCAP, Victaulic End Cap Installation Safety Instructions, which can be downloaded at Victaulic.com.
+· Wear safety glasses, hardhat, foot protection, and hearing protection.
+· It is the system designer's responsibility to verify suitability of stainless steel components for use with the intended fluid media within the piping system and external environment.
+· The material specifier shall evaluate the effect of chemical composition, pH level, operating temperature, chloride level, oxygen level, and flow rate on stainless steel components to confirm system life will be acceptable for the intended service.
+· Always reference Victaulic publication 17.01 for stainless steel pipe end preparation and grooving roll set requirements. Grooving roll sets for stainless steel pipe must be ordered separately.
+Failure to follow these instructions could compromise system integrity or cause system failure, resulting in death or serious personal injury and property damage.
+
+WARNING
+· Victaulic RX roll sets must be used when grooving light-wall/thin-wall stainless steel pipe for use with Victaulic Couplings. Failure to use Victaulic RX roll sets when grooving light-wall/thin-wall stainless steel pipe may cause joint failure, resulting in serious personal injury and/or property damage.
+NOTICE
+· Victaulic RX grooving rolls must be ordered separately. They are identified by a silver color and the designation RX on the front of the roll sets.
+
+7.0 REFERENCE MATERIALS
+05.01: Seal Selection Guide 17.01: Stainless Steel Pipe End Preparation 17.09: Victaulic Grooved Couplings Performance Data for Stainless Steel Pipe I-100: Victaulic Field Installation Instruction Handbook
+
+User Responsibility for Product Selection and Suitability Each user bears final responsibility for making a determination as to the suitability of Victaulic products for a particular end-use application, in accordance with industry standards and project specifications, as well as Victaulic performance, maintenance, safety, and warning instructions. Nothing in this or any other document, nor any verbal recommendation, advice, or opinion from any Victaulic employee, shall be deemed to alter, vary, supersede, or waive any provision of Victaulic Company's standard conditions of sale, installation guide, or this disclaimer.
+Intellectual Property Rights No statement contained herein concerning a possible or suggested use of any material, product, service, or design is intended, or should be constructed, to grant any license under any patent or other intellectual property right of Victaulic or any of its subsidaries or affiliates covering such use or design, or as a recommendation for the use of such material, product, service, or design in the infringement of any patent or other intellectual property right. The terms "Patented" or "Patent Pending" refer to design or utility patents or patent applications for articles and/or methods of use in the United States and/or other countries.
+
+Note This product shall be manufactured by Victaulic or to Victaulic specifications. All products to be installed in accordance with current Victaulic installation/assembly instructions. Victaulic reserves the right to change product specifications, designs and standard equipment without notice and without incurring obligations.
+Installation Reference should always be made to the Victaulic installation handbook or installation instructions of the product you are installing. Handbooks are included with each shipment of Victaulic products, providing complete installation and assembly data, and are available in PDF format on our website at www.victaulic.com.
+Warranty Refer to the Warranty section of the current Price List or contact Victaulic for details.
+Trademarks Victaulic and all other Victaulic marks are the trademarks or registered trademarks of Victaulic Company, and/or its affiliated entities, in the U.S. and/or other countries.
+
+17.16 2810 Rev V Updated 03/2025
+victaulic.com
+
+© 2025 Victaulic Company. All rights reserved.
+28
+
+

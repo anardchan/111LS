@@ -1,0 +1,2443 @@
+Victaulic® Stainless Steel OGS Fittings
+
+                                                                                                                        17.16
+
+1.0 PRODUCT DESCRIPTION
+Available Sizes
+ · ¾ ­ 12"/DN20 ­ DN300
+Maximum Working Pressure
+ · Fitting pressure ratings are equivalent to the pressure ratings of the coupling used to install them. Coupling
+
+     pressure ratings are pipe wall thickness dependent.
+Function
+ · Connects pipe sections, provides change in direction, and adapts sizes or components.
+All fittings are supplied with Victaulic Original Groove System (OGS) grooves. Fittings are exclusively for use with
+Victaulic couplings, valves, accessories and pipe which feature ends containing the Victaulic OGS groove profile
+Codes and requirements
+ · Support hanger spacing correspond to ASME B31.1 Power Piping Code and ASME B31.9 Building Services
+
+     Piping Code
+Available Fitting Wall Thicknesses
+ · Schedule 10S Fittings: See Sections 3.0 and 4.0
+ · Schedule 40S Fittings: See Sections 3.1 and 4.1
+
+NOTE
+  · Schedule 40S Fittings are designated with H
+
+2.0CERTIFICATION/LISTINGS
+
+NOTES
+  · See Victaulic submittal publication 10.01 for details
+  · See Victaulic submittal publication 02.06 for potable water approvals if applicable.
+
+ALWAYS REFER TO ANY NOTIFICATIONS AT THE END OF THIS DOCUMENT REGARDING PRODUCT INSTALLATION, MAINTENANCE OR SUPPORT.
+
+victaulic.com                     © 2025 Victaulic Company. All rights reserved.
+
+17.16 2810 Rev V Updated 03/2025                               1
+victaulic.com
+
+3.0 MATERIAL SPECIFICATIONS
+
+Schedule 10S Material Specifications:
+Note: Fittings are optionally available in Schedule 5S for 3 ­ 12"/80 - 300mm.
+
+Elbows:
+ · Standard: Schedule 10S, Type 304L or 316L stainless steel roll grooved from material conforming to A 403/A
+
+     403M, or pipe conforming to ASTM A 312/A 312M, or sheet conforming to ASTM A 240/A 240M.
+ · Optional: 1 ­ 2½"/DN25 ­ 65 mm and 76.1 mm 90° and 45° Elbows available in Schedule 10S, Grade CF8M
+
+     (Type 316 stainless steel) conforming to ASTM A 351/A 351M, A 743/A 743M and A 774/A 744M.
+
+Tees & Reducing Tees:
+ · Standard: Schedule 10S, Type 304L or 316L stainless steel roll grooved from material conforming to A 403/A
+
+     403M, or pipe conforming to ASTM A 312/A 312M, or sheet conforming to ASTM A 240/A 240M.
+ · Optional: 1½ ­ 2½"/DN40 ­ 65 mm and 76.1mm Tees available in Schedule 10S, Grade CF8M (Type 316
+
+     stainless steel) conforming to ASTM A 351/A 351M, A 743/A 743M and A 774/A 744M.
+
+Laterals, True Wyes, Crosses:
+ · Standard: Schedule 10S, Type 304L or 316L stainless steel roll grooved from material conforming to A 403/A
+
+     403M, or pipe conforming to ASTM A 312/A 312M, or sheet conforming to ASTM A 240/A 240M.
+
+Adapter Nipples:
+ · Standard: Schedule 10S, Type 304L or 316L stainless steel roll grooved from material conforming to A 403/A
+
+     403M, or pipe conforming to ASTM A 312/A 312M, or sheet conforming to ASTM A 240/A 240M.
+
+Concentric Reducers:
+ · Standard: 1½ x ¾ ­ 2½" x 2"/DN40 x DN20 ­ 65 mm x DN50 and 76.1 x 60.3 mm Schedule 10S, Grade CF8M
+
+     (Type 316 stainless steel) conforming to ASTM A 351/A 351M, A 743/A 743M and A 774/A 744M.
+ · Standard: 3 x 1 ­ 12 x 10"/DN80 x DN25 ­ DN300 x DN250 Schedule 10S, Type 304L or 316L stainless steel
+
+     roll grooved from material conforming to A 403/A 403M, or pipe conforming to ASTM A 312/A 312M, or sheet
+     conforming to ASTM A 240/A 240M.
+
+Eccentric Reducers:
+ · Standard: Schedule 10S, Type 304L or 316L stainless steel roll grooved from material conforming to A 403/A
+
+     403M, or pipe conforming to ASTM A 312/A 312M, or sheet conforming to ASTM A 240/A 240M.
+
+Caps:
+ · Standard: For use with Schedule 10S pipe, Schedule 10S, Grade CF8M (Type 316 stainless steel) conforming to
+
+     ASTM A 351/A 351M, A 743/A 743M and A 774/A 744M.
+
+17.16 2810 Rev V Updated 03/2025  © 2025 Victaulic Company. All rights reserved.
+
+victaulic.com                                                  2
+victaulic.com
+
+3.1 MATERIAL SPECIFICATIONS
+
+Schedule 40S Material Specifications:
+Note: All fittings in this section are segmentally welded stainless steel unless otherwise noted
+
+Elbows:
+ · Standard: Schedule 40S, Type 304L or 316L stainless steel roll or cut grooved from material conforming to A
+
+     403/A 403M, or pipe conforming to ASTM A 312/A 312M, or sheet conforming to ASTM A 240/A 240M.
+ · Optional: 2 ­ 3"/DN40 ­ DN80 90° and 45° Elbows available in Schedule 40S, Grade CF8M (Type 316 stainless
+
+     steel) conforming to ASTM A 351/A 351M, A 743/A 743M and A 774/A 744M
+
+Tees & Reducing Tees:
+ · Standard: Schedule 40S, Type 304L or 316L stainless steel roll or cut grooved from material conforming to A
+
+     403/A 403M, or pipe conforming to ASTM A 312/A 312M, or sheet conforming to ASTM A 240/A 240M.
+ · Optional: 2 ­ 3"/DN40 ­ DN80 Tees & 3 x 2½"/DN80 x 65 mm Reducing Tees available in Schedule 40S, Grade
+
+     CF8M (Type 316 stainless steel) conforming to ASTM A 351/A 351M, A 743/A 743M and A 774/A 744M
+
+Laterals, True Wyes, Crosses:
+ · Standard: Schedule 40S, Type 304L or 316L stainless steel roll or cut grooved from material conforming to A
+
+     403/A 403M, or pipe conforming to ASTM A 312/A 312M, or sheet conforming to ASTM A 240/A 240M.
+
+Adapter Nipples:
+ · Standard: Schedule 40S, Type 304L or 316L stainless steel roll or cut grooved from material conforming to A
+
+     403/A 403M, or pipe conforming to ASTM A 312/A 312M, or sheet conforming to ASTM A 240/A 240M.
+
+Concentric & Eccentric Reducers:
+ · Standard: Schedule 40S, Type 304L or 316L stainless steel roll or cut grooved from material conforming to A
+
+     403/A 403M, or pipe conforming to ASTM A 312/A 312M, or sheet conforming to ASTM A 240/A 240M.
+
+Caps:
+ · Standard: For use with Schedule 40S pipe, Schedule 40S, Type 304L or 316L stainless steel roll or cut grooved
+
+     from material conforming to A 403/A 403M, or pipe conforming to ASTM A 312/A 312M, or sheet conforming to
+     ASTM A 240/A 240M.
+
+17.16 2810 Rev V Updated 03/2025  © 2025 Victaulic Company. All rights reserved.
+
+victaulic.com                                                  3
+victaulic.com
+
+4.0DIMENSIONS
+Elbows
+No. 410 SS 90° Long Radius Elbow
+No. 411 SS 45° Elbow
+
+                                                                C to E
+
+                                                                                                             C to E
+
+                                                         C                                                   C to E
+                                                        to E
+
+                                                            No. 410 SS                                       No. 411 SS
+
+         Size                           No. 410                No. 410                       No. 411                        No. 411
+                                       90° Elbow                (SWS)                       45° Elbow                        (SWS)
+                                                              90° Elbow                                                    45° Elbow
+
+Nominal         Actual   C to E        Approx.          C to E  Approx.               C to E  Approx.                C to E  Approx.
+               Outside                 Weight                   Weight                        Weight                         Weight
+               Diameter                 Each                     Each                          Each                           Each
+
+inches         inches    inches                   lbs   inches           lbs          inches           lbs           inches           lbs
+  DN            mm
+                         mm                       kg    mm               kg           mm               kg            mm               kg
+
+  3/4          1.050              ­               ­     2.50             0.6          ­                ­             1.75             ­
+DN20           26.9                                                                                                   44
+                                                        64               0.3
+
+  1            1.315     2.88                     0.7   2.88             0.8          2.00             0.6           2.25             0.8
+DN25           33.7
+                                  73              0.3   73               0.4          51               0.3           57               0.3
+
+ 11/4          1.660     3.13                     1.0   3.25             ­            2.00             0.8           2.38             ­
+DN32           42.4                                                                                                   60
+                                  79              0.5   83               ­            51               0.4
+
+ 11/2          1.900     3.50                     1.4   3.63             1.4          2.25             1.0           2.50             ­
+DN40           48.3                                                                                                   64
+               2.375              89              0.6   92               0.6          57               0.5
+  2            60.3
+DN50                     4.50                     2.2   4.38             1.6          2.75             1.6           2.75             1.3
+
+                         114                      1.0   111              0.7          70               0.7           70               0.6
+
+21/2           2.875     5.00                     3.3   5.13             4.0          2.75             2.2           3.13             3.1
+
+               73.0      127                      1.5   130              1.8          70               1.0           79               1.4
+
+               3.000     3.75                     2.1   ­                ­            2.25             2.1           ­                ­
+               76.1
+DN65                              95              1.0                                 57               0.9
+
+  3            3.500     4.50                     2.6   5.88             5.5          2.00             1.3           3.38             1.3
+DN80           88.9
+                         114                      1.2   149              2.5          51               0.6           86               0.6
+
+  31/2         4.000              ­               ­     6.63             4.7          ­                ­             3.63             ­
+DN90           101.6                                                                                                  92
+               4.500                                    168              2.1
+   4           114.3
+DN100                    6.00                     4.7   7.50             9.0          2.50             2.3           4.00             5.5
+
+                         152                      2.1   191              4.1          64               1.0           102              2.5
+
+               5.500     7.50                     7.8   ­                ­            3.13             2.3           ­                ­
+               139.7
+DN125                    191                      3.5                                 79               1.0
+
+5              5.563              ­               ­     9.25             15.4         ­                ­             4.88             6.4
+
+               141.3                                    235              7.0                                         124              2.9
+
+               6.500     9.00                     11.0  ­                ­            3.75             5.3           ­                ­
+               165.1
+                         229                      5.0                                 95               2.4
+
+   6           6.625     9.00                     11.0  10.75            15.0         3.75             5.5           5.50             ­
+DN150          168.3                                                                                                 140
+ 200A          216.3     229                      5.0   273              6.8          95               2.5
+
+                         12.00                    20.7  ­                ­            5.00             9.7           ­                ­
+
+                         305                      9.4                                 127              4.4
+
+   8           8.625     12.00                    21.2  14.25            21.2         5.00             11.0          7.25             ­
+DN200          219.1                                                                                                 184
+ 250A          267.4     305                      9.6   362              9.6          127              5.0
+
+                         15.00                    35.7  ­                ­            6.25             17.7          ­                ­
+
+                         381                      16.2                                159              8.0
+
+  10           10.750    15.00                    36.6  17.25            ­            6.25             18.5          8.50             ­
+DN250          273.0                                     438                                                         216
+ 300A          318.5     381                      16.6                                159              8.4
+
+                         18.00                    54.2  ­                ­            7.50             21.1          ­                ­
+
+                         457                      24.6                                191              9.6
+
+  12           12.750    18.00                    56.9  20.50            56.9         7.50             28.4          10.00            ­
+DN300          323.9                                                                                                  254
+                                  457             25.8  521              25.8         191              12.9
+
+17.16 2810 Rev V Updated 03/2025      © 2025 Victaulic Company. All rights reserved.
+
+victaulic.com                                                      4
+victaulic.com
+
+4.0 DIMENSIONS (CONTINUED)
+Elbows
+No 410-DR 90° Elbow
+
+                                                            C
+                                                           to E
+
+                                          C to E
+
+                                          H
+
+                                          1" NPT         G
+
+                                          Drain Tap              B
+
+                                             No. 410-DR
+
+        Size                                 No. 410-DR
+                                              90° Elbow
+
+Nominal   Actual      C to E         B          G                     H     Approx.
+         Outside      inches      inches     inches                 inches  Weight
+         Diameter                                                            Each
+                       mm          mm         mm                     mm
+inches        inches                                                           lb
+  DN           mm      4.38        1.63       2.75                   1.88      kg
+                       111          41         70                     48
+  2           2.375    5.13        1.63       2.75                   2.13      2.0
+DN50          60.3     130          41         70                     54       0.9
+                       5.88        1.63       2.75                   2.50      2.9
+21/2          2.875    149          41         70                     64       1.3
+                       7.50        1.63       2.75                   3.63      3.8
+              73.0     191          41         70                     92       1.7
+                      10.75        1.63       2.75                   4.63      6.4
+   3          3.500    273          41         70                    117       2.9
+DN80          88.9                                                            13.5
+              4.500                                                            6.1
+   4          114.3
+DN100
+
+   6          6.625
+DN150         168.3
+
+17.16 2810 Rev V Updated 03/2025  © 2025 Victaulic Company. All rights reserved.
+
+victaulic.com                                                  5
+victaulic.com
+
+4.0 DIMENSIONS (CONTINUED)
+Elbows
+No. 412 SS 22½° Elbow
+No. 413 SS 11¼° Elbow
+
+                                          C to E                                                   C to E
+
+                                           C                                                        C
+                                          to E                                                     to E
+
+                                          No. 412 SS                                               No. 413 SS
+
+         Size                                No.412                                                   No.413
+                                              (SWS)                                                    (SWS)
+                                          221/2° Elbow                                             111/4° Elbow
+
+Nominal         Actual            C to E                                          Approx.  C to E                Weight
+               Outside                                                            Weight                         Approx.
+               Diameter           inches                                           Each    inches                (Each)
+                                   mm                                                       mm
+inches         inches                                                                lbs                            lbs
+  DN            mm                 1.63                                              kg     1.38                    kg
+                                    41                                                       35
+   3/4         1.050               1.63                                              0.5    1.38                    0.2
+DN20            26.9                41                                               0.2     35                     0.1
+               1.315               1.75                                              0.5    1.38                    0.2
+   1            33.7                44                                               0.2     35                     0.1
+DN25           1.660               1.75                                              0.6    1.38                    0.4
+  11/4          42.4                44                                               0.3     35                     0.2
+DN32           1.900               1.88                                              0.9    1.38                    0.4
+  11/2          48.3                48                                               0.4     35                     0.2
+DN40           2.375               2.00                                              1.0    1.50                    0.7
+                60.3                51                                               0.5     38                     0.3
+   2           2.875                                                                 1.4    1.50                    0.7
+DN50            73.0                                                                 0.6     38                     0.3
+  21/2         3.000                                                                        1.50                    1.3
+                76.1              ­                                               ­          38                     0.6
+DN65           3.500                                                                        1.75                    1.2
+   3            88.9              2.25                                            1.7        44                     0.5
+               4.000                                                                        1.75
+DN80           101.6              57                                              0.8        44
+  31/2         4.500
+DN90           114.3              2.50                                            ­                              ­
+   4           5.500               64
+DN100          139.7
+               5.563              2.88                                            2.8                            1.7
+DN125          141.3                                                                                             0.8
+   5           6.625              73                                              1.3
+               168.3
+   6           8.625              2.88                                            3.3      ­                     ­
+DN150          219.1
+               10.750             73                                              1.5
+   8           273.0
+DN200          12.750             2.88                                            3.8      2.00                  ­
+               323.9                                                                        51
+  10                              73                                              1.7
+DN250
+                                  3.13                                            5.8      2.00                  3.4
+  12
+DN300                             79                                              2.6      51                    1.5
+
+                                  3.88                                            9.2      2.00                  4.6
+
+                                  98                                              4.2      51                    2.1
+
+                                  4.38                                            13.6     2.13                  5.3
+
+                                  111                                             6.2      54                    2.4
+
+                                  4.88                                            19.2     2.25                  14.1
+
+                                  124                                             8.7      57                    6.4
+
+17.16 2810 Rev V Updated 03/2025  © 2025 Victaulic Company. All rights reserved.
+
+victaulic.com                                                  6
+victaulic.com
+4.0 DIMENSIONS (CONTINUED)
+Tees
+No. 420 SS
+
+                                          C to E C to E                                             C
+                                                                                                   to E
+
+                                  C to E                                                    C
+                                                                                           to E
+                                          No. 420 SS
+                                                                                                     C
+                                                                                                    to E
+
+                                                                                                No. 420 SS
+
+         Size                             No. 420                                                  No. 420
+                                             Tee                                                    (SWS)
+
+                                                                                                      Tee
+
+Nominal         Actual            C to E                                          Approx.  C to E           Weight
+               Outside            inches                                          Weight                    Approx.
+               Diameter                                                            Each    inches           (Each)
+                                   mm                                                       mm
+inches         inches              2.25                                              lbs                       lbs
+  DN            mm                  57                                               kg     2.25               kg
+                                                                                     1.1     57                1.5
+  1            1.315                 ­                                               0.5    3.13               0.7
+DN25           33.7                                                                          79                1.5
+                                   3.38                                               ­     3.38               0.7
+ 11/4          1.660                86                                                       86                1.8
+DN32           42.4                2.75                                              2.2    3.25               0.8
+                                    70                                               1.0     83                2.7
+ 11/2          1.900               3.13                                              2.4    3.75               1.2
+DN40           48.3                 79                                               1.1     95                4.4
+                                   3.75                                              3.1    3.75               2.0
+  2            2.375                95                                               1.4     95
+DN50           60.3                3.75                                              4.5    4.25                ­
+                                    95                                               2.0    108
+21/2           2.875                                                                 3.1    4.63               3.3
+                                     ­                                               1.4    117                1.5
+               73.0                                                                         5.00
+                                   4.50                                               ­     127                 ­
+DN65           3.000               114                                                      5.25
+               76.1                5.25                                              4.9    133                4.1
+                                   133                                               2.2    5.50               1.9
+  3            3.500                                                                 7.9    140                7.9
+DN80           88.9                  ­                                               3.6    5.88               3.6
+                                                                                            149                9.1
+ 31/2          4.000               5.88                                               ­     6.50               4.1
+DN90           101.6               149                                                      165
+                                   5.88                                             11.2    7.75                ­
+   4           4.500               149                                               5.1    197
+DN100          114.3               7.75                                             11.7    7.75              12.9
+                                   197                                               5.3    197                5.8
+DN125          5.500               7.75                                             20.3    8.88              12.7
+               139.7               197                                               9.2    225                5.8
+                                   8.88                                             20.4    8.88              26.0
+5              5.563               225                                               9.3    225               11.8
+                                   8.88                                             33.9   10.38              50.7
+               141.3               225                                              15.4    264               23.0
+                                  10.38                                             34.4   10.00              42.1
+               6.500               264                                              15.6    254               19.1
+               165.1              10.38                                             48.4
+                                   264                                              22.0                        ­
+   6           6.625                                                                52.4
+DN150          168.3                                                                23.8
+
+200A           216.3
+
+   8           8.625
+DN200          219.1
+ 250A          267.4
+
+  10           10.750
+DN250          273.0
+ 300A          318.5
+
+  12           12.750                                                                                       ­
+DN300          323.9
+
+17.16 2810 Rev V Updated 03/2025  © 2025 Victaulic Company. All rights reserved.
+
+victaulic.com                                                  7
+victaulic.com
+
+4.0 DIMENSIONS (CONTINUED)
+Reducing Tees
+No. 425 SS
+
+                                                                                  C to E C to E                               C
+                                                                                                                             to E
+
+                                                                      C to E                                    C
+                                                                                                               to E
+
+                                                                                  No. 425 SS                              C
+                                                                                                                        to E
+
+                                                                                                                     No. 425 SS
+
+                      Size                                                    No. 425                                No. 425
+                                                                Grooved Branch Reducing Tee                           (SWS)
+                                                                                                       Grooved Branch Reducing Tee
+
+          Nominal                            Actual             C to E            C to E      Approx.  C to E        C to E        Approx.
+                                            Outside              Run              Branch      Weight    Run          Branch        Weight
+                                            Diameter                                           Each                                 Each
+
+          inches                            inches              inches            inches         lbs   inches        inches        lbs
+            DN                               mm
+                                                                mm                mm             kg    mm            mm            kg
+
+ 11/4  x   11/4    x    3/4       1.660  x  1.660     x  1.050  ­                 ­              ­     2.75          2.75          3.1
+DN25      DN25        DN20        42.4      42.4         26.9
+ 11/2                             1.900                  1.315                                         70            70            1.4
+DN40                    1         48.3                   33.7
+                      DN25                               1.050  ­                 ­              ­     2.75          2.75          ­
+  2                               2.375                  26.9
+DN50                    3/4       60.3                   1.315                                         70            70
+                      DN20                               33.7
+ 21/2  x   11/2    x              2.875  x  1.900     x  1.660  ­                 ­              ­     2.75          2.75          1.5
+          DN40          1         73.0      48.3         42.4
+DN65                  DN25                               1.050                                         70            70            0.7
+  3                    11/4       3.000                  26.9
+                      DN32        76.1                   1.315  ­                 ­              ­     2.75          2.75          1.5
+DN80                              3.500                  33.7
+                        3/4       88.9                   1.660                                         70            70            0.7
+                      DN20                               42.4
+                                                         1.900  ­                 ­              ­     2.75          2.75          1.5
+                        1                                48.3
+                      DN25                               1.050                                         70            70            0.7
+                       11/4                              26.9
+       x    2      x  DN32               x  2.375     x  1.315  ­                 ­              ­     3.25          3.25          2.7
+          DN50         11/2                 60.3         33.7
+                      DN40                               1.660                                         83            83            1.2
+                                                         42.4
+                        3/4                              1.900  ­                 ­              ­     3.25          3.25          2.3
+                      DN20                               48.3
+                                                         2.375                                         83            83            1.0
+                        1                                60.3
+                      DN25                               2.375  ­                 ­              ­     3.25          3.25          2.3
+                       11/4                              60.3
+                      DN32                               1.050                                         83            83            1.0
+                       11/2                              26.9
+                      DN40                               1.315  2.75              2.75           2.1   2.75          2.75          2.4
+                                                         33.7
+                        2                                1.660  70                70             1.0   70            70            1.1
+                      DN50                               42.4
+       x 21/2 x                          x  2.875     x  1.900  ­                 ­              ­     3.75          3.75          2.8
+                        2                   73.0         48.3
+                      DN50                               2.375                                         95            95            1.3
+                                                         60.3
+                        3/4                              2.875  ­                 ­              ­     3.75          3.75          3.0
+                      DN20                               73.0
+                                                         3.000                                         95            95            1.4
+                        1                                76.1
+                      DN25                                      ­                 ­              ­     3.75          3.75          3.5
+                       11/4
+                      DN32                                                                             95            95            1.6
+                       11/2
+                      DN40                                      ­                 ­              ­     3.75          3.75          4.4
+
+                        2                                                                              95            95            2.0
+                      DN50
+                       21/2                                     3.13              3.13           3.5   3.13          3.13          4.0
+
+                                                                79                79             1.6   79            79            1.8
+
+       x DN65 x                          x  3.000     x         3.75              3.75           6.3   3.75          3.75          ­
+                                            76.1
+                                                                95                95             2.9   95            95
+
+       x    3      x                     x  3.500     x         ­                 ­              ­     4.25          4.25          4.0
+          DN80                              88.9
+                                                                                                       108           108           1.8
+
+                                                                ­                 ­              ­     4.25          4.25          4.1
+
+                                                                                                       108           108           1.9
+
+                                                                ­                 ­              ­     4.25          4.25          4.3
+
+                                                                                                       108           108           2.0
+
+                                                                3.25              3.25           4.1   4.25          4.25          4.3
+
+                                                                83                83             1.9   108           108           2.0
+
+                                                                3.75              3.25           4.3   3.75          3.25          4.4
+
+                                                                95                83             2.0   95            83            2.0
+
+                                                                3.75              3.25           3.1   3.75          3.25          ­
+
+                                                                95                83             1.4   95            83
+
+                                                                3.75              3.25           3.1   3.75          3.25          ­
+
+                      DN65                                      95                83             1.4   95            83
+
+17.16 2810 Rev V Updated 03/2025  © 2025 Victaulic Company. All rights reserved.
+
+victaulic.com                                                  8
+victaulic.com
+
+4.0 DIMENSIONS (CONTINUED)
+Reducing Tees
+No. 425 SS
+
+                                                                                  C to E C to E                               C
+                                                                                                                             to E
+
+                                                                      C to E                                    C
+                                                                                                               to E
+
+                                                                                  No. 425 SS                              C
+                                                                                                                        to E
+
+                                                                                                                     No. 425 SS
+
+                            Size                                              No. 425                                No. 425
+                                                                Grooved Branch Reducing Tee                           (SWS)
+                                                                                                       Grooved Branch Reducing Tee
+
+          Nominal                            Actual             C to E            C to E      Approx.  C to E        C to E        Approx.
+                                            Outside              Run              Branch      Weight    Run          Branch        Weight
+                                            Diameter                                           Each                                 Each
+
+          inches                            inches              inches            inches         lbs   inches        inches        lbs
+            DN                               mm
+                                                                mm                mm             kg    mm            mm            kg
+
+ 31/2  x   31/2    x   11/2       4.000  x  4.000     x  1.900  ­                 ­              ­     4.63          4.63          ­
+DN90      DN90        DN40        101.6     101.6        48.3
+                                                         2.375                                         117           117
+                        2                                60.3
+                      DN50                               2.875  ­                 ­              ­     4.63          4.63          ­
+                       21/2                              73.0
+                                                         3.500                                         117           117
+                                                         88.9
+                                                         1.315  ­                 ­              ­     4.63          4.63          ­
+                                                         33.7
+                                                         1.660                                         117           117
+                                                         42.4
+                        3                                1.900  ­                 ­              ­     4.63          4.63          ­
+                      DN80                               48.3
+                                                         2.375                                         117           117
+                        1                                60.3
+   4   x     4     x  DN25        4.500  x  4.500     x  3.000  ­                 ­              ­     5.00          5.00          5.0
+DN100     DN100        11/4       114.3     114.3        76.1
+                      DN32                               2.875                                         127           127           2.3
+                       11/2                              73.0
+                      DN40                               3.500  ­                 ­              ­     5.00          5.00          5.3
+                                                         88.9
+                        2                                3.500                                         127           127           2.4
+                      DN50                               88.9
+                                                         4.500  ­                 ­              ­     5.00          5.00          5.6
+                                                         114.3
+                                                         1.315                                         127           127           2.5
+                                                         33.7
+                                                         1.900  4.50              3.88           4.9   4.50          3.88          4.9
+                                                         48.3
+                                                         2.375  114               98             2.2   114           98            2.2
+                                                         60.3
+                                                         2.875  4.50              3.88           4.9   4.50          3.88          4.9
+                                                         73.0
+                      DN65                               3.500  114               98             2.2   114           98            2.2
+                       21/2                              88.9
+                                                         4.500  4.50              3.88           4.9   4.50          3.88          4.9
+                                                         114.3
+                                                                114               98             2.2   114           98            2.2
+                                                         3.500
+                      3                                  88.9   4.50              3.88           4.9   4.50          3.88          4.9
+                                                         4.500
+                      DN80                               114.3  114               98             2.2   114           98            2.2
+                                                         5.500
+       x DN125 x        3         5.500  x  5.500     x  139.7  5.25              4.38           6.9   5.25          4.38          ­
+                      DN80        139.7     139.7
+DN125                                                           133               111            3.1   133           111
+   5                              5.563
+                      4           141.3                         5.25              4.63           7.9   5.25          4.63          12.1
+
+                      DN100                                     133               117            3.6   133           117           5.5
+
+       x  5        x    1                x  5.563     x         ­                 ­              ­     5.50          5.50          10.6
+                      DN25                  141.3
+                                                                                                       140           140           4.8
+
+                      11/2                                      ­                 ­              ­     5.50          5.50          ­
+
+                      DN40                                                                             140           140
+
+                      2                                         ­                 ­              ­     5.50          5.50          ­
+
+                      DN50                                                                             140           140
+
+                      21/2                                      ­                 ­              ­     5.50          5.50          ­
+
+                                                                                                       140           140
+
+                      3                                         ­                 ­              ­     5.50          5.50          11.6
+
+                      DN80                                                                             140           140           5.3
+
+                      4                                         ­                 ­              ­     5.50          5.50          8.6
+
+                      DN100                                                                            140           140           3.9
+
+       x              3           6.500  x  6.500     x         5.88              4.88           9.5   6.50          6.50          13.2
+                                            165.1
+                      DN80 165.1                                149               124            4.3   165           165           6.0
+
+                      4                                         5.88              5.13           9.5   6.50          6.50          16.5
+
+                      DN100                                     149               130            4.3   165           165           7.5
+
+                                                                5.88              5.38           10.4  6.50          6.50          17.6
+
+                      DN125                                     149               137            4.7   165           165           8.0
+
+17.16 2810 Rev V Updated 03/2025  © 2025 Victaulic Company. All rights reserved.
+
+victaulic.com                                                  9
+victaulic.com
+
+4.0 DIMENSIONS (CONTINUED)
+Reducing Tees
+No. 425 SS
+
+                                                                                  C to E C to E                               C
+                                                                                                                             to E
+
+                                                                       C to E                                   C
+                                                                                                               to E
+
+                                                                                  No. 425 SS                              C
+                                                                                                                        to E
+
+                                                                                                                     No. 425 SS
+
+                            Size                                               No. 425                               No. 425
+                                                                 Grooved Branch Reducing Tee                          (SWS)
+                                                                                                       Grooved Branch Reducing Tee
+
+          Nominal                             Actual             C to E           C to E      Approx.  C to E        C to E        Approx.
+                                             Outside              Run             Branch      Weight    Run          Branch        Weight
+                                             Diameter                                          Each                                 Each
+
+          inches                             inches              inches           inches         lbs   inches        inches        lbs
+            DN                                mm
+                                                                 mm               mm             kg    mm            mm            kg
+
+   6   x     6     x    1         6.625   x  6.625     x  1.315  ­                ­              ­     6.50          6.50          13.2
+DN150     DN150                   168.3      168.3        33.7
+                       11/2                               1.900                                        165           165           6.0
+   8                  DN40                                48.3
+DN200                                                     2.375  ­                ­              ­     6.50          6.50          12.8
+                        2                                 60.3
+                      DN50                                2.875                                        165           165           5.8
+                       21/2                               73.0
+                                                          3.000  6.50             5.50           22.0  6.50          6.50          22.0
+                                                          76.1
+                                                          3.500  165              140            10.0  165           165           10.0
+                                                          88.9
+                                                          4.500  ­                ­              ­     6.50          6.50          12.1
+                                                          114.3
+                                                          5.500                                        165           165           5.5
+                                                          139.7
+                                                          5.563  ­                ­              ­     6.50          6.50          13.2
+                                                          141.3
+                      DN65                                4.500                                        165           165           6.0
+                         3                                114.3
+                                                          5.500  5.88             4.88           8.8   6.50          6.50          22.4
+                      DN80                                139.7
+                         4                                6.500  149              124            4.0   165           165           10.2
+                                                          165.1
+                      DN100                               2.875  5.88             5.13           9.5   6.50          6.50          22.8
+                                                          73.0
+                                                          3.500  149              130            4.3   165           165           10.3
+                                                          88.9
+                                                          4.500  5.88             5.38           ­     6.50          6.50          ­
+                                                          114.3
+                      DN125                               5.500  149              137                  165           165
+                         5                                139.7
+                                                          5.563  ­                ­              ­     6.50          6.50          13.3
+                                                          141.3
+                                                          6.625                                        165           165           6.0
+                                                          168.3
+       x           x     4        8.515   x  8.515     x  5.500  7.75             6.25           18.1  7.75          7.75          20.9
+                      DN100       216.3      216.3        139.7
+                                                          6.500  197              159            8.2   197           197           9.5
+                                                          165.1
+                                                          8.515  7.75             6.50           17.6  ­             ­             ­
+                                                          216.3
+                      DN125                                      197              165            8.0
+
+                                                                 7.75             6.63           18.3  7.75          7.75          24.3
+
+                                                                 197              168            8.3   197           197           11.0
+
+       x     8     x  21/2        8.625   x  8.625     x         ­                ­              ­     7.75          7.75          35.0
+          DN200                   219.1      219.1
+                                                                                                       197           197           15.9
+
+                      3                                          ­                ­              ­     7.75          7.75          39.3
+
+                      DN80                                                                             197           197           17.8
+
+                      4                                          7.75             6.25           18.1  7.75          6.25          17.6
+
+                      DN100                                      197              159            8.2   197           159           8.0
+
+                                                                 7.75             6.50           ­     7.75          7.75          21.5
+
+                      DN125                                      197              165                  197           197           9.7
+                         5
+                                                                 ­                ­              ­     7.75          7.75          20.3
+
+                                                                                                       197           197           9.2
+
+                      6                                          7.75             6.63           18.5  7.75          6.63          20.3
+
+                      DN150                                      197              168            8.4   197           168           9.2
+
+       x           x DN125        10.528  x  10.528    x         8.88             7.75           35.0  8.50          8.50          28.7
+                                  267.4      267.4
+                                                                 225              197            15.9  216           216           13.0
+
+                                                                 8.88             7.75           29.5  ­             ­             ­
+
+                                                                 225              197            13.4
+
+                                                                 8.88             8.63           30.0  9.00          9.00          39.7
+
+                                                                 225              219            13.6  229           229           18.0
+
+17.16 2810 Rev V Updated 03/2025  © 2025 Victaulic Company. All rights reserved.
+
+victaulic.com                                                 10
+victaulic.com
+
+4.0 DIMENSIONS (CONTINUED)
+Reducing Tees
+No. 425 SS
+
+                                                                                  C to E C to E                               C
+                                                                                                                             to E
+
+                                                                        C to E                                  C
+                                                                                                               to E
+
+                                                                                  No. 425 SS                              C
+                                                                                                                        to E
+
+                                                                                                                     No. 425 SS
+
+                          Size                                                  No. 425                              No. 425
+                                                                  Grooved Branch Reducing Tee                         (SWS)
+                                                                                                       Grooved Branch Reducing Tee
+
+          Nominal                             Actual              C to E          C to E      Approx.  C to E        C to E        Approx.
+                                             Outside               Run            Branch      Weight    Run          Branch        Weight
+                                             Diameter                                          Each                                 Each
+
+          inches                             inches               inches          inches         lbs   inches        inches        lbs
+            DN                                mm
+                                                                  mm              mm             kg    mm            mm            kg
+
+  10   x    10     x    3         10.750  x  10.750    x  3.500   ­               ­              ­     9.00          9.00          29.0
+DN250     DN250       DN80        273.0      273.0         88.9
+                                                          4.500                                        229           229           13.2
+  12                                                      114.3
+DN300                 4                                   5.563   ­               ­              ­     9.00          9.00          63.0
+                                                          141.3
+                      DN100                               6.625                                        229           229           28.6
+                                                          168.3
+                      5                                   8.625   ­               ­              ­     9.00          9.00          ­
+                                                          219.1
+                                                          6.500                                        229           229
+                                                          165.1
+                      6                                   8.515   8.88            7.75           28.2  8.88          7.75          28.2
+                                                          216.3
+                      DN150                               10.528  225             197            12.8  225           197           12.8
+                                                          267.4
+                      8                                   3.500   8.88            8.63           31.3  8.88          8.63          ­
+                                                           88.9
+                      DN200                               6.625   225             219            14.2  225           219
+                                                          168.3
+       x           x              12.539  x  12.539    x  8.625   10.38           9.50           45.0  ­             ­             ­
+                                  318.5      318.5        219.1
+                                                          10.750  264             241            20.4
+                                                          273.0
+                                                                  10.38           9.50           39.6  ­             ­             ­
+
+                                                                  264             241            18.0
+
+                                                                  10.38           9.88           44.0  ­             ­             ­
+
+                                                                  264             251            20.0
+
+       x    12     x    3         12.750  x  12.750    x          ­               ­              ­     10.00         10.00         42.2
+          DN300       DN80        323.9      323.9
+                                                                                                       254           254           19.1
+
+                      6                                           ­               ­              ­     10.00         10.00         50.7
+
+                      DN150                                                                            254           254           23.0
+
+                      8                                           10.38           9.50           40.1  10.38         9.50          52.9
+
+                      DN200                                       264             241            18.2  264           241           24.0
+
+                      10                                          10.38           9.88           47.6  10.38         9.88          ­
+
+                      DN250                                       264             251            21.6  264           251
+
+17.16 2810 Rev V Updated 03/2025  © 2025 Victaulic Company. All rights reserved.
+
+victaulic.com                                                 11
+victaulic.com
+
+4.0 DIMENSIONS (CONTINUED)
+
+45º Laterals, True Wyes and Crosses
+No. 430 SS 45° Lateral
+No. 433 SS True Wye
+No. 435 SS Cross
+
+                                  C to SE           C to LE                                C to LE     C to LE  C to E C to E
+                                                                                                                                       C to E
+
+                                           C to LE                                C to SE                                       C to E
+
+                                           No. 430 SS                                      No. 433 SS               No. 435 SS
+
+         Size                                No.430                                          No.433                     No.435
+                                              (SWS)                                           (SWS)                      (SWS)
+                                           45° Lateral                                      True Wye                     Cross
+
+Nominal         Actual   C to LE             C to SE         Approx.  C to LE                C to SE   Weight   C to E  Weight
+               Outside                        inches         Weight                           inches   Approx.          Approx.
+               Diameter  inches                              (Each)   inches                           (Each)           (Each)
+                           mm                   mm                      mm                     mm
+inches         inches                           2.00            lbs                            2.00       lbs   inches          lbs
+  DN            mm         4.50                  51             kg      2.25                    51        kg
+                           114                  2.25                     57                    2.25       0.6   mm              kg
+                           5.00                  57             0.8     2.25                    57        0.3
+  3/4          1.050       127                  2.50            0.4      57                    2.50       0.9   2.25            0.7
+DN20           26.9        5.75                  64             1.4     2.75                    64        0.4
+                           146                  2.75            0.6      70                    2.75       1.2   57              0.3
+                           6.25                  70             1.9     2.75                    70        0.5
+  1            1.315       159                  2.75            0.9      70                    2.75       1.4   2.25            1.1
+DN25           33.7        7.00                  70             2.6     3.25                    70        0.6
+ 11/4          1.660       178                  3.00            1.2      83                    3.00       1.8   57              0.5
+DN32           42.4        7.75                  76             3.3     3.75                    76        0.8
+                           197                  3.25            1.5      95                    3.25       2.5   2.75            1.6
+                           8.50                  83             5.3     4.25                    83        1.1
+                           216                  3.50            2.4     108                    3.50       3.4   70              0.7
+                          10.00                  89             6.5     4.63                    89        1.5
+ 11/2          1.900       254                  3.75            2.9     117                    3.75             2.75            1.9
+DN40           48.3       10.50                  95                     5.00                    95         ­
+                           267                  4.00             ­      127                    4.00             70              0.9
+                          12.50                 102                     5.50                    102       5.1
+  2            2.375       318                  4.50           11.2     140                    4.50       2.3   3.25            2.7
+DN50           60.3       14.00                 114             5.1     6.50                    114
+                           356                  6.00           24.8     165                    6.00        ­    83              1.2
+                          18.00                 152            11.2     7.75                    152
+21/2           2.875       457                  6.50           20.9     197                    6.50      10.7   3.75            3.6
+                          20.50                 165             9.5     9.00                    165       4.9
+               73.0        521                  7.00           33.1     229                    7.00      16.6   95              1.6
+                          23.00                 178            15.0    10.00                    178       7.5
+  3            3.500       584                                 47.5     254                              31.6   4.25            5.8
+DN80           88.9                                            21.5                                      14.3
+ 31/2          4.000                                           79.2                                      38.4   108             2.6
+DN90           101.6                                           35.9                                      17.4
+                                                                                                                4.63            ­
+                                                                                                                117
+
+   4           4.500                                                                                            5.00            8.0
+DN100          114.3
+                                                                                                                127             3.6
+
+5              5.563                                                                                            5.50            ­
+                                                                                                                140
+               141.3
+
+   6           6.625                                                                                            6.50            13.4
+DN150          168.3
+                                                                                                                165             6.1
+
+   8           8.625                                                                                            7.75            22.1
+DN200          219.1
+               10.750                                                                                           197             10.0
+  10           273.0
+DN250                                                                                                           9.00            54.9
+
+                                                                                                                229             24.9
+
+  12           12.750                                                                                           10.00           52.8
+DN300          323.9
+                                                                                                                254             23.9
+
+17.16 2810 Rev V Updated 03/2025  © 2025 Victaulic Company. All rights reserved.
+
+victaulic.com                                                 12
+victaulic.com                                                                                                                     E to E
+
+4.0 DIMENSIONS (CONTINUED)
+Adapter Nipples
+No. 442 SS Grv. x Bev.
+No. 443 SS Grv. x Grv.
+
+                                                                                                         E to E
+
+                                          No. 442 SS                                                                              No. 443 SS
+
+         Size                                 No.442                                                                                  No.443
+                                          Adapter Nipple                                                                          Adapter Nipple
+
+                                            GRV X BEV                                                                               GRV XGRV
+
+Nominal         Actual            E to E                                                                         Approx.  E to E                  Approx.
+               Outside                                                                                           Weight                           Weight
+               Diameter                                                                                           Each)                            Each)
+
+inches         inches             inches                                                                         lbs      inches                  lbs
+  DN            mm
+                                  mm                                                                             kg       mm                      kg
+
+   3/4         1.050              3.00                                                                           0.2      3.00                    0.2
+DN20            26.9
+               1.315              76                                                                             0.1      76                      0.1
+   1            33.7
+DN25           1.660              3.00                                                                           0.3      3.00                    0.3
+  11/4          42.4
+DN32           1.900              76                                                                             0.1      76                      0.1
+  11/2          48.3
+DN40           2.375              4.00                                                                           0.6      4.00                    0.6
+                60.3
+   2           2.875              102                                                                            0.3      102                     0.3
+DN50            73.0
+  21/2         3.500              4.00                                                                           0.7      4.00                    0.7
+                88.9
+   3           4.000              102                                                                            0.3      102                     0.3
+DN80           101.6
+  31/2         4.500              4.00                                                                           0.8      4.00                    0.8
+DN90           114.3
+               5.500              102                                                                            0.4      102                     0.4
+   4           139.7
+DN100          5.563              4.00                                                                           1.3      4.00                    1.3
+               141.3
+DN125          6.625              102                                                                            0.6      102                     0.6
+   5           168.3
+               8.625              4.00                                                                           1.3      4.00                    1.3
+   6           219.1
+DN150          10.750             102                                                                            0.6      102                     0.6
+               273.0
+   8           12.750             4.00                                                                           ­        4.00                    ­
+DN200          323.9              102                                                                                     102
+
+  10                              6.00                                                                           2.8      6.00                    2.8
+DN250
+                                  152                                                                            1.3      152                     1.3
+  12
+DN300                             6.00                                                                           4.4      ­                       ­
+
+                                  152                                                                            2.0
+
+                                  6.00                                                                           ­        6.00                    ­
+                                  152                                                                                     152
+
+                                  6.00                                                                           4.5      6.00                    4.5
+
+                                  152                                                                            2.0      152                     2.0
+
+                                  6.00                                                                           6.5      6.00                    6.5
+
+                                  152                                                                            2.9      152                     2.9
+
+                                  8.00                                                                           12.2     8.00                    12.2
+
+                                  203                                                                            5.5      203                     5.5
+
+                                  8.00                                                                           15.8     8.00                    15.8
+
+                                  203                                                                            7.2      203                     7.2
+
+17.16 2810 Rev V Updated 03/2025  © 2025 Victaulic Company. All rights reserved.
+
+victaulic.com                                                 13
+victaulic.com
+
+4.0 DIMENSIONS (CONTINUED)
+Concentric Reducers
+
+No. 450 SS                                                     E to E                                            E to E
+No. 451 SS
+
+                                                   No. 450 SS                                         No. 451 SS
+
+                     Size                         No. 450                     No. 450               No. 451                    No. 451
+                                           Concentric Reducer                  (SWS)          Eccentric Reducer                 (SWS)
+                                                                       Concentric Reducer                                Eccentric Reducer
+
+      Nominal               Actual         E to E  Approx.             E to E        Approx.  E to E  Approx.            E to E  Approx.
+                           Outside                 Weight                            Weight           Weight                     Weight
+                           Diameter                 Each                              Each             Each                       Each
+
+       inches               inches         inches  lbs                 inches        lbs      inches  lbs                inches  lbs
+         DN                  mm
+                                           mm      kg                  mm            kg       mm      kg                 mm      kg
+
+  1    x    3/4      1.315  x       1.050  ­       ­                   8.00          ­        ­       ­                  8.00    ­
+DN25      DN20       33.7           26.9                               203                                               203
+
+ 11/4  x    3/4      1.660  x       1.050  ­       ­                   8.00          ­        ­       ­                  8.00    ­
+DN32      DN20       42.4           26.9                               203                                               203
+
+               1                    1.315  ­       ­                   8.00          ­        ­       ­                  8.00    ­
+                                                                       203                                               203
+          DN25                      33.7
+
+ 11/2  x    3/4      1.900  x       1.050  3.75    1.3                 8.50          ­        ­       ­                  8.50    ­
+DN40      DN20       48.3           26.9                                                                                 216
+                                           95      0.6                 216
+
+               1                    1.315  3.75    1.3                 8.50          ­        3.75    1.4                8.50    ­
+
+          DN25                      33.7   95      0.6                 216                    95      0.6                216
+
+               11/4                 1.660  3.75    1.5                 8.50          ­        3.75    1.5                8.50    ­
+
+          DN32                      42.4   95      0.7                 216                    95      0.7                216
+
+  2    x    3/4      2.375  x       1.050  3.75    2.0                 9.00          ­        ­       ­                  9.00    ­
+DN50      DN20       60.3           26.9                                                                                 229
+                                           95      0.9                 229
+
+               1                    1.315  3.75    2.1                 9.00          4.0      3.75    2.1                3.75    ­
+
+          DN25                      33.7   95      1.0                 229           1.8      95      1.0                95
+
+               11/4                 1.660  3.75    2.8                 9.00          ­        3.75    2.3                9.00    ­
+
+          DN32                      42.4   95      1.3                 229                    95      1.0                229
+
+               11/2                 1.900  5.00    1.3                 9.00          3.3      3.75    2.5                9.00    3.3
+
+          DN40                      48.3   127     0.6                 229           1.5      95      1.1                229     1.5
+
+21/2   x    3/4      2.875  x       1.050  ­       ­                   9.50          ­        ­       ­                  9.50    ­
+          DN20       73.0           26.9                               241                                               241
+
+               1                    1.315  5.00    3.0                 9.50          ­        ­       ­                  9.50    ­
+                                                                                                                         241
+          DN25                      33.7   127     1.4                 241
+
+               11/4                 1.660  5.00    2.3                 9.50          ­        ­       ­                  9.50    4.0
+
+          DN32                      42.4   127     1.0                 241                                               241     1.8
+
+               11/2                 1.900  5.00    2.3                 9.50          ­        5.00    3.0                5.00    3.0
+
+          DN40                      48.3   127     1.0                 241                    127     1.4                127     1.4
+
+               2                    2.375  5.00    1.7                 9.50          3.5      5.00    3.5                9.50    3.3
+
+          DN50                      60.3   127     0.8                 241           1.6      127     1.6                241     1.5
+
+       x    2        3.000  x       2.375  2.50    1.0                 ­             ­        ­       ­                  ­       ­
+          DN50       76.1           60.3
+DN65                                       64      0.5
+
+  3    x    3/4      3.500  x       1.050  ­       ­                   9.50          ­        ­       ­                  9.50    ­
+DN80      DN20       88.9           26.9                               241                                               241
+
+               1                    1.315  5.00    4.0                 9.50          4.0      5.00    4.0                9.50    4.0
+
+          DN25                      33.7   127     1.8                 241           1.8      127     1.8                241     1.8
+
+               11/4                 1.660  5.00    1.6                 9.50          ­        5.00    4.1                9.50    ­
+
+          DN32                      42.4   127     0.7                 241                    127     1.9                241
+
+               11/2                 1.900  5.00    1.6                 9.50          4.4      5.00    4.2                5.00    6.8
+
+          DN40                      48.3   127     0.7                 241           2.0      127     1.9                127     3.1
+
+               2                    2.375  5.00    1.6                 9.50          4.9      5.00    4.3                5.00    5.0
+
+          DN50                      60.3   127     0.7                 241           2.2      127     2.0                127     2.3
+
+               21/2                 2.875  5.00    1.5                 9.50          1.5      5.00    4.5                9.50    4.4
+
+                                    73.0   127     0.7                 241           0.7      127     2.0                241     2.0
+
+                                    3.000  5.00    1.5                 9.50          ­        ­       ­                  9.50    ­
+                                                                                                                         241
+          DN65                      76.1   127     0.7                 241
+            3
+ 31/2                4.000          3.500  ­       ­                   10.00         ­        ­       ­                  10.00   ­
+DN90      DN80                                                          254                                               254
+                     101.6          88.9
+
+17.16 2810 Rev V Updated 03/2025     © 2025 Victaulic Company. All rights reserved.
+
+victaulic.com                                                    14
+victaulic.com
+
+4.0 DIMENSIONS (CONTINUED)
+Concentric Reducers
+
+No. 450 SS                                                  E to E                                            E to E
+No. 451 SS
+
+                                                No. 450 SS                                         No. 451 SS
+
+                  Size                         No. 450                     No. 450               No. 451                    No. 451
+                                        Concentric Reducer                  (SWS)          Eccentric Reducer                 (SWS)
+                                                                    Concentric Reducer                                Eccentric Reducer
+
+   Nominal               Actual         E to E  Approx.             E to E        Approx.  E to E  Approx.            E to E  Approx.
+                        Outside                 Weight                            Weight           Weight                     Weight
+                        Diameter                 Each                              Each             Each                       Each
+
+   inches                inches         inches  lbs                 inches        lbs      inches  lbs                inches  lbs
+     DN                   mm
+                                        mm      kg                  mm            kg       mm      kg                 mm      kg
+
+   4   x    1     4.500  x       1.315  ­       ­                   10.00         ­        ­       ­                  10.00   ­
+DN100     DN25    114.3          33.7                                254                                               254
+           11/4
+          DN32                   1.660  ­       ­                   10.00         ­        ­       ­                  10.00   ­
+           11/2                                                      254                                               254
+          DN40                    42.4
+
+            2                    1.900  ­       ­                   10.00         ­        ­       ­                  10.00   ­
+          DN50                                                       254                                               254
+           21/2                   48.3
+
+                                 2.375  5.00    3.9                 10.00         5.5      5.00    4.8                5.00    5.0
+
+                                  60.3  127     1.8                 254           2.5      127     2.2                127     2.3
+
+                                 2.875  5.00    5.8                 10.00         5.8      5.00    5.8                10.00   6.6
+
+                                  73.0  127     2.6                 254           2.6      127     2.6                254     3.0
+
+                                 3.000  5.00    5.8                 10.00         ­        ­       ­                  10.00   ­
+                                        127                                                                            254
+          DN65                    76.1          2.6                 254
+
+            3                    3.500  5.00    2.0                 10.00         6.6      5.00    5.9                5.00    6.0
+
+          DN80                    88.9  127     0.9                 254           3.0      127     2.7                127     2.7
+
+            31/2                 4.000  ­       ­                   10.00         ­        ­       ­                  10.00   ­
+                                                                     254                                               254
+          DN90                   101.6
+
+DN125 x     3     5.500  x       3.500  5.00    2.6                 ­             ­        ­       ­                  ­       ­
+          DN80    139.7          88.9
+                                        127     1.2
+
+            4                    4.500  5.00    2.9                 ­             ­        ­       ­                  ­       ­
+
+          DN100                  114.3  127     1.3
+
+5      x    2     5.563  x       2.375  ­       ­                   11.00         ­        ­       ­                  11.00   ­
+          DN50    141.3          60.3                                279                                               279
+
+            21/2                 2.875  ­       ­                   11.00         ­        ­       ­                  11.00   ­
+                                                                     279                                               279
+                                  73.0
+
+            3                    3.500  ­       ­                   11.00         ­        ­       ­                  11.00   ­
+          DN80                                                       279                                               279
+           31/2                   88.9
+
+                                 4.000  ­       ­                   11.00         ­        ­       ­                  11.00   ­
+                                                                     279                                               279
+                                 101.6
+
+            4                    4.500  ­       ­                   11.00         6.6      ­       ­                  11.00   8.6
+
+          DN100                  114.3                              279           3.0                                 279     3.9
+
+       x    3     6.500  x       3.500  5.50    4.0                 ­             ­        ­       ­                  ­       ­
+          DN80    165.1          88.9
+                                        140     1.8
+
+            4                    4.500  5.50    4.2                 ­             ­        ­       ­                  ­       ­
+
+          DN100                  114.3  140     1.9
+
+                                 5.500  5.50    4.4                 ­             ­        ­       ­                  ­       ­
+
+          DN125                  139.7  140     2.0
+
+   6   x    1     6.625  x       1.315  ­       ­                   11.50         ­        ­       ­                  11.50   ­
+DN150     DN25    168.3          33.7                                292                                               292
+
+            11/2                 1.900  ­       ­                   11.50         ­        ­       ­                  11.50   ­
+                                                                     292                                               292
+          DN40                    48.3
+
+            2                    2.375  ­       ­                   11.50         ­        ­       ­                  11.50   ­
+                                                                     292                                               292
+          DN50                    60.3
+
+            21/2                 2.875  9.00    6.8                 11.50         ­        ­       ­                  9.00    ­
+                                        229                                                                           229
+                                  73.0          3.1                 292
+
+             3                   3.500  5.50    4.0                 11.50         16.0     5.50    6.9                11.50   11.0
+          DN80
+                                  88.9  140     1.8                 292           7.3      140     3.1                292     5.0
+             4
+          DN100                  4.500  5.50    4.2                 11.50         8.4      5.50    7.0                11.50   11.0
+
+                                 114.3  140     1.9                 292           3.8      140     3.2                292     5.0
+
+                                 5.500  5.50    4.5                 11.50         ­        ­       ­                  11.50   ­
+                                        140                                                                            292
+          DN125                  139.7          2.0                 292
+             5
+                                 5.563  5.50    4.5                 11.50         ­        ­       ­                  11.50   11.0
+                                        140
+                                 141.3          2.0                 292                                               292     5.0
+
+17.16 2810 Rev V Updated 03/2025  © 2025 Victaulic Company. All rights reserved.
+
+victaulic.com                                                 15
+victaulic.com
+
+4.0 DIMENSIONS (CONTINUED)
+Concentric Reducers
+
+No. 450 SS                                                    E to E                                            E to E
+No. 451 SS
+
+                                                  No. 450 SS                                         No. 451 SS
+
+                    Size                         No. 450                     No. 450               No. 451                    No. 451
+                                          Concentric Reducer                  (SWS)          Eccentric Reducer                 (SWS)
+                                                                      Concentric Reducer                                Eccentric Reducer
+
+Nominal                    Actual         E to E  Approx.             E to E        Approx.  E to E  Approx.            E to E  Approx.
+                          Outside                 Weight                            Weight           Weight                     Weight
+                          Diameter                 Each                              Each             Each                       Each
+
+      inches               inches         inches  lbs                 inches        lbs      inches  lbs                inches  lbs
+        DN                  mm
+                                          mm      kg                  mm            kg       mm      kg                 mm      kg
+
+       x     4      8.515   x      4.500  6.00    5.3                 ­             ­        ­       ­                  ­       ­
+          DN100     216.3          114.3
+                                   5.500  152     2.4
+                                   139.7
+                                   6.500  6.00    8.5                 ­             ­        ­       ­                  ­       ­
+                                   165.1
+          DN125                    2.875  152     3.9
+                                   73.0
+                                   3.500  6.00    6.6                 ­             ­        ­       ­                  ­       ­
+                                   88.9
+                                   4.500  152     3.0
+                                   114.3
+   8   x      21/2  8.625   x      5.500  ­       ­                   12.00         ­        ­       ­                  12.00   ­
+DN200               219.1          139.7                               305                                               305
+                                   6.500
+              3                    165.1  ­       ­                   12.00         ­        ­       ­                  12.00   7.0
+                                   6.625                               305
+          DN80                     168.3                                                                                305     3.2
+                                   6.500
+              4                    165.1  6.00    5.3                 12.00         14.8     6.00    11.2               12.00   ­
+                                   8.515
+          DN100                    216.3  152     2.4                 305           6.7      152     5.1                305
+                                   4.500
+              5                    114.3  6.00    6.1                 12.00         ­        ­       ­                  12.00   ­
+                                   5.500  152                                                                            305
+                                   139.7          2.8                 305
+                                   6.625
+                                   168.3  ­       ­                   12.00         ­        ­       ­                  12.00   ­
+                                   8.625                               305                                               305
+                                   219.1
+              6                    6.500  6.00    7.0                 12.00         ­        6.00    13.7               12.00   15.4
+          DN150                    165.1  152
+                                   8.515          3.2                 305                    152     6.2                305     7.0
+       x                           216.3
+250A                267.4 x        267.4  7.00    8.6                 ­             ­        ­       ­                  ­       ­
+
+                                          178     3.9
+
+                                          7.00    10.6                ­             ­        ­       ­                  ­       ­
+
+                                          178     4.8
+
+  10   x     4      10.750  x             ­       ­                   13.00         25.4     ­       ­                  13.00   ­
+DN250     DN100     273.0                                                                                                330
+                                                                      330           11.5
+
+              5                           ­       ­                   13.00         ­        ­       ­                  13.00   ­
+                                                                       330                                               330
+
+              6                           7.00    8.8                 13.00         43.0     7.00    ­                  13.00   ­
+          DN150                                                                              178                         330
+                                          178     4.0                 330           19.5
+              8
+          DN200                           7.00    11.5                13.00         25.4     7.00    ­                  13.00   11.0
+                                                                                             178
+       x                                  178     5.2                 330           11.5                                330     5.0
+
+300A                318.5 x               8.00    13.1                ­             ­        ­       ­                  ­       ­
+
+                                          203     5.9
+
+                                          8.00    13.2                ­             ­        ­       ­                  ­       ­
+
+                                          203     6.0
+
+              250A                        8.00    15.0                ­             ­        ­       ­                  ­       ­
+
+                                          203     6.8
+
+  12   x     4      12.750  x      4.500  ­       ­                   14.00         29.8     ­       ­                  14.00   ­
+DN300     DN100     323.9          114.3                                                                                 356
+                                                                      356           13.5
+
+              6                    6.625  ­       ­                   14.00         23.3     ­       ­                  14.00   ­
+                                                                                                                         356
+          DN150                    168.3                              356           10.6
+
+              8                    8.625  8.00    13.2                14.00         30.9     8.00    26.9               14.00   ­
+
+          DN200                    219.1  203     6.0                 356           14.0     203     12.2               356
+
+              10               10.750     8.00    17.0                14.00         39.0     8.00    30.0               14.00   ­
+
+          DN250                    273.0  203     7.7                 356           17.7     203     13.6               356
+
+17.16 2810 Rev V Updated 03/2025    © 2025 Victaulic Company. All rights reserved.
+
+victaulic.com                                                   16
+victaulic.com
+
+4.0 DIMENSIONS (CONTINUED)
+Cap
+No. 460 SS
+
+                                                                                                                                               T
+
+         Size                             No. 460                                               No. 460 SS                                        No. 460
+                                          (Casting)                                                                                                 (Flat)
+Nominal         Actual               T               Approx.                                        T                                                Cap    Approx.
+               Outside            inches     Cap     Weight                                      inches                                                     Weight
+               Diameter                   Maximum     Each                                                                                        Maximum    Each
+                                   mm     Tap Size                                                mm                                              Tap Size
+inches         inches              0.75                 lbs                                       0.88                                              inches     lbs
+  DN            mm                  19      inches      kg                                         22                                                          kg
+                                   0.75                 0.1                                       0.88                                                 ­       0.2
+  3/4          1.050                19         ­        0.1                                        22                                                  ­       0.1
+DN20           26.9                0.75        ­        0.2                                       1.00                                                 1/2     0.3
+               1.315                19         ­        0.1                                        25                                                  3/4     0.1
+  1            33.7                0.75        ­        0.3                                       1.00                                                 1       0.6
+DN25                                19         ­        0.1                                        25                                                 11/2     0.3
+                                   1.00        ­        0.4                                       1.00                                                11/2     0.7
+ 11/4          1.660                25         ­        0.2                                        25                                                  2       0.3
+DN32           42.4                1.00        1/2      0.6                                       1.00                                                21/2     1.2
+                                    25         1/2      0.3                                        25                                                          0.5
+ 11/2          1.900               1.00                 0.9                                       1.00                                                 ­       2.9
+DN40           48.3                 25         ­        0.4                                        25                                                  3       1.3
+                                   1.00        3/4      1.1                                       1.00                                                 3
+  2            2.375                25                  0.5                                        25                                                           ­
+DN50           60.3                1.13        ­        1.1                                       1.00                                                 ­
+                                    29         3/4      0.5                                        25                                                  3       2.6
+ 21/2          2.875                           3/4      1.8                                       1.00                                                         1.2
+DN65           73.0                  ­         3/4      0.8                                        25                                                  ­       4.6
+               3.000                           3/4                                                1.00                                                 4       2.1
+               76.1                1.38        2         ­                                         25
+                                    35         2                                                  1.00                                                 ­        ­
+  3            3.500                           2        1.8                                        25                                                  4
+DN80           88.9                  ­         2        0.8                                                                                                     ­
+                                                                                                    ­                                                  ­
+   4           4.500               1.75                  ­                                                                                             4      10.1
+DN100          114.3                44                                                            1.00                                                         4.6
+                                   1.75                 4.1                                        25
+41/2           5.000                44                  1.8                                                                                                     ­
+                                   2.25                 4.0                                         ­
+               127.0                57                  1.8                                                                                                   10.1
+                                   2.25                 7.0                                       1.25                                                         4.6
+DN125          5.500                57                  3.2                                        32
+   5           139.7               2.75                 7.0                                                                                                     ­
+               5.563                70                  3.2                                         ­
+               141.3               2.75                 7.5                                                                                                   21.8
+                                    70                  3.4                                       1.25                                                         9.9
+               6.500               3.25                17.8                                        32
+               165.1                83                  8.1                                                                                                     ­
+                                   3.25                                                             ­
+   6           6.625                83                   ­                                                                                                    34.0
+DN150          168.3                                                                              1.25                                                        15.4
+                                                       26.7                                        32
+200A           216.3                                   12.1                                                                                                     ­
+
+   8           8.625                                                                                                                                          47.9
+DN200          219.1                                                                                                                                          21.7
+ 250A          267.4
+
+  10           10.750
+DN250          273.0
+ 300A          318.5
+
+  12           12.750
+DN300          323.9
+
+NOTE
+· End caps are available with an NPT/BSPT tapped port. Contact Victaulic for more information.
+
+17.16 2810 Rev V Updated 03/2025  © 2025 Victaulic Company. All rights reserved.
+
+victaulic.com                                                 17
+victaulic.com                                                                                                                           C to E
+
+4.1DIMENSIONS
+Elbows
+No. 410H SS 90° Long Radius Elbow
+No. 411H SS 45° Elbow
+
+                                                                                         C to E
+
+                                                  C                                                                                C
+                                                  to                                                                              to E
+                                                  E
+
+                                                      No. 410H SS                                                                    No. 411H SS
+
+         Size                          No. 410H                                                  No. 410H              No. 411H                       No. 411H
+                                       90° Elbow                                                   (SWS)               45° Elbow                        (SWS)
+
+                                                                                                 90° Elbow                                            45° Elbow
+
+Nominal         Actual   C to E        Approx.         C to E                                    Approx.         C to E  Approx.                C to E  Approx.
+               Outside                 Weight                                                    Weight                  Weight                         Weight
+               Diameter                 Each                                                      Each                    Each                           Each
+
+inches         inches    inches                   lbs  inches                                               lbs  inches           lbs           inches           lbs
+  DN            mm
+                         mm                       kg   mm                                                   kg   mm               kg            mm               kg
+
+   3/4         1.050              ­               ­    2.50                                       0.6            ­                ­             1.75             ­
+DN20            26.9                                    64                                        0.3                                            44
+               1.315                                   2.88                                       0.7
+   1            33.7              ­               ­     73                                        0.3            ­                ­             2.25             0.6
+DN25           1.660                                   3.25                                       1.3
+  11/4          42.4                                    83                                        0.6                                           57               0.3
+DN32           1.900                                   3.63                                       1.4
+  11/2          48.3              ­               ­     92                                        0.6            ­                ­             2.38             0.9
+DN40           2.375                                   4.38                                       2.5
+                60.3                                    111                                       1.1                                           60               0.4
+   2           2.875                                   5.13                                       3.8
+DN50            73.0     3.50                     1.5   130                                       1.7            2.50             1.2           2.50             1.1
+  21/2         3.500                                   5.88                                       5.4
+                88.9              89              0.7   149                                       2.4            64               0.6           64               0.5
+   3           4.000                                   6.63
+DN80           101.6     4.38                     2.5   168                                        ­             2.75             1.8           2.75             2.4
+  31/2         4.500                                   7.50
+DN90           114.3              111             1.1   191                                      12.0            70               0.8           70               1.1
+               5.563                                   9.25                                       5.4
+   4           141.3     5.13                     4.1   235                                      10.7            3.13             2.9           3.13             2.8
+DN100          6.625                                   10.75                                      4.8
+               168.3              130             1.8   273                                      29.3            79               1.3           79               1.3
+   5           8.625                                   14.25                                     13.3
+               219.1     5.88                     6.7   362                                      59.0            3.38             4.5           3.38             4.1
+   6           10.750                                  17.25                                     26.8
+DN150          273.0              149             3.0   438                                      99.0            86               2.0           86               1.9
+               12.750                                  20.50                                     44.9
+   8           323.9              ­               ­     521                                      142.0           ­                ­             3.63             ­
+DN200                                                                                            64.4                                            92
+
+  10                              ­               ­                                                              ­                ­             4.00             4.8
+DN250
+                                                                                                                                                102              2.2
+  12
+DN300                             ­               ­                                                              ­                ­             4.88             8.1
+
+                                                                                                                                                124              3.7
+
+                                  ­               ­                                                              ­                ­             5.50             17.0
+
+                                                                                                                                                140              7.7
+
+                                  ­               ­                                                              ­                ­             7.25             34.0
+
+                                                                                                                                                184              15.4
+
+                                  ­               ­                                                              ­                ­             8.50             58.3
+
+                                                                                                                                                216              26.4
+
+                                  ­               ­                                                              ­                ­             10.00            85.0
+
+                                                                                                                                                254              38.6
+
+17.16 2810 Rev V Updated 03/2025      © 2025 Victaulic Company. All rights reserved.
+
+victaulic.com                                                     18
+victaulic.com
+
+4.1 DIMENSIONS (CONTINUED)
+Elbows
+No. 412H SS 22½° Elbow
+No. 413H SS 11¼° Elbow
+
+                                          C to E                                                   C to E
+
+                                           C                                                        C
+                                          to E                                                     to E
+
+                                          No. 412H SS                                              No. 413H SS
+
+         Size                               No.412H                                                  No.413H
+                                              (SWS)                                                    (SWS)
+
+                                          221/2° Elbow                                             111/4° Elbow
+
+Nominal         Actual            C to E                                          Approx.  C to E                Approx.
+               Outside                                                            Weight                         Weight
+               Diameter           inches                                           Each    inches                 Each
+                                   mm                                                       mm
+inches         inches                                                                lbs                            lbs
+  DN            mm                 1.63                                              kg     1.38                    kg
+                                    41                                                       35
+  3/4          1.050               1.63                                              0.7    1.38                    0.4
+DN20           26.9                 41                                               0.3     35                     0.2
+               1.315               1.75                                              0.6    1.38                    0.3
+  1            33.7                 44                                               0.3     35                     0.1
+DN25                               1.75                                              0.8    1.38                    0.5
+                                    44                                               0.4     35                     0.2
+ 11/4          1.660               1.88                                              0.8    1.38                    0.5
+DN32           42.4                 48                                               0.4     35                     0.2
+                                   2.00                                              1.4    1.50                    1.0
+ 11/2          1.900                51                                               0.6     38                     0.5
+DN40           48.3                2.25                                              2.3    1.50                    1.1
+                                    57                                               1.0     38                     0.5
+  2            2.375               2.25                                                     1.50
+DN50           60.3                 57                                                       38
+                                   2.50                                                     1.75
+ 21/2          2.875                64                                            ­          44                  ­
+DN65           73.0                2.88                                                     1.75
+               3.000                73                                                       44
+               76.1
+
+  3            3.500                                                              3.1                            2.1
+DN80           88.9                                                               1.4                            1.0
+
+ 31/2          4.000                                                              ­                              ­
+DN90           101.6
+
+   4           4.500                                                              5.6                            3.6
+DN100          114.3                                                              2.5                            1.6
+
+DN125          5.500              ­                                               ­        ­                     ­
+   5           139.7
+               5.563              2.88                                            ­        2.00                  ­
+               141.3               73                                                       51
+
+   6           6.625              3.13                                            12.2     2.00                  7.0
+DN150          168.3
+                                  79                                              5.5      51                    3.2
+
+   8           8.625              3.88                                            20.0     2.00                  10.1
+DN200          219.1
+                                  98                                              9.1      51                    4.6
+
+  10           10.750             4.38                                            30.0     2.13                  11.8
+DN250          273.0
+                                  111                                             13.6     54                    5.4
+
+  12           12.750             4.88                                            40.0     2.25                  29.3
+DN300          323.9
+                                  124                                             18.1     57                    13.3
+
+17.16 2810 Rev V Updated 03/2025  © 2025 Victaulic Company. All rights reserved.
+
+victaulic.com                                                 19
+victaulic.com
+
+4.1 DIMENSIONS (CONTINUED)
+Tees
+No. 420H SS
+
+                                                                                            C
+                                                                                           to E
+
+                                                                                        C
+                                                                                       to E
+
+                                                                                                 C
+                                                                                                to E
+
+                                                                                          No. 420H SS
+
+         Size                             No. 420H                                                             No. 420H
+                                              Tee                                                                (SWS)
+                                                                                                                   Tee
+
+Nominal         Actual            C to E                                          Approx.              C to E            Approx.
+               Outside            inches                                          Weight                                 Weight
+               Diameter                                                            Each                inches             Each
+                                   mm                                                                   mm
+inches         inches                                                                lbs                                    lbs
+  DN            mm                   ­                                               kg                 2.25                kg
+                                                                                                         57
+   1           1.315                                                                  ­                 2.75                0.9
+DN25            33.7                                                                                     70                 0.4
+  11/4         1.660              ­                                               ­                     2.75                1.5
+DN32            42.4                                                                                     70                 0.7
+               1.900              ­                                               ­                     3.25                1.7
+  11/2          48.3                                                                                     83                 0.8
+DN40           2.375              3.25                                            3.1                   3.75                2.2
+                60.3                                                                                     95                 1.0
+   2           2.875              83                                              1.4                   4.25                4.7
+DN50            73.0                                                                                    108                 2.1
+               3.500              3.75                                            5.7                   4.63                7.0
+  21/2          88.9                                                                                    117                 3.2
+               4.000              95                                              2.6                   5.00
+   3           101.6                                                                                    127                  ­
+DN80           4.500              4.25                                            8.5                   5.50
+               114.3                                                                                    140                13.0
+  31/2         5.563              108                                             3.8                   6.50                5.9
+DN90           141.3                                                                                    165                26.4
+               6.625              ­                                               ­                     7.75               12.0
+   4           168.3                                                                                    197                26.4
+DN100          8.625              ­                                               ­                     9.00               12.0
+               219.1                                                                                    229                46.1
+   5           10.750             ­                                               ­                    10.00               20.9
+               273.0                                                                                    254                71.5
+   6           12.750             ­                                               ­                                        32.4
+DN150          323.9                                                                                                      100.0
+                                  ­                                               ­                                        45.4
+   8
+DN200                             ­                                               ­
+
+  10                              ­                                               ­
+DN250
+
+  12
+DN300
+
+17.16 2810 Rev V Updated 03/2025  © 2025 Victaulic Company. All rights reserved.
+
+victaulic.com                                                 20
+victaulic.com
+
+4.1 DIMENSIONS (CONTINUED)
+Reducing Tees
+No. 425H SS
+
+                                                           C to E
+
+                                                                   C to E C to E
+                                                                       No. 425H SS
+
+                             Size                                       No. 425H                                 No. 425H
+                                                           Grooved Branch Reducing Tee                             (SWS)
+
+                                                                                                    Grooved Branch Reducing Tee
+
+          Nominal                       Actual             C to E                  C to E  Approx.  C to E  C to E  Approx.
+                                       Outside              Run                    Branch  Weight    Run    Branch  Weight
+                                       Diameter                                             Each                     Each
+
+          inches                       inches              inches                  inches  lbs      inches  inches  lbs
+            DN                          mm
+                                                           mm                      mm      kg       mm      mm      kg
+
+ 11/4  x   11/4    x    3/4  1.660  x  1.660     x  1.050  ­                       ­       ­        2.75    2.75    ­
+DN25      DN25        DN20   42.4      42.4         26.9
+                                                    1.315                                           70      70
+                                                    33.7
+                      1                             1.050  ­                       ­       ­        2.75    2.75    ­
+                                                    26.9
+                      DN25                          1.315                                           70      70
+                                                    33.7
+11/2      11/2        3/4    1.900     1.900        1.660  ­                       ­       ­        2.75    2.75    ­
+                             48.3      48.3         42.4
+DN40      DN40        DN20                          1.050                                           70      70
+                                                    26.9
+                      1                             1.315  ­                       ­       ­        2.75    2.75    ­
+                                                    33.7
+                      DN25                          1.660                                           70      70
+                                                    42.4
+                      11/4                          1.900  ­                       ­       ­        2.75    2.75    ­
+                                                    48.3
+                      DN32                          1.050                                           70      70
+                                                    26.9
+  2    x    2      x    3/4  2.375  x  2.375     x  1.315  ­                       ­       ­        3.25    3.25    2.7
+DN50      DN50        DN20   60.3      60.3         33.7
+                                                    1.660                                           83      83      1.2
+                                                    42.4
+                      1                             1.900  ­                       ­       ­        3.25    3.25    2.3
+                                                    48.3
+                      DN25                          2.375                                           83      83      1.0
+                                                    60.3
+                      11/4                          1.050  ­                       ­       ­        3.25    3.25    2.3
+                                                    26.9
+                      DN32                          1.315                                           83      83      1.0
+                                                    33.7
+                      11/2                          1.660  ­                       ­       ­        3.25    3.25    2.2
+                                                    42.4
+                      DN40                          1.900                                           83      83      1.0
+                                                    48.3
+21/2   x  21/2     x    3/4  2.875  x  2.875     x  2.375  ­                       ­       ­        3.75    3.75    2.8
+                      DN20   73.0      73.0         60.3
+                                                    2.875                                           95      95      1.3
+                                                    73.0
+                      1                             1.900  ­                       ­       ­        3.75    3.75    3.0
+                                                    48.3
+                      DN25                          2.375                                           95      95      1.4
+                                                    60.3
+                      11/4                          2.875  ­                       ­       ­        3.75    3.75    ­
+                                                    73.0
+                      DN32                          3.500                                           95      95
+                                                    88.9
+                      11/2                                 ­                       ­       ­        3.75    3.75    4.4
+
+                      DN40                                                                          95      95      2.0
+
+                      2                                    ­                       ­       ­        3.75    3.75    4.5
+
+                      DN50                                                                          95      95      2.0
+
+  3    x    3      x    3/4  3.500  x  3.500     x         ­                       ­       ­        4.25    4.25    4.0
+DN80      DN80        DN20   88.9      88.9
+                                                                                                    108     108     1.8
+
+                      1                                    ­                       ­       ­        4.25    4.25    4.1
+
+                      DN25                                                                          108     108     1.9
+
+                      11/4                                 ­                       ­       ­        4.25    4.25    4.3
+
+                      DN32                                                                          108     108     2.0
+
+                      11/2                                 ­                       ­       ­        4.25    4.25    4.3
+
+                      DN40                                                                          108     108     2.0
+
+                      2                                    ­                       ­       ­        4.25    4.25    5.2
+
+                      DN50                                                                          108     108     2.4
+
+                      21/2                                 4.25                    4.25    8.1      4.25    4.25    5.6
+
+                                                           108                     108     3.7      108     108     2.5
+
+ 31/2  x   31/2    x   11/2  4.000  x  4.000     x         ­                       ­       ­        4.63    4.63    ­
+DN90      DN90        DN40   101.6     101.6
+                                                                                                    117     117
+
+                      2                                    ­                       ­       ­        4.63    4.63    ­
+
+                      DN50                                                                          117     117
+
+                      21/2                                 ­                       ­       ­        4.63    4.63    ­
+
+                                                                                                    117     117
+
+                        3                                  ­                       ­       ­        4.63    4.63    ­
+                      DN80
+                                                                                                    117     117
+
+17.16 2810 Rev V Updated 03/2025   © 2025 Victaulic Company. All rights reserved.
+
+victaulic.com                                                  21
+victaulic.com
+
+4.1 DIMENSIONS (CONTINUED)
+Reducing Tees
+No. 425H SS
+
+                                                           C to E
+
+                                                                   C to E C to E
+                                                                       No. 425H SS
+
+                             Size                                       No. 425H                                 No. 425H
+                                                           Grooved Branch Reducing Tee                             (SWS)
+
+                                                                                                    Grooved Branch Reducing Tee
+
+          Nominal                       Actual             C to E                  C to E  Approx.  C to E  C to E  Approx.
+                                       Outside              Run                    Branch  Weight    Run    Branch  Weight
+                                       Diameter                                             Each                     Each
+
+          inches                       inches              inches                  inches  lbs      inches  inches  lbs
+            DN                          mm
+                                                           mm                      mm      kg       mm      mm      kg
+
+   4   x     4     x    1    4.500  x  4.500     x  1.315  ­                       ­       ­        5.00    5.00    5.0
+DN100     DN100       DN25   114.3     114.3        33.7
+                       11/4                         1.660                                           127     127     2.3
+                      DN32                          42.4
+                       11/2                         1.900  ­                       ­       ­        5.00    5.00    5.3
+                      DN40                          48.3
+                                                    2.375                                           127     127     2.4
+                        2                           60.3
+                      DN50                          2.875  ­                       ­       ­        5.00    5.00    5.6
+                       21/2                         73.0
+                                                    3.500                                           127     127     2.5
+                                                    88.9
+                                                    1.315  ­                       ­       ­        5.00    5.00    10.2
+                                                    33.7
+                                                    1.900                                           127     127     4.6
+                                                    48.3
+                                                    2.375  ­                       ­       ­        5.00    5.00    10.5
+                                                    60.3
+                                                    2.875                                           127     127     4.8
+                                                    73.0
+                      3                             3.500  ­                       ­       ­        5.00    5.00    11.6
+                                                    88.9
+                      DN80                          4.500                                           127     127     5.3
+                                                    114.3
+5      x  5        x    1    5.563  x  5.563     x  1.315  ­                       ­       ­        5.50    5.50    10.6
+                      DN25   141.3     141.3        33.7
+                                                    1.900                                           140     140     4.8
+                                                    48.3
+                      11/2                          2.375  ­                       ­       ­        5.50    5.50    ­
+                                                    60.3
+                      DN40                          2.875                                           140     140
+                                                    73.0
+                      2                             3.500  ­                       ­       ­        5.50    5.50    ­
+                                                    88.9
+                      DN50                          4.500                                           140     140
+                                                    114.3
+                      21/2                          5.563  ­                       ­       ­        5.50    5.50    ­
+                                                    141.3
+                                                    2.875                                           140     140
+                                                    73.0
+                      3                             3.500  ­                       ­       ­        5.50    5.50    11.6
+                                                    88.9
+                      DN80                          4.500                                           140     140     5.3
+                                                    114.3
+                      4                             5.563  ­                       ­       ­        5.50    5.50    8.6
+                                                    141.3
+                      DN100                         6.625                                           140     140     3.9
+                                                    168.3
+   6   x     6     x  1      6.625  x  6.625     x         ­                       ­       ­        6.50    6.50    ­
+DN150     DN150              168.3     168.3
+                                                                                                    165     165
+
+                      11/2                                 ­                       ­       ­        6.50    6.50    ­
+
+                      DN40                                                                          165     165
+
+                      2                                    ­                       ­       ­        6.50    6.50    22.0
+
+                      DN50                                                                          165     165     10.0
+
+                      21/2                                 ­                       ­       ­        6.50    6.50    22.0
+
+                                                                                                    165     165     10.0
+
+                         3                                 ­                       ­       ­        6.50    6.50    22.4
+                      DN80
+                                                                                                    165     165     10.2
+                         4
+                      DN100                                ­                       ­       ­        6.50    6.50    22.8
+
+                         5                                                                          165     165     10.3
+
+                                                           ­                       ­       ­        6.50    6.50    ­
+
+                                                                                                    165     165
+
+   8   x     8     x  21/2   8.625  x  8.625     x         ­                       ­       ­        7.75    7.75    35.0
+DN200     DN200              219.1     219.1
+                                                                                                    197     197     15.9
+
+                      3                                    ­                       ­       ­        7.75    7.75    39.3
+
+                      DN80                                                                          197     197     17.8
+
+                      4                                    ­                       ­       ­        7.75    7.75    45.0
+
+                      DN100                                                                         197     197     20.4
+
+                      5                                    ­                       ­       ­        7.75    7.75    ­
+
+                                                                                                    197     197
+
+                         6                                 ­                       ­       ­        7.75    7.75    43.0
+                      DN150
+                                                                                                    197     197     19.5
+
+17.16 2810 Rev V Updated 03/2025   © 2025 Victaulic Company. All rights reserved.
+
+victaulic.com                                                  22
+victaulic.com
+
+4.1 DIMENSIONS (CONTINUED)
+Reducing Tees
+No. 425H SS
+
+                                                             C to E
+
+                                                                     C to E C to E
+                                                                         No. 425H SS
+
+                             Size                                         No. 425H                               No. 425H
+                                                             Grooved Branch Reducing Tee                           (SWS)
+
+                                                                                                    Grooved Branch Reducing Tee
+
+          Nominal                        Actual              C to E                C to E  Approx.  C to E  C to E  Approx.
+                                        Outside               Run                  Branch  Weight    Run    Branch  Weight
+                                        Diameter                                            Each                     Each
+
+          inches                        inches               inches                inches  lbs      inches  inches  lbs
+            DN                           mm
+                                                             mm                    mm      kg       mm      mm      kg
+
+  10   x    10     x     3   10.750  x  10.750    x  3.500   ­                     ­       ­        9.00    9.00    62.5
+DN250     DN250       DN80   273.0      273.0         88.9
+                                                     4.500                                          229     229     28.3
+                         4                           114.3
+                      DN100                          5.563   ­                     ­       ­        9.00    9.00    63.0
+                                                     141.3
+                         5                           6.625                                          229     229     28.6
+                                                     168.3
+                                                     8.625   ­                     ­       ­        9.00    9.00    ­
+                                                     219.1
+                                                     6.625                                          229     229
+                                                     168.3
+                      6                              8.625   ­                     ­       ­        9.00    9.00    68.3
+                                                     219.1
+                      DN150                          10.750                                         229     229     31.0
+                                                     273.0
+                      8                                      ­                     ­       ­        9.00    9.00    71.0
+
+                      DN200                                                                         229     229     32.2
+
+  12   x    12     x     6   12.750  x  12.750    x          ­                     ­       ­        10.00   10.00   77.0
+DN300     DN300       DN150  323.9      323.9
+                                                                                                    254     254     34.9
+
+                      8                                      ­                     ­       ­        10.00   10.00   75.0
+
+                      DN200                                                                         254     254     34.0
+
+                      10                                     ­                     ­       ­        10.00   10.00   77.0
+
+                      DN250                                                                         254     254     34.9
+
+17.16 2810 Rev V Updated 03/2025   © 2025 Victaulic Company. All rights reserved.
+
+victaulic.com                                                  23
+victaulic.com
+
+4.1 DIMENSIONS (CONTINUED)
+
+45º Laterals, True Wyes and Crosses
+No. 430H SS 45° Lateral
+No. 433H SS True Wye
+No. 435H SS Cross
+
+                                  C to SE           C to LE                       C to LE  C to LE              C to E C to E
+                                                                                                                                       C to E
+
+                                           C to LE                                C to SE                                       C to E
+
+                                  No. 430H SS                                            No. 433H SS            No. 435H SS
+
+         Size                              No. 430H                                          No.433H                   No.435H
+                                              (SWS)                                            (SWS)                     (SWS)
+                                                                                                                         Cross
+                                           45 Laterall                                       True Wye
+
+Nominal         Actual   C to LE             C to SE         Approx.  C to LE     C to SE              Approx.  C to E  Approx.
+               Outside                        inches         Weight                                    Weight           Weight
+               Diameter  inches                               Each    inches      inches                Each             Each
+                           mm                  mm                       mm          mm
+inches         inches                          2.00             lbs                                       lbs   inches          lbs
+  DN            mm         4.50                 51              kg      2.25        2.00                  kg
+                           114                 2.25                      57          51                         mm              kg
+                           5.00                 57              1.0     2.25        2.25                  0.7
+   3/4         1.050       127                 2.50             0.5      57          57                   0.3   2.25             0.9
+DN20            26.9       5.75                 64              1.7     2.75        2.50                  1.1    57              0.4
+               1.315       146                 2.75             0.8      70          64                   0.5   2.25             1.3
+   1            33.7       6.25                 70              2.5     2.75        2.75                  1.5    57              0.6
+DN25           1.660       159                 2.75             1.1      70          70                   0.7   2.75             2.1
+  11/4          42.4       7.00                 70              3.5     3.25        2.75                  1.8    70              1.0
+DN32           1.900       178                 3.00             1.6      83          70                   0.8   2.75             2.5
+  11/2          48.3       7.75                 76              4.6     3.75        3.00                  2.5    70              1.1
+DN40           2.375       197                 3.25             2.1      95          76                   1.1   3.25             3.8
+                60.3       8.50                 83              9.0     4.25        3.25                  4.3    83              1.7
+   2           2.875       216                 3.50             4.1     108          83                   2.0   3.75             6.1
+DN50            73.0      10.00                 89             11.7     4.63        3.50                  6.1    95              2.8
+  21/2         3.500       254                 3.75             5.3     117          89                   2.8   4.25            10.5
+                88.9      10.50                 95                      5.00        3.75                         108             4.8
+   3           4.000       267                 4.00              ­      127          95                    ­    4.63
+DN80           101.6      12.50                102                      5.50        4.00                         117              ­
+  31/2         4.500       318                 4.50            22.2     140         102                  10.0   5.00
+DN90           114.3      14.00                114             10.1     6.50        4.50                  4.5    127            15.8
+               5.563       356                 6.00            33.1     165         114                  33.1   5.50             7.2
+   4           141.3      18.00                152             15.0     7.75        6.00                 15.0    140
+DN100          6.625       457                 6.50            43.6     197         152                  22.3   6.50              ­
+               168.3      20.50                165             19.8     9.00        6.50                 10.1    165
+   5           8.625       521                 7.00            72.0     229         165                  36.0   7.75            28.0
+               219.1      23.00                178             32.7    10.00        7.00                 16.3    197            12.7
+   6           10.750      584                                105.0     254         178                  69.9   9.00            48.0
+DN150          273.0                                           47.6                                      31.7    229            21.8
+               12.750                                         165.0                                      80.0   10.00           121.5
+   8           323.9                                           74.8                                      36.3    254            55.1
+DN200                                                                                                                           110.0
+                                                                                                                                49.9
+  10
+DN250
+
+  12
+DN300
+
+17.16 2810 Rev V Updated 03/2025  © 2025 Victaulic Company. All rights reserved.
+
+victaulic.com                                                 24
+victaulic.com
+
+4.1 DIMENSIONS (CONTINUED)
+
+Adapter Nipples
+
+No. 440H SS Grv. x Male Thd.
+No. 442H SS Grv. x Bev.
+No. 443H SS Grv. x Grv.
+
+                                          E to E                                        E to E                     E to E
+
+                                        No. 440H SS                                     No. 442H SS              No. 443H SS
+
+               Size                    No.440H                                           No.442H                  No.443H
+                                   Adapter Nipple                                     Adapter Nipple           Adapter Nipple
+                                  GRV X MALE THD
+                                                                                        GRV X BEV                GRV X GRV
+
+Nominal               Actual      E to E          Approx.  E to E                               Approx.    E to E          Approx.
+                     Outside                      Weight                                        Weight                     Weight
+                     Diameter                      Each                                          Each                       Each
+
+inches               inches       inches             lbs   inches                                     lbs  inches              lbs
+  DN                  mm
+                                  mm                 kg                           mm                  kg   mm                  kg
+
+   3/4               1.050        3.00               0.3                          3.00                0.3  3.00                0.3
+DN20                  26.9
+                     1.315        76                 0.1                          76                  0.1  76                  0.1
+   1                  33.7
+DN25                 1.660        3.00               0.4                          3.00                0.4  3.00                0.4
+  11/4                42.4
+DN32                 1.900        76                 0.2                          76                  0.2  76                  0.2
+  11/2                48.3
+DN40                 2.375        4.00               0.8                          4.00                0.8  4.00                0.8
+                      60.3
+   2                 2.875        102                0.4                          102                 0.4  102                 0.4
+DN50                  73.0
+  21/2               3.500        4.00               0.9                          4.00                0.9  4.00                0.9
+                      88.9
+   3                 4.000        102                0.4                          102                 0.4  102                 0.4
+DN80                 101.6
+  31/2               4.500        4.00               1.2                          4.00                1.2  4.00                1.2
+DN90                 114.3
+                     5.500        102                0.5                          102                 0.5  102                 0.5
+   4                 139.7
+DN100                5.563        4.00               1.9                          4.00                1.9  4.00                1.9
+                     141.3
+DN125                6.625        102                0.9                          102                 0.9  102                 0.9
+   5                 168.3
+                     8.625        4.00               2.5                          4.00                2.5  4.00                2.5
+   6                 219.1
+DN150                10.750       102                1.1                          102                 1.1  102                 1.1
+                     273.0
+   8                 12.750       4.00               ­                            4.00                ­    4.00                ­
+DN200                323.9        102                                             102                      102
+
+  10                              6.00               5.5                          6.00                5.5  6.00                5.5
+DN250
+                                  152                2.5                          152                 2.5  152                 2.5
+  12
+DN300                             ­                  ­                            6.00                ­    ­                   ­
+                                                                                  152
+
+                                  6.00               ­                            6.00                ­    6.00                ­
+                                  152                                             152                      152
+
+                                  6.00               9.5                          6.00                9.5  6.00                9.5
+
+                                  152                4.3                          152                 4.3  152                 4.3
+
+                                  6.00               14.2                         6.00               14.2  6.00               14.2
+
+                                  152                6.4                          152                 6.4  152                 6.4
+
+                                  8.00               27.0                         8.00               27.0  8.00               27.0
+
+                                  203                12.2                         203                12.2  203                12.2
+
+                                  8.00               33.0                         8.00               33.0  8.00               33.0
+
+                                  203                15.0                         203                15.0  203                15.0
+
+17.16 2810 Rev V Updated 03/2025  © 2025 Victaulic Company. All rights reserved.
+
+victaulic.com                                                 25
+victaulic.com                                               E to E                                   E to E
+4.1 DIMENSIONS (CONTINUED)
+Concentric Reducers
+
+No. 450H SS
+No. 451H SS
+
+                                                            No. 450H SS                              No. 451H SS
+
+                      Size                                     No. 450H                                  No. 451H
+                                                                 (SWS)                                     (SWS)
+
+                                                         Concentric Reducer                         Eccentric Reducer
+
+      Nominal                       Actual          E to E                          Approx.  E to E               Approx.
+                                   Outside                                          Weight                        Weight
+                                   Diameter                                          Each                          Each
+
+       inches                       inches          inches                          lbs      inches                    lbs
+         DN                          mm
+                                                    mm                              kg       mm                        kg
+
+  2    x         1          2.375   x       1.315   9.00                            2.1      9.00                      2.1
+DN50           DN25         60.3            33.7
+                                                    229                             1.0      229                       1.0
+
+               11/4                         1.660   9.00                            2.4      9.00                      2.4
+
+               DN32                          42.4   229                             1.1      229                       1.1
+
+                11/2                        1.900   9.00                            2.5      9.00                      2.5
+               DN40                         48.3
+                                                    229                             1.1      229                       1.1
+
+21/2   x         1          2.875   x       1.315   9.50                            3.2      ­                         ­
+               DN25         73.0            33.7
+                                                    241                             1.5
+
+               11/4                         1.660   9.50                            3.4      ­                         ­
+
+               DN32                          42.4   241                             1.5
+
+                11/2                        1.900   ­                               ­        9.50                      3.6
+               DN40                         48.3
+                                                                                             241                       1.6
+
+                 2                          2.375   9.50                            4.0      9.50                      4.0
+               DN50                         60.3
+                                                    241                             1.8      241                       1.8
+
+  3    x        11/2        3.500   x       1.900   9.50                            3.6      9.50                      3.6
+DN80           DN40         88.9            48.3
+                                                    241                             1.6      241                       1.6
+
+               2                            2.375   9.50                            4.8      9.50                      4.8
+
+               DN50                          60.3   241                             2.2      241                       2.2
+
+               21/2                         2.875   9.50                            5.5      9.50                      5.5
+
+                                             73.0   241                             2.5      241                       2.5
+
+   4   x         2          4.500   x       2.375   10.00                           6.8      10.00                     6.8
+DN100          DN50         114.3           60.3
+                21/2                                254                             3.1      254                       3.1
+
+                                            2.875   10.00                           7.5      10.00                     7.5
+
+                                             73.0   254                             3.4      254                       3.4
+
+                 3                          3.500   10.00                           8.6      10.00                     8.6
+               DN80
+                                             88.9   254                             3.9      254                       3.9
+                 3
+   6   x       DN80         6.625   x       3.500   11.50                           15.0     11.50                     15.0
+DN150                       168.3           88.9
+                                                    292                             6.8      292                       6.8
+
+                  4                         4.500   11.50                           16.0     11.50                     16.0
+               DN100                        114.3
+                                                    292                             7.3      292                       7.3
+
+   8   x          4         8.625   x       4.500   12.00                           24.0     12.00                     24.0
+DN200          DN100        219.1           114.3
+                                                    305                             10.9     305                       10.9
+
+               6                            6.625   12.00                           26.0     12.00                     26.0
+
+               DN150                        168.3   305                             11.8     305                       11.8
+
+  10   x          6         10.750  x       6.625   13.00                           40.0     13.00                     40.0
+DN250          DN150        273.0           168.3
+                                            8.625   330                             18.1     330                       18.1
+                                            219.1
+               8                                    13.00                           43.0     13.00                     43.0
+
+               DN200                                330                             19.5     330                       19.5
+
+  12   x          8         12.750  x       8.625   14.00                           52.5     14.00                     52.5
+DN300          DN200        323.9           219.1
+                                                    356                             23.8     356                       23.8
+
+                 10                         10.750  14.00                           57.0     14.00                     57.0
+               DN250                        273.0
+                                                    356                             25.9     356                       25.9
+
+17.16 2810 Rev V Updated 03/2025    © 2025 Victaulic Company. All rights reserved.
+
+victaulic.com                                                   26
+victaulic.com                                                                                             T
+
+4.1 DIMENSIONS (CONTINUED)
+Cap
+No. 460H SS
+
+                                                                                      T
+
+         Size                             No. 460H SS                                                     No. 460H SS
+                                          (8 ­ 12" sizes)                                                 (¾ ­ 6" sizes)
+Nominal         Actual               T                                                   Approx.     T                    Approx.
+               Outside            inches    No. 460H                                     Weight   inches    No. 460H      Weight
+               Diameter                        (Flat)                                     Each                (SWS)        Each
+                                   mm           Cap                                                mm           Cap
+inches         inches                                                                       lbs      ­                       lbs
+  DN            mm                 0.88     Maximum                                         kg              Maximum          kg
+                                    22       Tap Size                                       0.2      ­       Tap Size         ­
+  3/4          1.050               0.88        inches                                       0.1               inches
+DN20           26.9                 22                                                      0.3      ­                        ­
+                                   1.00           ­                                         0.1                   ­
+  1            1.315                25            ­                                         0.6      ­            ­           ­
+DN25           33.7                1.00          1/2                                        0.3                   ­
+                                    25           3/4                                        0.7      ­            ­           ­
+ 11/4          1.660               1.00           1                                         0.3                   ­
+DN32           42.4                 25          11/2                                        1.2      ­            ­           ­
+ 11/2          1.900               1.00         11/2                                        0.5                   ­
+DN40           48.3                 25            2                                                  ­            ­           ­
+                                   1.00         21/2                                         ­                    ­
+  2            2.375                25                                                               ­            ­           ­
+DN50           60.3                1.00           ­                                          ­                    ­
+                                    25            3                                                  ­            ­           ­
+21/2           2.875               1.00           3                                         2.6                   ­
+                                    25                                                      1.2      ­            ­           ­
+               73.0                1.00           ­                                         4.6                   ­
+                                    25            3                                         2.1      ­            ­           ­
+DN65           3.000               1.00           4                                                               ­
+               76.1                 25            4                                          ­       ­                        ­
+                                   1.00           4
+   3           3.500                25                                                       ­       ­                        ­
+DN80           88.9
+               4.500                 ­                                                     10.1      ­                        ­
+   4           114.3                                                                        4.6    6.25
+DN100                              1.00                                                            159                        ­
+                                    25                                                       ­     7.25                     21.8
+41/2           5.000               1.25                                                            184                       9.9
+                                    32                                                     10.1    8.50                     34.0
+               127.0               1.25                                                     4.6    216                      15.4
+                                    32                                                     21.8                             47.9
+DN125          5.500               1.25                                                     9.9                             21.7
+               139.7                32                                                     34.0
+                                                                                           15.4
+5              5.563                                                                       47.9
+                                                                                           21.7
+               141.3
+
+   6           6.500
+DN150          165.1
+               6.625
+               168.3
+
+   8           8.625
+DN200          219.1
+
+  10           10.750
+DN250          273.0
+
+  12           12.750
+DN300          323.9
+
+17.16 2810 Rev V Updated 03/2025  © 2025 Victaulic Company. All rights reserved.
+
+victaulic.com                                                 27
+victaulic.com
+5.0PERFORMANCE
+Not Applicable
+
+6.0NOTIFICATIONS
+
+                                  WARNING
+
+· Read and understand all instructions before attempting to install any Victaulic products.
+
+· Always verify that the piping system has been completely depressurized and drained immediately prior to installation, removal,
+   adjustment, or maintenance of any Victaulic products.
+
+· Confirm that any equipment, branch lines, or sections of piping that may have been isolated for/during testing or due to valve closures/
+   positioning are identified, depressurized, and drained immediately prior to installation, removal, adjustment, or maintenance of any
+   Victaulic products.
+
+· Always read and follow the I-ENDCAP, Victaulic End Cap Installation Safety Instructions, which can be downloaded at Victaulic.com.
+
+· Wear safety glasses, hardhat, foot protection, and hearing protection.
+
+· It is the system designer's responsibility to verify suitability of stainless steel components for use with the intended fluid media within
+   the piping system and external environment.
+
+· The material specifier shall evaluate the effect of chemical composition, pH level, operating temperature, chloride level, oxygen level, and
+   flow rate on stainless steel components to confirm system life will be acceptable for the intended service.
+
+· Always reference Victaulic publication 17.01 for stainless steel pipe end preparation and grooving roll set requirements. Grooving roll sets
+   for stainless steel pipe must be ordered separately.
+
+Failure to follow these instructions could compromise system integrity or cause system failure, resulting in death or serious personal injury
+and property damage.
+
+                                                           WARNING
+
+· Victaulic RX roll sets must be used when grooving light-wall/thin-wall stainless steel pipe for use with Victaulic Couplings.
+Failure to use Victaulic RX roll sets when grooving light-wall/thin-wall stainless steel pipe may cause joint failure, resulting in serious personal
+injury and/or property damage.
+
+                                                         NOTICE
+
+· Victaulic RX grooving rolls must be ordered separately. They are identified by a silver color and the designation RX on the front of the roll sets.
+
+7.0 REFERENCE MATERIALS
+
+  05.01: Seal Selection Guide
+  17.01: Stainless Steel Pipe End Preparation
+  17.09: Victaulic Grooved Couplings Performance Data for Stainless Steel Pipe
+  I-100: Victaulic Field Installation Instruction Handbook
+
+User Responsibility for Product Selection and Suitability                                          Note
+  Each user bears final responsibility for making a determination as to the suitability of           This product shall be manufactured by Victaulic or to Victaulic specifications. All products
+  Victaulic products for a particular end-use application, in accordance with industry               to be installed in accordance with current Victaulic installation/assembly instructions.
+  standards and project specifications, as well as Victaulic performance, maintenance,               Victaulic reserves the right to change product specifications, designs and standard
+  safety, and warning instructions. Nothing in this or any other document, nor any verbal            equipment without notice and without incurring obligations.
+  recommendation, advice, or opinion from any Victaulic employee, shall be deemed to
+  alter, vary, supersede, or waive any provision of Victaulic Company's standard conditions        Installation
+  of sale, installation guide, or this disclaimer.                                                   Reference should always be made to the Victaulic installation handbook or installation
+                                                                                                     instructions of the product you are installing. Handbooks are included with each shipment
+Intellectual Property Rights                                                                         of Victaulic products, providing complete installation and assembly data, and are available
+  No statement contained herein concerning a possible or suggested use of any material,              in PDF format on our website at www.victaulic.com.
+  product, service, or design is intended, or should be constructed, to grant any license
+  under any patent or other intellectual property right of Victaulic or any of its subsidaries or  Warranty
+  affiliates covering such use or design, or as a recommendation for the use of such                 Refer to the Warranty section of the current Price List or contact Victaulic for details.
+  material, product, service, or design in the infringement of any patent or other intellectual
+  property right. The terms "Patented" or "Patent Pending" refer to design or utility patents      Trademarks
+  or patent applications for articles and/or methods of use in the United States and/or other        Victaulic and all other Victaulic marks are the trademarks or registered trademarks of
+  countries.                                                                                         Victaulic Company, and/or its affiliated entities, in the U.S. and/or other countries.
+
+17.16 2810 Rev V Updated 03/2025  © 2025 Victaulic Company. All rights reserved.
+
+victaulic.com                                                 28
+

@@ -1,0 +1,159 @@
+All Purpose Pumps ­ Cascade® Water Pressure Booster Pump System provides water boosting and is the perfect solution for commercial, urban and domestic applications including; high rise apartments, shopping complexes, hospitals, industry processes, municipal water supply and irrigation.
+· Common galvanised base plate and controller stand designed in accordance with: - AS4100-1998: Steel Structures. - AS1170.1-2002: Structural Design Actions.
+· In line Vertical Multistage AS/NZS 4020: Potable Water compliant pumps with Premium Efficiency IEC motors and M.I.P (Maintenance in Place) capabilities.
+· Stainless steel suction & discharge manifolds. · Isolation and non-return valves. · IP 44 Constant Pressure Pump controller, designed in accordance with:
+- AS/NZS 3000:2018 Electrical Wiring Rules. - AS1939:1990 Degrees of protection provided by enclosures. - AS 3439.1: 2002 Low voltage switchgear and control gear assemblies.
+Subject to confirmation upon receipt of approval order or, where applicable, approved drawings.
+· Project specific technical data ­ upon receipt of purchase order. · Performance Testing ­ System duty flow and pressure utilising NATA certified test equipment. · Testing ­ ISO9001 Certified quality management systems. · Delivery ­ Delivery to site via flat tray vehicle (See Transport section for detail). · Installation / Operations manuals and Pre-Commissioning Checklist. · 24/7 ongoing technical support.
+
+T + 61 3 8368 0000
+
+www.appumps.com.au
+
+Page | 16
+
+Quote Number Model Number WPS Type System Pressure System Flow Duty / Standby Phase Power Supply Requirements Controller Supply Tank Level Sensor Pressure Tank Inlet / Outlet Connection Pump Valve Dimensions Commissioning
+
+138270-04-04-00 WPS7350138270 Non-Potable and Rainwater Pressure Pump System 1250kPa 7.50L/s 2 Duty / 1 Standby 3-Phase 415V / 33kW / 58.2A Incorporating Panel Mounted VSD Float Switch 60L - 16Bar DN100 Flanged 1900mm x 1300mm x 1570mm Yes
+
+T + 61 3 8368 0000
+
+www.appumps.com.au
+
+Page | 17
+
+8
+F SUCTION SS DN100 INLET A
+
+7
+SUCTION DN100 PN25
+
+SUCTION SS DN100 INLET B E
+
+DISCHARGE DN100 PN25
+D
+
+6
+993 CENTER OF MASS
+
+C
+
+5
+
+4
+
+3
+
+2
+
+APPROVED.............. NAME.................................. SIGNED.............................. DATE.........../......../.............
+ISSUE FOR APPROVAL
+NOT FOR CONSTRUCTION
+
+170 CENTER OF MASS
+
+60L 16BAR PRESSURE TANK
+
+1 F E D C
+
+721 CENTER OF MASS
+1570
+
+B 1900
+
+05 -
+
+-
+
+-
+
+UNLESS
+
+ALL PURPOSE PUMPS
+
+A
+
+04 03 02 UPDATE MODEL, TEMPLATE AND BOM
+
+-
+
+-
+
+-
+
+-
+
+LO 02/09/2025
+
+#
+
+COMMENT
+
+BY DATE
+
+© COPYRIGHT THIS DRAWING & DESIGN MUST NOT BE COPIED IN WHOLE OR IN PART WITHOUT THE WRITTEN
+
+OTHERWISE SPECIFIED DIMENSIONS ARE IN MILLIMETERS TOLERANCES:
+LINEAR: +/- 1mm ANGULAR: +/- 1° REMOVE BURRS &
+
+21-23 INDUSTRIAL AVENUE PO BOX 4616 HOPPERS CROSSING VICTORIA 3029 AUSTRALIA T: +61 3 8368 0000 F: +61 3 8368 0099 E: engineering@appumps.com.au
+
+CONSENT OF ALL PURPOSE PUMPS AND AS REPRODUCED MUST CARRY ALL PURPOSE PUMPS DESIGNATION
+
+SHARP EDGES
+
+W: allpurposepumps.com.au
+
+8
+
+7
+
+6
+
+5
+
+400 1057 1292
+
+DESCRIPTION WATER PRESSURE PUMP SYSTEM
+
+DRAWING NUMBER WPS174-33-1-3WAY VALVE SUCTION
+
+4
+
+3
+
+2
+
+B
+
+APPROX. WEIGHT: 400KG
+
+DRAWN
+
+LO
+
+CHECKED
+
+SM
+
+APPROVED PM
+
+REV SCALE
+
+0 1:20
+
+3/9/2025
+
+3/9/2025
+A
+3/9/2025
+
+SIZE SHEET
+
+A3
+
+1
+
+1
+
+

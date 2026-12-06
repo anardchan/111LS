@@ -1,0 +1,289 @@
+All Purpose Pumps ­ Hysave® Rainwater Pressure System provides filtration to recycled rainwater in addition to pressure boosting and automatic control. Capable of filtering to variable micron levels and provision for ultraviolet disinfection the system is neatly stored in a space efficient package.
+· Galvanised steel compact baseplate design. · Hyflow® multistage pump(s). · Suction and discharge manifolds, including isolation and non-return valves. · Solenoid controlled mains water back up and back flow prevention device. · Solids removal filtration device(s). · Ultraviolet disinfection unit(s) if quoted. · Dual pump controller. · Hyflow® differential level control sensor.
+· If mounted externally, weather protection is required.
+Subject to confirmation upon receipt of approval order or, where applicable, approved drawings.
+· Project specific technical data ­ upon receipt of purchase order. · Performance Testing ­ System duty flow and pressure utilising NATA certified test equipment. · Testing ­ ISO9001 Certified quality management systems. · Delivery ­ Delivery to site via flat tray vehicle (See Transport section for detail). · Supplied with Installation / Operations manuals. · 24/7 ongoing technical support.
+
+T + 61 3 8368 0000
+
+www.appumps.com.au
+
+Page | 12
+
+Quote Number Model Number RWP Type No. of Pump(s) Configuration System Head System Flow Pump Type Phase Power Supply Requirements Controller Filter Block Monitor Stage 1 Filtration Stage 2 Filtration UV Disinfection Pipework Level Sensor Pressure Tank Pump Cable Length Commissioning
+
+138270-04-04-00 RWP5250138270 Rainwater Filtration and Transfer System 2 Duty/Duty 400kPa 6.00L/s Dry-mount 3-Phase 415V / 4.4kW / 8.8A Controller-HS-RainMain-Two Pump-FBS-415v-0.1-16A Changeover+Common BMS Filter Kit-Dual-Auto Backwash-50mm-100um Filter Kit-Quad-Large Ø-20"-(2x5um/2x20um) Dual-Filter-Ultraviolet-UV3-BSP-40mm-3l/s 50mm PVC Float - 10m 60L - 10Bar 10m Included
+
+T + 61 3 8368 0000
+
+www.appumps.com.au
+
+Page | 13
+
+8
+
+7
+
+6
+
+F
+
+APPROVED.............. NAME.................................. SIGNED.............................. DATE.........../......../.............
+
+SUCTION DN50 BSPM
+
+E
+ISSUE FOR APPROVAL
+NOT FOR CONSTRUCTION
+
+D
+173 CENTER OF MASS C
+
+5
+
+4
+
+3
+
+DISCHARGE 50mm BSPF
+
+2
+
+1
+
+F
+
+E
+
+D
+1395 C
+
+773 CENTER OF MASS
+
+B
+
+955 1120
+
+1213 CENTER OF MASS
+2300
+
+03 -
+
+-
+
+-
+
+UNLESS
+
+ALL PURPOSE PUMPS
+
+A
+
+02 01 00 INITIAL DESIGN
+
+-
+
+-
+
+-
+
+-
+
+LO 04/09/2025
+
+#
+
+COMMENT
+
+BY DATE
+
+© COPYRIGHT THIS DRAWING & DESIGN MUST NOT BE COPIED IN WHOLE OR IN PART WITHOUT THE WRITTEN
+
+OTHERWISE SPECIFIED DIMENSIONS ARE IN MILLIMETERS TOLERANCES:
+LINEAR: +/- 1mm ANGULAR: +/- 1° REMOVE BURRS &
+
+21-23 INDUSTRIAL AVENUE PO BOX 4616 HOPPERS CROSSING VICTORIA 3029 AUSTRALIA T: +61 3 8368 0000 F: +61 3 8368 0099 E: engineering@appumps.com.au
+
+CONSENT OF ALL PURPOSE PUMPS AND AS REPRODUCED MUST CARRY ALL PURPOSE PUMPS DESIGNATION
+
+SHARP EDGES
+
+W: allpurposepumps.com.au
+
+8
+
+7
+
+6
+
+5
+
+150
+
+B
+
+0
+
+400
+
+DESCRIPTION HYSAVE RAINWATER RE-USE SYSTEM
+DRAWING NUMBER RWP06-153-244-263435-304
+
+SYSTEM WEIGHT: 480 kg
+
+DRAWN
+
+LO 04/09/2025
+
+CHECKED
+
+MP 04/09/2025
+
+APPROVED
+
+SM
+
+A 04/09/2025
+
+REV SCALE
+
+SIZE SHEET
+
+00 1:20
+
+A3
+
+1
+
+4
+
+3
+
+2
+
+1
+
+8
+
+7
+
+6
+
+5
+
+4
+
+3
+
+2
+
+1
+
+F
+
+F
+
+E
+
+E
+
+D
+
+D
+
+C
+
+C
+
+B
+
+B
+
+03 -
+
+-
+
+-
+
+UNLESS
+
+ALL PURPOSE PUMPS
+
+A
+
+02 01 00 INITIAL DESIGN
+
+-
+
+-
+
+-
+
+-
+
+LO 04/09/2025
+
+#
+
+COMMENT
+
+BY DATE
+
+© COPYRIGHT THIS DRAWING & DESIGN MUST NOT BE COPIED IN WHOLE OR IN PART WITHOUT THE WRITTEN
+
+OTHERWISE SPECIFIED DIMENSIONS ARE IN MILLIMETERS TOLERANCES:
+LINEAR: +/- 1mm ANGULAR: +/- 1° REMOVE BURRS &
+
+21-23 INDUSTRIAL AVENUE PO BOX 4616 HOPPERS CROSSING VICTORIA 3029 AUSTRALIA T: +61 3 8368 0000 F: +61 3 8368 0099 E: engineering@appumps.com.au
+
+CONSENT OF ALL PURPOSE PUMPS AND AS REPRODUCED MUST CARRY ALL PURPOSE PUMPS DESIGNATION
+
+SHARP EDGES
+
+W: allpurposepumps.com.au
+
+8
+
+7
+
+6
+
+5
+
+DESCRIPTION HYSAVE RAINWATER RE-USE SYSTEM
+DRAWING NUMBER RWP06-153-244-263435-304
+
+DRAWN
+
+LO
+
+CHECKED
+
+MP
+
+APPROVED SM
+
+REV SCALE
+
+00 1:15
+
+04/09/2025
+
+04/09/2025
+A 04/09/2025
+
+SIZE SHEET
+
+A3
+
+2
+
+4
+
+3
+
+2
+
+1
+
+

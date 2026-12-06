@@ -1,0 +1,45 @@
+All Purpose Pumps ­ Hysave® Diversion First Flush System is designed for reliable and failsafe rainwater collection in all commercial applications. When a storage tank is full the Hysave® Diversion System will close, which stops any inflow from entering the storage tank. All further rainwater is then directed to drain. The system ensures only quality water enters the storage tank by diverting the first flow of contaminated rainwater to drain. Once the roof area is washed, water is then sent to the storage tank.
+
+· Butterfly Valve. Powder-coated Ductile Iron Body. Stainless Disc, EPDM Seat.
+
+· Failsafe controller, preventing potential floods in event of power failure or level control float
+
+switch disruption. · Plug connections.
+
+· 240v power supply, plug and lead.
+
+· Valve position indication. · Valve monitoring and controllability.
+
+· Communication via BaCnet, MS/TP & Modbus RTU.
+
+· Hyflow® differential level control (float).
+
+· Hysave® rooftop rain sensor.
+
+· Manual valve override enable.
+
+· Suitable for DWV / HDPE connection.
+
+Rain Sensor
+
+· Adequate drainage must be in place in case of failure or blockage. The definition of adequate drainage; The drainage must be able to accommodate the amount of water flowing through the valve at fully open position with no risk to immediate or downstream flooding/damage. All Purpose Pumps will not be held liable for cost associated with water loss or flooding. Please talk to APP for additional redundancy options.
+Subject to confirmation upon receipt of approval order or, where applicable, approved drawings.
+· Project specific technical data ­ upon receipt of purchase order. · Testing ­ ISO9001 Certified quality management systems. · Delivery ­ Delivery to site via flat tray vehicle (See Transport section for detail). · Installation / Operations manuals. · 24/7 ongoing technical support.
+
+T + 61 3 8368 0000
+
+www.appumps.com.au
+
+Page | 23
+
+Quote Number Model Number Description Pipework Connection Pipework Size First Flush Sensor Redundancy Float Cable Length Power Supply Requirements Commissioning
+
+138270-04-04-00 HYD.225D.RS.00 Hysave Rainwater Diversion with Rain Sensor First Flush - APP suggestion to Wrap Consulting spec's DWV 225mm Roof Mounted Rain Sensor (loose supplied) No Redundancy 20m 1 off 240V 10A GPO required (per Valve) Not Required
+
+T + 61 3 8368 0000
+
+www.appumps.com.au
+
+Page | 24
+
+

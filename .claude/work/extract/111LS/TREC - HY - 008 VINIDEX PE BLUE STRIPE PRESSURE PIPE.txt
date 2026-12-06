@@ -1,0 +1,277 @@
+Vinidex Technical Datasheet
+
+PE100 Blue Stripe Pressure Pipe
+
+PE100 blue stripe pipe for drinking water applications
+Series 1 pipes have ISO compatible outside diameter
+DN16 to DN355 manufactured to AS/NZS 4130
+
+Vinidex PE100 blue stripe pressure pipe provides a high performance, lightweight pressure
+system up to 355mm diameter.
+
+PART OF THE PE PRESSURE SYSTEMS RANGE
+
+       · Manufactured in Australia
+       · Pressure rating PN8 to PN16
+       · Available in coils (up to DN125) and straight
+
+            lengths
+       · No adverse effect on water quality
+       · High impact strength
+       · Light weight and easy to handle
+       · Flexible
+       · Chemical resistant
+       · Corrosion resistant
+       · Weathering resistant
+
+      · Range of compatible PE fittings available
+
+Applications                                  SDR 41 26 21 17 13.6 11  9          7.4
+
+     · Potable water                          PN  4  6.3  8  10 12.5 16 20 25
+     · Watermains
+     · Water supply
+
+Technical Data               DN16 ­ DN355
+                             AS/NZS 4130
+Size Range                   SMKP1770, SMKP1771, SMKP1772, SMKP1773/1, SMKP25649
+Manufacturing Standard       (SAI Global)
+License Number               ISO 9001
+                             QEC0570 (SAI Global)
+Quality Management System
+Certificate Number
+
+     ITEM                    DESCRIPTION
+Pipe material
+                                  PE100
+    Colour
+                             Black with blue
+  Joint type                      stripes
+                                   Varies
+
+                                                                                                                             1
+
+               www.vinidex.com.au | sales@vinidex.com.au | 13 11 69
+Vinidex Technical Datasheet
+
+Dimensions
+
+Nominal Outside Diameter                PN8             PN10               PN12.5            PN16
+
+Size De min De max Tmean ID                       Tmean ID        Tmean ID              Tmean ID
+DN                                                 (mm) (mm)       (mm) (mm)             (mm) (mm)
+            (mm) (mm) (mm) (mm)
+
+16          16.0  16.3             1.6       13   1.6         13      1.6  13           1.6        13
+
+20          20.0  20.3             1.6       17   1.6         17      1.6  17           1.9        16
+
+25          25.0  25.3             1.6       22   1.6         22      1.9  21           2.3        20
+
+32          32.0  32.3             1.6       29   1.9         28      2.4  27           2.9        26
+
+40          40.0  40.0             1.9       36   2.4         35      3.0  34           3.7        32
+
+50          50.0  50.5             2.4       45   3.0         44      3.7  42           4.6        40
+
+63          63.0  63.6             3.0       57   3.8         55      4.7  53           5.8        51
+
+75          75.0  75.7             3.6       67   4.5         66      5.5  63           6.8        61
+
+90          90.0  90.9             4.3       81   5.4         78      6.6  76           8.2        73
+
+110 110.0 111.0 5.3                          99   6.6         96      8.1  93           10.0       89
+
+125 125.0 126.2 6.0                          113  7.4   110           9.2  106          11.4 101
+
+140         140.0 141.3 6.7                  126  8.3   123       10.3 118              12.7 114
+
+160         160.0 161.5 7.7                  144  9.5   140       11.8 136              14.6 130
+
+180         180.0 181.7 8.6                  163  10.7 158        13.3 153              16.4 145
+
+200         200.0 201.8 9.6                  180  11.9 175        14.7 170              18.2 162
+
+225 225.0 227.1 10.8 203                          13.4 198        16.6 191              20.5 183
+
+250 250.0 252.3 11.9 225                          14.8 219        18.4 212              22.7 203
+
+280 280.0 282.6 13.4 253                          16.4 246        20.6 238              25.4 228
+
+315 315.0 317.9 15.0 285                          18.7 278        23.2 268              28.6 256
+
+355 355.0 358.2 16.9 320                          21.1 311        26.1 301              32.2 289
+
+Product Range
+
+Vinidex  Nominal             SDR        PN Material           Colour       Length              Weight
+ Code    Size DN                                                             (m)             (kg/length)
+                              21
+ 26930     (mm)               21        8        PE100 Black/Blue Stripes          150        55.3
+ 26931       50               21                                                               110
+ 26971       50               21        8        PE100 Black/Blue Stripes          300        165.8
+ 26939       50               21                                                              58.1
+ 26941       63               21        8        PE100        Blue Stripe          500        115.8
+ 26912       63               21                                                              165.3
+ 26911       75               17        8        PE100 Black/Blue Stripes          100        82.9
+ 26932       75               17                                                              68.2
+ 26902       50              13.6       8        PE100 Black/Blue Stripes          200        72.3
+ 27010       63              13.6                                                             0.28
+ 27011       20              13.6       8        PE100 Black/Blue Stripes          200        0.42
+ 26942       25              13.6                                                              4.7
+ 26943       20              13.6       8        PE100        Blue Stripe          100          19
+ 26918       20              13.6                                                              3.5
+ 26919       25              13.6       10       PE100 Black/Blue Stripes          150
+ 26920       25              13.6                                                               7
+ 26945       25              13.6       10       PE100 Black/Blue Stripes          100        28.2
+ 26923       32              13.6                                                              5.8
+ 26924       32                    12.5 PE100 Black/Blue Stripes                   3          11.4
+             32                                                                               45.6
+                                   12.5 PE100 Black/Blue Stripes                   3
+
+                                   12.5 PE100 Black/Blue Stripes                   50
+
+                                   12.5          PE100 Black/Blue Stripes          200
+
+                                   12.5 PE100 Black/Blue Stripes                   25
+
+                                   12.5 PE100 Black/Blue Stripes                   50
+
+                                   12.5          PE100 Black/Blue Stripes          200
+
+                                   12.5 PE100 Black/Blue Stripes                   25
+
+                                   12.5 PE100 Black/Blue Stripes                   50
+
+                                   12.5          PE100 Black/Blue Stripes          200
+
+                                                                                                          2
+
+               www.vinidex.com.au | sales@vinidex.com.au | 13 11 69
+Vinidex Technical Datasheet
+
+Vinidex  Nominal             SDR   PN Material  Colour             Length    Weight
+ Code    Size DN                                                     (m)   (kg/length)
+ 25266                       13.6
+ 26947     (mm)              13.6  12.5 PE100 Black/Blue Stripes   3           0.68
+ 26927       32              13.6                                              9.04
+ 26896       40              13.6  12.5 PE100 Black/Blue Stripes   25         17.81
+ 26934       40              13.6                                             54.21
+ 26935       40              13.6  12.5 PE100 Black/Blue Stripes   50         27.58
+ 26949       50              13.6                                             82.47
+ 26906       50              13.6  12.5  PE100 Black/Blue Stripes  150         5.29
+ 27323       63              13.6                                              44.1
+ 26900       63              13.6  12.5 PE100 Black/Blue Stripes   50         87.93
+ 26977       63              13.6                                             124.48
+ 22205       75              13.6  12.5  PE100 Black/Blue Stripes  150        21.51
+ 26980       90              13.6                                               180
+ 22209       90              13.6  12.5 PE100 Black/Blue Stripes   6           31.8
+ 26984      110              13.6                                             266.4
+ 22203      110              13.6  12.5 PE100 Black/Blue Stripes   50          40.8
+ 27681      125              13.6                                             341.91
+ 26844      125              13.6  12.5  PE100 Black/Blue Stripes  100        562.9
+ 27020      160               11                                              85.38
+ 27021      180               11   12.5  PE100 Black/Blue Stripes  100          3.7
+ 27063       16               11                                               22.1
+ 26921       16               11   12.5 PE100 Black/Blue Stripes   12
+ 22440       25               11                                                 1
+ 26922       25               11   12.5  PE100 Black/Blue Stripes  100          8.4
+ 26301       25               11
+ 27061       25               11   12.5 PE100 Black/Blue Stripes   12          33.5
+ 26925       32               11                                               13.5
+ 26926       32               11   12.5  PE100 Black/Blue Stripes  100          1.6
+ 26960       32               11                                               13.5
+ 25249       32               11   12.5 PE100 Black/Blue Stripes   12            55
+ 26929       40               11                                                2.6
+ 27060       40               11   12.5  PE100 Black/Blue Stripes  100         21.6
+ 26936       40               11                                               64.6
+ 26938       50               11   12.5  PE100 Black/Blue Stripes  100
+ 27062       50               11                                                 4
+ 25965       50               11   12.5 PE100 Black/Blue Stripes   12          33.6
+ 27301       63               11                                              100.4
+ 26909       63               11   16    PE100 Black/Blue Stripes  50           6.4
+ 26954       63               11                                              533.1
+ 26955       63               11   16    PE100 Black/Blue Stripes  300         53.3
+ 22206       75               11                                              106.3
+ 26956       90               11   16    PE100 Black/Blue Stripes  6
+ 27348       90               11                                                 9
+            110                    16    PE100 Black/Blue Stripes  50          12.9
+            110                                                               214.9
+                                   16    PE100 Black/Blue Stripes  100         19.2
+                                                                               38.5
+                                   16    PE100 Black/Blue Stripes  200
+
+                                   16    PE100 Black/Blue Stripes  50
+
+                                   16    PE100 Black/Blue Stripes  6
+
+                                   16    PE100 Black/Blue Stripes  50
+
+                                   16    PE100 Black/Blue Stripes  200
+
+                                   16    PE100 Black/Blue Stripes  6
+
+                                   16    PE100 Black/Blue Stripes  50
+
+                                   16    PE100 Black/Blue Stripes  150
+
+                                   16    PE100 Black/Blue Stripes  6
+
+                                   16    PE100 Black/Blue Stripes  50
+
+                                   16    PE100 Black/Blue Stripes  150
+
+                                   16    PE100 Black/Blue Stripes  6
+
+                                   16    PE100 Black/Blue Stripes  500
+
+                                   16    PE100 Black/Blue Stripes  50
+
+                                   16    PE100 Black/Blue Stripes  100
+
+                                   16    PE100 Black/Blue Stripes  6
+
+                                   16    PE100 Black/Blue Stripes  6
+
+                                   16    PE100 Black/Blue Stripes  100
+
+                                   16    PE100 Black/Blue Stripes  6
+
+                                   16    PE100 Black/Blue Stripes  12
+
+                                                                                        3
+
+         www.vinidex.com.au | sales@vinidex.com.au | 13 11 69
+Vinidex Technical Datasheet
+
+Vinidex  Nominal             SDR  PN Material  Colour           Length    Weight
+ Code    Size DN                                                  (m)   (kg/length)
+ 22210                        11
+ 26841     (mm)               11  16  PE100 Black/Blue Stripes  100     320.4
+ 26660      110               11
+ 28893      125               11  16  PE100 Black/Blue Stripes  6       24.9
+ 27563      125               11
+ 26661      125               11  16  PE100 Black/Blue Stripes  12      50
+ 26842      160               11
+ 26573      160               11  16  PE100 Black/Blue Stripes  100     416.3
+ 22245      180               11
+ 22231      180               11  16  PE100 Black/Blue Stripes  100     468.3
+ 22246      250               11
+ 25331      280               11  16  PE100 Black/Blue Stripes  12      81.6
+            315
+            355                   16  PE100 Black/Blue Stripes  6       51.6
+
+                                  16  PE100 Black/Blue Stripes  12      103.5
+
+                                  16  PE100 Black/Blue Stripes  12      198.4
+
+                                  16  PE100 Black/Blue Stripes  12      248.7
+
+                                  16  PE100 Black/Blue Stripes  12      316
+
+                                  16  PE100 Black/Blue Stripes  12      401
+
+                                                                                                                       4
+
+         www.vinidex.com.au | sales@vinidex.com.au | 13 11 69
+

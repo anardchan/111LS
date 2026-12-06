@@ -1,0 +1,261 @@
+111 LORIMER STREET DOCKLANDS
+Performance-Based Design Brief (PBDB)
+For Balcony Drainage ­ Stormwater Systems Using Pipework < DN90
+
+Document Control
+
+Report Title Balcony Drainage Performance Based Design Brief
+
+Project #
+
+H1020
+
+Report #
+
+111LS-HY-PBDB-01
+
+Client TREC Plumbing
+
+Client Contact Aaron Checchin
+
+Rev Date
+
+Revision Details
+
+Prepared By Verifier Approver
+
+A
+
+15.12.2025 Draft ­ For Comment Gezim Reci Gezim Reci Gezim Reci
+
+B
+
+17.12.2025 For Stakeholder
+
+Comment
+
+Gezim Reci Gezim Reci Gezim Reci
+
+C
+
+16.03.2026 Final
+
+Gezim Reci Gezim Reci Gezim Reci
+
+RDSDESESIGNGROUP.COM.AU ABN: 32 665 914 787
+
+Page 1 of 13
+
+Contents
+1. Executive Summary ........................................................................................................ 3 2. Introduction.................................................................................................................... 4
+Purpose of this PBDB.......................................................................................................... 4 Stakeholders...................................................................................................................... 4 Scope & Basis of the Proposal............................................................................................. 4
+Limitations ..................................................................................................................... 4 Scope ............................................................................................................................. 5 3. Applicable Performance Requirements ........................................................................... 6 Compliance with the National Construction Code ............................................................... 6 Relevant DtS Provisions ...................................................................................................... 7 Relevant Performance Requirements .................................................................................. 8 Performance Solutions ....................................................................................................... 9 4. Applicable Assessment Process.................................................................................... 11 Assessment Method ......................................................................................................... 11 5. Acceptance Criteria ...................................................................................................... 12 6. Scope of Supporting Evidence ....................................................................................... 13 7. Final Report Format ...................................................................................................... 13 8. Conclusion ................................................................................................................... 13
+
+RDSDESESIGNGROUP.COM.AU ABN: 32 665 914 787
+
+Page 2 of 13
+
+1. Executive Summary
+This Performance Based Design Brief (PBDB) has been prepared by RDS Design Group on behalf of TREC Plumbing to document the proposed design for the 111 Lorimer Street project.
+
+Figure 1 - Site Plan
+This building has generally been designed and detailed to meet the Deemed-to-Satisfy (DtS) provisions of the National Construction Code ­ NCC 2019 Volume One ­ Building Code of Australia (NCC 2019) ­ Amendment 1.
+The PBDB has been prepared in relation to stormwater drainage of external balconies of Levels 2 to 31 within Class 2 portions of the development to support the installation of balcony stormwater pipework smaller than DN90 (DN65) in lieu of the DtS arrangement achieved via AS/NZS 3500.3:2018. Compliance is to be demonstrated using Expert Judgement by a suitably qualified hydraulic practitioner, supported by engineering evidence including project-specific rainfall inputs, validation of hydraulic capacity using industry based tested conditions, and documented risk controls addressing blockage potential, surcharge behaviour, maintenance access, and serviceability.
+
+RDSDESESIGNGROUP.COM.AU ABN: 32 665 914 787
+
+Page 3 of 13
+
+2. Introduction
+
+Purpose of this PBDB
+Purpose of this PBDB describes the scope of work for the performance-based analysis. The technical basis for analysis, the proposed performance solution and the criteria for acceptance of the performance solution as agreed by the stakeholders.
+
+This Performance Solution will detail the necessary details required by a performance solution to meet the Performance Requirements of NCC 2019 Amendment 1 in accordance with the Performance Solution process outlined in NCC 2019 Amendment 1, Part A2.2.
+The item subject to a Performance Solution is as follows:
+
+Item 1
+
+DtS Departure Stormwater drainage of Class 2 external balconies to be less than the minimum requirements of AS/NZS 3500.3:2018 Clause 6.3.3:
+
+Stakeholders
+Role Architect Consultant Relevant Building Surveyor
+
+Name Jonathan Russell Viviana Floreancig
+
+Builder Building Services Engineer
+Structural Engineer Client Representative
+
+Matthew Fennell Robert Holovka Alex Ball Peter Dritsakos Robert McEniery
+
+Company Rothelowman Floreancig Smith Building Surveyors Crema WRAP Engineering
+Robert Bird Group MONNO
+
+Scope & Basis of the Proposal
+Limitations
+This assessment is limited to the considerations of the proposed Performance Solution set-out within this brief. It assumes that the other building components are designed and installed in such a manner to be fit for purpose and complies with the National Construction Code.
+
+RDSDESESIGNGROUP.COM.AU ABN: 32 665 914 787
+
+Page 4 of 13
+
+Scope
+The project comprises of a new 33 storey build to rent building located at 111 Lorimer Street, Docklands. The development comprises of the following:
+
+· Ground : Community Space & Workshop, Work Hub, Food & Beverage Tenancy · Level 1 to 4 : Office Tenancy, Residential Apartments & Carparking · Level 5 : Office Tenancy, Residential Apartments, Carparking & Services
+Plantrooms · Level 5 Mezzanine : Storage Cages & Services Plantrooms · Level 6 : Residential & Office Communal Amenity including Gym, Pool & Dog Run · Level 7 to 31 : Residential Apartments · Roof : Services
+
+The classification of the building as determined by the Relevant Building Surveyor are:
+
+Class of Buildings
+
+Ground Floor ­ Residential Lobby (Class 2), Commercial Lobby, Work Hub (Class 5), 1x Food & Beverage Tenancy (Class 6), Community Space & Workshop (Ancillary Class 2) & ancillary services/store. Level 1 to 4 ­ Office Tenancy (Class 5), Residential Apartments (Class 2) & Carparking (Class 7a) Level 5 ­ Office Tenancy (Class 5), Residential Apartments (Class 2) & Carparking (Class 7a) & Services (Ancillary to Class 2 Use) Level 5 Mezzanine ­ Storage Cages & Services (Ancillary to Class 2 Use) Level 6 ­ Residential & Office Communal Amenity including Gym, Pool, Dog Run etc (Ancillary Class 2) Level 7 to 31 ­ Residential Apartments (Class 2) Roof ­ Services. (Not a Storey)
+
+Key NCC Building Parameters:
+
+Type of Construction Rise in Stories Total Number of Stories Effective Height Total Floor Area
+
+A 33 33 105.2m 43,473m2 (Approx.)
+
+RDSDESESIGNGROUP.COM.AU ABN: 32 665 914 787
+
+Page 5 of 13
+
+3. Applicable Performance Requirements
+Compliance with the National Construction Code
+As set out in Section A of the NCC 2019 Amendment 1 ­ Governing Requirements, the National Construction Code has `Performance Requirements' for each section. Compliance with NCC is achieved if a building solution satisfies the relevant performance requirements.
+Part A2.1 ­ `Compliance with the Performance Requirements' stipulates the possible methods of demonstrating compliance with the NCC:
+
+RDSDESESIGNGROUP.COM.AU ABN: 32 665 914 787
+
+Page 6 of 13
+
+Relevant DtS Provisions
+FP1.1 Managing rainwater impact on adjoining properties Surface water, resulting from a storm having an average recurrence interval of 20 years and which is collected or concentrated by a building or sitework, must be disposed of in a way that avoids the likelihood of damage or nuisance to any other property.
+FP1.2 Preventing rainwater from entering buildings Surface water, resulting from a storm having an average recurrence interval of 100 years must not enter the building. Limitations FP1.2 does not apply to-- a) a Class 7 or 8 building where in the particular case there is no necessity for compliance;
+or b) a garage, tool shed, sanitary compartment, or the like, forming part of a building used for
+other purposes; or c) an open spectator stand or open-deck carpark.
+FP1.3 Rainwater drainage systems A drainage system for the disposal of surface water resulting from a storm having an average recurrence interval of-- a) 20 years must--
+(i) convey surface water to an appropriate outfall; and (ii) avoid surface water damaging the building; and (b) 100 years must avoid the entry of surface water into a building.
+NCC 2019 Amendment 1 Volume Three ­ Plumbing Code of Australia Victoria ­ Vic FP2.1 Surface drainage systems (1) A surface drainage system must dispose of stormwater flows from rainfall events having an average recurrence interval appropriate to:
+(a) The importance of the building (b) The severity of potential damage to property, loss of amenity, illness or injury that would result from the failure of the system.
+NCC 2019 Amendment 1 Volume Three ­ Plumbing Code of Australia Victoria ­ Vic FP2.2 Design, construction and installation (1) A surface drainage installation must avoid the following:
+(a) Blockage and uncontrolled discharge. (b) Damage from root penetration, superimposed loads or ground movement.
+
+RDSDESESIGNGROUP.COM.AU ABN: 32 665 914 787
+
+Page 7 of 13
+
+(c) Entry of sewage and/or liquid trade waste. (d) Entry of stormwater into a sanitary drainage. (e) Damage to the Network Utility Operator's drainage system (f) Foul air and gases accumulating in the stormwater system. (g) Loss to buildings or property. (2) A surface drainage installation must ensure the following: (a) Access for maintenance and clearing blockages. (b) Stormwater is transferred to a point of connection.
+NCC 2019 Amendment 1 Volume Three ­ Plumbing Code of Australia Victoria - Vic F2D2 General requirements (1) The design, construction, installation, replacement, repair, alteration and maintenance of surface and subsurface drainage systems must be in accordance with AS/NZS 3500.3
+Relevant Performance Requirements
+FP1.1 Managing rainwater impact on adjoining properties Surface water from a storm with AEP 5% that is collected or concentrated by the building or sitework must be disposed of to avoid the likelihood of damage or nuisance to other property
+FP1.2 Preventing rainwater from entering buildings Surface water from a storm with AEP 1% must not enter the building
+FP1.3 Rainwater drainage systems A drainage system for surface water must, for AEP 5%:
+· convey surface water to an appropriate outfall, and · avoid surface water damaging the building; and for AEP 1%: · avoid entry of surface water into the building.
+NCC 2019 Amendment 1 Volume Three ­ Plumbing Code of Australia Victoria ­ Vic FP2.1 Surface drainage systems Roof drainage systems to dispose of stormwater flows from rainfall events having an ARI appropriate to the importance of the building and consequences of failure
+NCC 2019 Amendment 1 Volume Three ­ Plumbing Code of Australia Victoria ­ Vic FP2.2 Design, construction and installation Provide an overflow device to transfer flows generated by extreme rainfall events
+NCC 2019 Amendment 1 Volume Three ­ Plumbing Code of Australia
+
+RDSDESESIGNGROUP.COM.AU ABN: 32 665 914 787
+
+Page 8 of 13
+
+Victoria - Vic F2D2 General requirements Ensure stormwater is transferred to a point of connection, provide access for maintenance/clearing blockages, and avoid loss/amenity impacts due to blockage and uncontrolled discharge
+Performance Solutions
+NCC 2019 Amendment 1 Volume One ­ Section A Governing Requirements PART A2.2 Performance Solution (1) A Performance Solution is achieved by demonstrating--
+(a) compliance with all relevant Performance Requirements; or (b) the solution is at least equivalent to the Deemed-to-Satisfy Provisions. (2) A Performance Solution must be shown to comply with the relevant Performance Requirements through one or a combination of the following Assessment Methods: (a) Evidence of suitability in accordance with Part A5 that shows the use of a material, product, plumbing and drainage product, form of construction or design meets the relevant Performance Requirements. (b) A Verification Method including the following:
+(i) The Verification Methods provided in the NCC. (ii) Other Verification Methods, accepted by the appropriate authority that show compliance with the relevant Performance Requirements. (c) Expert Judgement. (d) Comparison with the Deemed-to-Satisfy Provisions. (3) Where a Performance Requirement is satisfied entirely by a Performance Solution, in order to comply with (1) the following method must be used to determine the Performance Requirement or Performance Requirements relevant to the Performance Solution: (a) Identify the relevant Performance Requirements from the Section or Part to which the Performance Solution applies. (b) Identify Performance Requirements from other Sections or Parts that are relevant to any aspects of the Performance Solution proposed or that are affected by the application of the Performance Solution. (4) Where a Performance Requirement is proposed to be satisfied by a Performance Solution, the following steps must be undertaken: (a) Prepare a performance-based design brief in consultation with relevant stakeholders.
+
+RDSDESESIGNGROUP.COM.AU ABN: 32 665 914 787
+
+Page 9 of 13
+
+(b) Carry out analysis, using one or more of the Assessment Methods listed in (2), as proposed by the performance-based design brief. (c) Evaluate results from (b) against the acceptance criteria in the performancebased design brief. (d) Prepare a final report that includes--
+(i) all Performance Requirements and/or Deemed-to-Satisfy Provisions identified through A2.2(3) or A2.4(3) as applicable; and (ii) identification of all Assessment Methods used; and (iii) details of steps (a) to (c); and (iv) confirmation that the Performance Requirement has been met; and (v) details of conditions or limitations, if any exist, regarding the Performance Solution.
+
+RDSDESESIGNGROUP.COM.AU ABN: 32 665 914 787
+
+Page 10 of 13
+
+4. Applicable Assessment Process
+Assessment Method
+The assessment is to be carried out in accordance with the following Assessment Methods described under Section A2.2(2) of NCC 2019 Amendment 1:
+(2) A Performance Solution must be shown to comply with the relevant Performance Requirements through one or a combination of the following Assessment Methods:
+(a) Evidence of suitability in accordance with Part A5 that shows the use of a material, product, plumbing and drainage product, form of construction or design meets the relevant Performance Requirements. (b) A Verification Method including the following:
+(i) The Verification Methods provided in the NCC. (ii) Other Verification Methods, accepted by the appropriate authority that show compliance with the relevant Performance Requirements. (c) Expert Judgement. (d) Comparison with the Deemed-to-Satisfy Provisions.
+
+The table below outlines each item applicable to the proposed Performance Solution and the assessment method to be used:
+
+Item
+
+Proposed Assessment Method
+
+1
+
+Stormwater drainage of Class 2 external
+
+A2.2(2)(c)
+
+balconies to be less than the minimum
+
+requirements of AS/NZS 3500.3:2018
+
+Expert Judgement
+
+RDSDESESIGNGROUP.COM.AU ABN: 32 665 914 787
+
+Page 11 of 13
+
+5. Acceptance Criteria
+
+The proposed performance solution shall demonstrate that the stormwater drainage of Class 2 external balconies is suitably sized to convey catchment flows for the project specific conditions and thus support the installation of pipework less and DN90.
+
+The final assessment report shall be guided by the following acceptance criteria and be agreed with by the relevant stakeholders for each item listed below:
+
+Item
+
+Acceptance Criteria (AC)
+
+1 Stormwater drainage of Class 2 AC1: Balcony drainage system is designed for 5% AEP
+
+external balconies to be less storm event and overflow sized to meet 1% storm event
+
+than the minimum requirements of AS/NZS
+
+AC2: No entry of surface water into the building at 1%
+
+3500.3:2018
+
+AEP design case
+
+AC3: For the 5% AEP event, surface water collected or concentrated by the balcony/building must be disposed of in a way that avoids the likelihood of damage or nuisance to other property
+
+AC4: Drainage system conveys to an appropriate outfall and avoids building damage (5% AEP)
+
+AC5: Pipework < DN90 hydraulic performance is demonstrated
+
+AC6: Overflow provision is included and sized to meet 1% AEP requirements
+
+AC7: Balcony drains to be accessible to facilitate maintainability and clear blockages
+
+AC8: Avoid uncontrolled discharge and amenity impacts
+
+RDSDESESIGNGROUP.COM.AU ABN: 32 665 914 787
+
+Page 12 of 13
+
+6. Scope of Supporting Evidence
+The final report of the proposed Performance Solution will be supplemented with drawings, calculations and specification for balcony drainage outlet
+7. Final Report Format
+This Performance Based Design Brief will be included in the final report along with:
+Analysis and Evaluation · Details of the analysis of the performance solution · Comparison of results with acceptance criteria · Details of the Expert Judgement
+Conclusion · Details of the final design that achieve the Performance Criteria · Confirmation that the Performance Criteria is met · Any assumptions, conditions or limitations regarding the implementation of the Performance Solution
+8. Conclusion
+We request that all stakeholders review the performance-based design brief and supply written comments/acceptance of the methodology proposed above prior to the preparation of the formal performance solution for this matter.
+
+RDSDESESIGNGROUP.COM.AU ABN: 32 665 914 787
+
+Page 13 of 13
+
+
