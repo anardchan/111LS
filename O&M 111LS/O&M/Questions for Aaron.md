@@ -138,3 +138,40 @@ Thanks,
   - Recycled water street (spec says Normanby Rd; SEW and WRAP H100 say Rogers St)
   - Apartment count (spec 391 vs SEW offer 406)
   - The shop-drawing title blocks list RDS Design Group as the engineer, while WRAP is the consultant
+
+---
+---
+
+## Follow-up questions – asked 09/12/2026
+
+*(Sent after Aaron's answers to Q1–Q20. Question numbers continue from Q20 and match the **[AARON – Qx]** markers left in `111LS OM.md` and `111LS Maintenance Schedule.md`.)*
+
+**Subject:** 111 Lorimer St – O&M manual: a few follow-ups
+
+Hi Aaron,
+
+Thanks for the answers. I've updated the manual and maintenance schedule. Just a few left:
+
+**Q21.** Grease interceptor (Q13 – I think this one was missed): make, size in litres, quantity, and above or below ground? WRAP's documents say both 2,000 L above ground and 3,000 L below ground. The shop drawings show a camlock pump-out point below the commercial bin room (RG.33).
+
+**Q22.** Fire collars: what make, and what size range for the cast-in and retrofit collars? Can you send me Trueseal's inspection/sign-off report for the appendix?
+
+**Q23.** The rainwater tank under the ramp: you said 76 kL, but WRAP H100 and our shop drawings (SC-02, DS-G00) show 70 kL. Which figure should go in the manual? (The 32 kL OSD tank matches.)
+
+**Q24.** Is the Level 15 Rheem 613 315 reheat unit TREC's (supplied/installed by TREC), or is it part of the hot water plant by others? If it's TREC's, it stays in our manual and maintenance schedule.
+
+**Q25.** Expansion joints: our submittal 007 is Pacific Hoseflex's "Vitalflex V-shape" sheet, and the shop drawings call up PHFV-SS1. Is 007 the right datasheet, or is there a separate PHFV-SS1 one?
+
+**Q26.** Number of apartments: 391 (WRAP spec) or 406 (South East Water offer)? I need it for the maintenance schedule quantities.
+
+Thanks,
+[VA name]
+
+### Notes for the VA (not part of the email) – 09/12/2026
+
+- Updated 09/12/2026 (VA): tempering valves are set anywhere between 47 and 50 °C (old Q24 removed). The Reflex PEX guide is the same one as in the Flemington manual (old Q26a removed). Email addresses are in Outlook and the VA has Aconex access (old Q28 removed). The remaining follow-ups were renumbered Q21–Q26.
+- Q1 was answered "yes" throughout, so all **[CONFIRM]** tags have been removed.
+- Answered and applied: Q1–Q12, Q14–Q20. Q13 had no answer, so it is re-asked as Q21.
+- Referred to others (see `Questions for Others.md`): PC/DLP dates, Crema address and civil engineer (Crema admin); fixture schedules (Lawrence); PRV models (Tradelink – Ed and Matt); final APP O&M manuals and commissioning reports (All Purpose Pumps – Jordan); Allproof datasheet (RDS – Gezim or Vish).
+- Q20: the Allproof VRT65.88 data is already in the RDS Performance Solution Report, Appendix C (pp.54–66 – PROVE flow test report). This is now pointed to in Appendix 17. A separate manufacturer datasheet is optional (RDS, O5).
+- Q6: Rothelowman (03 9268 6800) and Floreancig Smith (03 9429 7798) numbers come from public directory listings, marked **[VERIFY]** in the OM.
