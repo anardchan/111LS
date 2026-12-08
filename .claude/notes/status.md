@@ -10,3 +10,16 @@ Deliverables (new files, in `O&M 111LS/O&M/`):
 Next steps when Aaron answers: replace [AARON – Qx]/[CONFIRM] in om_template.md, re-assemble; update schedule rows.
 Key unresolved conflicts: grease trap size/type; NPCW pump duties SC-02 vs PS-L05M; apartment count 391 vs 406;
 expansion joint make; Converge vs AAV; HW plant make/operator; DLP dates.
+
+## Update 2026-12-09 – Aaron's answers (Q1–Q20) applied
+- Applied with one-off scripts `scripts/apply_aaron_2026-12-09.py` (template) and `scripts/apply_aaron_sched_2026-12-09.py`
+  (schedule builder), then re-ran assemble_om.py / build_maint_schedule.py. Pre-change copies: `work/*pre-aaron_2026-12-09*`.
+- New marker types: [AARON – Q21..Q26] (follow-ups appended to `Questions for Aaron.md`, dated 09/12/2026);
+  [OTHERS – O1..O5] (`Questions for Others.md`: O1 Crema admin, O2 Lawrence, O3 Tradelink Ed/Matt, O4 APP Jordan,
+  O5 RDS Gezim/Vish); [VERIFY] = phone numbers from public directories (Rothelowman, Floreancig Smith).
+- Key decisions: central roof HW plant = by others, removed from TREC schedule (Q7); L15 Rheem kept pending Q24;
+  Q13 unanswered -> Q21; tank under ramp 76 kL (Aaron) vs 70 kL (drawings) -> Q23; Vitalflex 007 is a Pacific Hoseflex doc.
+- Note: public listings give Crema's address as 262 Salmon St, Port Melbourne – the same address TREC uses on its cover.
+- Next: when O-answers / Q21+ answers arrive, edit `work/om_template.md` + `scripts/build_maint_schedule.py` directly, re-run.
+- 09/12/2026 (later): the VA answered old Q24 (tempering valves 47–50 °C), dropped Q26a (Reflex = Flemington guide) and Q28 (emails in Outlook; has Aconex).
+  Renumbered: Rheem scope = Q24, PHFV-SS1 datasheet = Q25, apartment count = Q26.
